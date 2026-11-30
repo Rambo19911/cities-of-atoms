@@ -1,0 +1,3521 @@
+{
+ "generated": "2026-11-30T15:20:51+00:00",
+ "description": "Latvijas aviācijas atsauces dati daļiņu vizualizācijai (nav ATC; aptuveni, ar avotiem).",
+ "bbox": {
+  "lon_min": 20.5,
+  "lat_min": 55.4,
+  "lon_max": 28.5,
+  "lat_max": 58.3
+ },
+ "coordinate_order": "[lon, lat] in entry/exit/thresholds; separate lat/lon fields elsewhere; WGS84",
+ "sources": [
+  {
+   "id": "ourairports",
+   "title": "OurAirports open data (airports.csv, runways.csv, countries.csv)",
+   "url": "https://davidmegginson.github.io/ourairports-data/",
+   "license": "Public Domain",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "eaip_lv",
+   "title": "eAIP Latvia AIRAC AMDT 2026_008 (26-NOV-2026), AD 2 EVRA/EVLA/EVVA/EVGA",
+   "url": "https://ais.lgs.lv/eAIPfiles/2026_008_26-NOV-2026/data/2026-11-26/html/eAIP/EV-AD-2.EVRA-en-GB.html",
+   "license": "© VAS Latvijas gaisa satiksme; faktu dati citēti, ne navigācijai",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "wiki_rix",
+   "title": "Wikipedia: Riga International Airport (Airlines and destinations)",
+   "url": "https://en.wikipedia.org/wiki/Riga_International_Airport",
+   "license": "CC BY-SA 4.0",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "wiki_lpx",
+   "title": "Wikipedia: Liepāja International Airport",
+   "url": "https://en.wikipedia.org/wiki/Liep%C4%81ja_International_Airport",
+   "license": "CC BY-SA 4.0",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "wiki_lv_airports",
+   "title": "Wikipedia: List of airports in Latvia",
+   "url": "https://en.wikipedia.org/wiki/List_of_airports_in_Latvia",
+   "license": "CC BY-SA 4.0",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "rix_2025_press",
+   "title": "LV portāls: 2025. gads Rīgas lidostā — 7,1 miljons pasažieru",
+   "url": "https://lvportals.lv/dienaskartiba/384699-2025-gads-rigas-lidosta-pagajis-stabilas-darbibas-zime-apkalpots-71-miljons-pasazieru-2026",
+   "license": "Ziņu fakti (citēti)",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "rix_masterplan_env",
+   "title": "Riga Airport Master Plan 2025–2050, Environmental Report (SEIA) — Table 7, time-of-day split",
+   "url": "https://www.riga-airport.com/en/media/4399/download",
+   "license": "© VAS Starptautiskā lidosta Rīga; fakti citēti",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "rix_masterplan",
+   "title": "Riga Airport Master Plan 2025–2050, Final Report (runway use 18 63% / 36 37%; DDFS peaks)",
+   "url": "https://www.riga-airport.com/en/media/4398/download",
+   "license": "© VAS Starptautiskā lidosta Rīga; fakti citēti",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "eurocontrol_prb_lv_2025",
+   "title": "EUROCONTROL PRB monitoring RP4 2025 — Latvia (238k IFR flights, +3.7%)",
+   "url": "https://www.eurocontrol.int/performance/prb-monitoring/rp4/test/2025/latvia/",
+   "license": "© EUROCONTROL; fakti citēti",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "lgs_users",
+   "title": "LGS: Latvian Air Space Users (major users, 1H 2026)",
+   "url": "https://www.lgs.lv/en/corporate-information/statistics-and-financial-indicators/latvijas-gaisa-telpa",
+   "license": "© VAS Latvijas gaisa satiksme; fakti citēti",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "avweek_bt_2026",
+   "title": "Aviation Week (2026-09-02): AirBaltic Shrinks Network As Riga Hub Takes Priority",
+   "url": "https://aviationweek.com/air-transport/airports-networks/airbaltic-shrinks-network-riga-hub-takes-priority",
+   "license": "Ziņu fakti (citēti)",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "airways_bt_s26",
+   "title": "Airways Magazine: airBaltic summer 2026 new routes",
+   "url": "https://airwaysmag.com/new-post/airbaltic-summer-2026-new-routes",
+   "license": "Ziņu fakti (citēti)",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "aeroroutes_bt_nw26",
+   "title": "AeroRoutes: airBaltic Sep 2026 – Mar 2027 Removed Routes Summary",
+   "url": "https://www.aeroroutes.com/eng/260813-btnw26cxl",
+   "license": "Ziņu fakti (citēti)",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "cnn_china_europe",
+   "title": "CNN: China–Europe flights over Russia exit/enter near St Petersburg over the Baltic",
+   "url": "https://amp.cnn.com/cnn/travel/article/china-europe-airlines-russia-ukraine-airspace",
+   "license": "Ziņu fakti (citēti)",
+   "accessed": "2026-11-30"
+  }
+ ],
+ "airports": [
+  {
+   "name": "Rīgas starptautiskā lidosta / Riga International Airport",
+   "iata": "RIX",
+   "icao": "EVRA",
+   "ourairports_ident": "EVRA",
+   "type": "international",
+   "status": "active",
+   "lat": 56.92075,
+   "lon": 23.97071,
+   "elevation_ft": 36,
+   "runways": [
+    {
+     "ident": "18/36",
+     "heading_deg": 185.16,
+     "heading_deg_true": 185.16,
+     "length_m": 3200,
+     "width_m": 45,
+     "surface": "asphalt",
+     "thresholds": {
+      "18": [
+       23.973078,
+       56.935069
+      ],
+      "36": [
+       23.968356,
+       56.90645
+      ]
+     },
+     "source": "eaip_lv"
+    }
+   ],
+   "annual_passengers": 7100000,
+   "passengers_year": 2025,
+   "passengers_source": "rix_2025_press",
+   "note": "2025: ~7.1 M pasažieru, ~63 000 lidojumu (2024: 7.12 M, 63 186). Vienīgā LV lidosta ar regulāriem reisiem."
+  },
+  {
+   "name": "Liepājas starptautiskā lidosta / Liepāja International Airport",
+   "iata": "LPX",
+   "icao": "EVLA",
+   "ourairports_ident": "EVLA",
+   "type": "regional",
+   "status": "active",
+   "lat": 56.5175,
+   "lon": 21.0969,
+   "elevation_ft": 16,
+   "runways": [
+    {
+     "ident": "06/24",
+     "heading_deg": 70.3,
+     "heading_deg_true": 70.3,
+     "length_m": 2002,
+     "width_m": 40,
+     "surface": "asphalt",
+     "thresholds": {
+      "06": [
+       21.081733,
+       56.514494
+      ],
+      "24": [
+       21.112356,
+       56.520553
+      ]
+     },
+     "source": "eaip_lv"
+    }
+   ],
+   "annual_passengers": 14082,
+   "passengers_year": 2019,
+   "passengers_source": "wiki_lpx",
+   "note": "Regulāro reisu nav kopš 2020; 2024. g. airBaltic īslaicīgi pop-up reisi (WRC/Summer Sound). 2025: 154 neregulārie lidojumi; airBaltic Pilot Academy ~4000 mācību lidojumu/gadā."
+  },
+  {
+   "name": "Ventspils starptautiskā lidosta / Ventspils International Airport",
+   "iata": "VNT",
+   "icao": "EVVA",
+   "ourairports_ident": "EVVA",
+   "type": "regional",
+   "status": "active",
+   "lat": 57.3578,
+   "lon": 21.5442,
+   "elevation_ft": 19,
+   "runways": [
+    {
+     "ident": "03/21",
+     "heading_deg": 35.49,
+     "heading_deg_true": 35.49,
+     "length_m": 1298,
+     "width_m": 32,
+     "surface": "concrete/asphalt",
+     "thresholds": {
+      "03": [
+       21.537906,
+       57.353053
+      ],
+      "21": [
+       21.550425,
+       57.362547
+      ]
+     },
+     "source": "eaip_lv"
+    }
+   ],
+   "annual_passengers": null,
+   "passengers_year": null,
+   "passengers_source": null,
+   "note": "Regulāro reisu nav; GA, meklēšana un glābšana (SAR) — sabiedriskā pakalpojuma saistības pagarinātas līdz 2027-12-31."
+  },
+  {
+   "name": "Daugavpils lidosta / Daugavpils International Airport",
+   "iata": "DGP",
+   "icao": "EVDA",
+   "ourairports_ident": "LV-8040",
+   "type": "regional",
+   "status": "inactive_under_development",
+   "lat": 55.94472,
+   "lon": 26.665,
+   "elevation_ft": 398,
+   "runways": [
+    {
+     "ident": "02/20",
+     "heading_deg": 20.0,
+     "heading_note": "approx_from_designator_magnetic",
+     "length_m": 2500,
+     "width_m": 45,
+     "surface": "concrete",
+     "thresholds": null,
+     "source": "ourairports"
+    }
+   ],
+   "annual_passengers": null,
+   "passengers_year": null,
+   "passengers_source": null,
+   "note": "Bijušais militārais lidlauks; civilās lidostas projekts ilgstoši plānošanas stadijā, regulāru lidojumu nav. eAIP Latvia AD 2 sadaļā nav publicēts."
+  },
+  {
+   "name": "Lielvārdes aviācijas bāze / Lielvārde Air Base",
+   "iata": null,
+   "icao": "EVGA",
+   "ourairports_ident": "EVGA",
+   "type": "military",
+   "status": "active",
+   "lat": 56.7783,
+   "lon": 24.8539,
+   "elevation_ft": 200,
+   "runways": [
+    {
+     "ident": "18/36",
+     "heading_deg": 187.1,
+     "heading_deg_true": 187.1,
+     "length_m": 2500,
+     "width_m": 45,
+     "surface": "concrete/asphalt",
+     "thresholds": {
+      "18": [
+       24.856406,
+       56.790183
+      ],
+      "36": [
+       24.85135,
+       56.767897
+      ]
+     },
+     "source": "eaip_lv"
+    }
+   ],
+   "annual_passengers": null,
+   "passengers_year": null,
+   "passengers_source": null,
+   "note": "NBS Aviācijas bāze, NATO sabiedroto rotācijas (A-10, F-16, helikopteri, MQ-9 u.c.)."
+  },
+  {
+   "name": "Jūrmalas lidosta (Tukums) / Jūrmala Airport",
+   "iata": null,
+   "icao": "EVJA",
+   "ourairports_ident": "EVTA",
+   "type": "airfield",
+   "status": "active",
+   "lat": 56.9422,
+   "lon": 23.2239,
+   "elevation_ft": 220,
+   "runways": [
+    {
+     "ident": "13/31",
+     "heading_deg": 130.0,
+     "length_m": 2498,
+     "width_m": 40,
+     "surface": "ASP",
+     "thresholds": null,
+     "source": "ourairports",
+     "heading_note": "approx_from_designator_magnetic"
+    }
+   ],
+   "annual_passengers": null,
+   "passengers_year": null,
+   "passengers_source": null,
+   "note": "Bijušais militārais lidlauks pie Tukuma (ICAO EVJA; OurAirports ident EVTA; Wikipedia IATA QUJ — nav pārbaudīts). GA, uzņēmumu aviācija."
+  },
+  {
+   "name": "Spilves lidlauks / Spilve Aerodrome",
+   "iata": null,
+   "icao": "EVRS",
+   "ourairports_ident": "EVRS",
+   "type": "airfield",
+   "status": "active",
+   "lat": 56.9911,
+   "lon": 24.075,
+   "elevation_ft": 3,
+   "runways": [
+    {
+     "ident": "14/32",
+     "heading_deg": 148.2,
+     "length_m": 1000,
+     "width_m": 23,
+     "surface": "ASP",
+     "thresholds": null,
+     "source": "ourairports"
+    }
+   ],
+   "annual_passengers": null,
+   "passengers_year": null,
+   "passengers_source": null,
+   "note": "Vēsturiskā Rīgas lidosta (1920.–1970. g.), tagad GA/helikopteri, ATZ Rīgas CTR ziemeļos."
+  },
+  {
+   "name": "Cēsu lidlauks (Vidzemes aeroklubs) / Cēsis Airfield",
+   "iata": null,
+   "icao": "EVCA",
+   "ourairports_ident": "LV-8043",
+   "type": "airfield",
+   "status": "active",
+   "lat": 57.32379,
+   "lon": 25.32323,
+   "elevation_ft": 367,
+   "runways": [],
+   "annual_passengers": null,
+   "passengers_year": null,
+   "passengers_source": null,
+   "note": null
+  },
+  {
+   "name": "Ikšķiles lidlauks / Ikšķile Airfield",
+   "iata": null,
+   "icao": "EVPA",
+   "ourairports_ident": "EVPA",
+   "type": "airfield",
+   "status": "active",
+   "lat": 56.81567,
+   "lon": 24.52432,
+   "elevation_ft": 64,
+   "runways": [],
+   "annual_passengers": null,
+   "passengers_year": null,
+   "passengers_source": null,
+   "note": null
+  },
+  {
+   "name": "Ādažu lidlauks / Ādaži Airfield",
+   "iata": null,
+   "icao": "EVAD",
+   "ourairports_ident": "EVAD",
+   "type": "airfield",
+   "status": "active",
+   "lat": 57.09859,
+   "lon": 24.26672,
+   "elevation_ft": 8,
+   "runways": [
+    {
+     "ident": "15L/33R",
+     "heading_deg": 150.0,
+     "length_m": null,
+     "width_m": null,
+     "surface": "G",
+     "thresholds": null,
+     "source": "ourairports",
+     "heading_note": "approx_from_designator_magnetic"
+    },
+    {
+     "ident": "15R/33L",
+     "heading_deg": 150.0,
+     "length_m": 649,
+     "width_m": null,
+     "surface": "A",
+     "thresholds": null,
+     "source": "ourairports",
+     "heading_note": "approx_from_designator_magnetic"
+    }
+   ],
+   "annual_passengers": null,
+   "passengers_year": null,
+   "passengers_source": null,
+   "note": "Zāles skrejceļi, militārā poligona tuvumā."
+  },
+  {
+   "name": "Jēkabpils lidlauks / Jēkabpils Air Base",
+   "iata": null,
+   "icao": "EVKA",
+   "ourairports_ident": "EVKA",
+   "type": "airfield",
+   "status": "active",
+   "lat": 56.5347,
+   "lon": 25.8925,
+   "elevation_ft": 289,
+   "runways": [
+    {
+     "ident": "07/25",
+     "heading_deg": 70.0,
+     "length_m": 720,
+     "width_m": 40,
+     "surface": "CON",
+     "thresholds": null,
+     "source": "ourairports",
+     "heading_note": "approx_from_designator_magnetic"
+    }
+   ],
+   "annual_passengers": null,
+   "passengers_year": null,
+   "passengers_source": null,
+   "note": "Bijusī militārā bāze, tagad GA/lauksaimniecības aviācija."
+  },
+  {
+   "name": "Rēzeknes lidlauks / Rēzekne Airfield",
+   "iata": null,
+   "icao": "EVNA",
+   "ourairports_ident": "LV-8042",
+   "type": "airfield",
+   "status": "inactive",
+   "lat": 56.55639,
+   "lon": 27.21278,
+   "elevation_ft": null,
+   "runways": [],
+   "annual_passengers": null,
+   "passengers_year": null,
+   "passengers_source": null,
+   "note": "OurAirports: slēgts; Wikipedia: civilais aerodroms EVNA. Skrejceļa dati nav pieejami."
+  },
+  {
+   "name": "Limbažu lidlauks / Limbaži Airfield",
+   "iata": null,
+   "icao": "EVAH",
+   "ourairports_ident": "EVAH",
+   "type": "airfield",
+   "status": "active",
+   "lat": 57.48548,
+   "lon": 24.67238,
+   "elevation_ft": 211,
+   "runways": [
+    {
+     "ident": "17/35",
+     "heading_deg": 170.0,
+     "length_m": 381,
+     "width_m": 15,
+     "surface": "ASP",
+     "thresholds": null,
+     "source": "ourairports",
+     "heading_note": "approx_from_designator_magnetic"
+    }
+   ],
+   "annual_passengers": null,
+   "passengers_year": null,
+   "passengers_source": null,
+   "note": null
+  },
+  {
+   "name": "Talsu lidlauks / Talsi Airfield",
+   "iata": null,
+   "icao": "EVTE",
+   "ourairports_ident": "EVTE",
+   "type": "airfield",
+   "status": "active",
+   "lat": 57.2544,
+   "lon": 22.56622,
+   "elevation_ft": null,
+   "runways": [
+    {
+     "ident": "03/21",
+     "heading_deg": 30.0,
+     "length_m": 385,
+     "width_m": 18,
+     "surface": "ASP",
+     "thresholds": null,
+     "source": "ourairports",
+     "heading_note": "approx_from_designator_magnetic"
+    }
+   ],
+   "annual_passengers": null,
+   "passengers_year": null,
+   "passengers_source": null,
+   "note": null
+  },
+  {
+   "name": "Valmieras lidlauks / Valmiera Airfield",
+   "iata": null,
+   "icao": null,
+   "ourairports_ident": "LV-0009",
+   "type": "airfield",
+   "status": "active",
+   "lat": 57.55855,
+   "lon": 25.4443,
+   "elevation_ft": 190,
+   "runways": [],
+   "annual_passengers": null,
+   "passengers_year": null,
+   "passengers_source": null,
+   "note": "ICAO kods nav zināms (OurAirports ident)."
+  },
+  {
+   "name": "Lejasciema lidlauks / Lejasciems Airfield",
+   "iata": null,
+   "icao": null,
+   "ourairports_ident": "LV-0054",
+   "type": "airfield",
+   "status": "active",
+   "lat": 57.29098,
+   "lon": 26.61841,
+   "elevation_ft": 309,
+   "runways": [
+    {
+     "ident": "15/33",
+     "heading_deg": 150.0,
+     "length_m": 510,
+     "width_m": 20,
+     "surface": "grass",
+     "thresholds": null,
+     "source": "ourairports",
+     "heading_note": "approx_from_designator_magnetic"
+    }
+   ],
+   "annual_passengers": null,
+   "passengers_year": null,
+   "passengers_source": null,
+   "note": "ICAO kods nav zināms (OurAirports ident)."
+  }
+ ],
+ "routes": [
+  {
+   "from": "RIX",
+   "to_iata": "ALC",
+   "to_icao": "LEAL",
+   "city": "Alicante",
+   "airport": "Alicante-Elche Miguel Hernández Airport",
+   "country": "Spain",
+   "country_code": "ES",
+   "lat": 38.2822,
+   "lon": -0.55816,
+   "airlines": [
+    "Norwegian",
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 5,
+   "weekly_winter_2026_27": 5,
+   "weekly_summer_2026": 6,
+   "weekly_by_airline": {
+    "airBaltic": 3,
+    "Norwegian": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "AMS",
+   "to_icao": "EHAM",
+   "city": "Amsterdam",
+   "airport": "Amsterdam Airport Schiphol",
+   "country": "Netherlands",
+   "country_code": "NL",
+   "lat": 52.3086,
+   "lon": 4.76389,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 12,
+   "weekly_winter_2026_27": 12,
+   "weekly_summer_2026": 15,
+   "weekly_by_airline": {
+    "airBaltic": 12
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "ATH",
+   "to_icao": "LGAV",
+   "city": "Athens",
+   "airport": "Athens Eleftherios Venizelos International Airport",
+   "country": "Greece",
+   "country_code": "GR",
+   "lat": 37.9364,
+   "lon": 23.9445,
+   "airlines": [
+    "Aegean Airlines",
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 4,
+   "weekly_winter_2026_27": 4,
+   "weekly_summer_2026": 7,
+   "weekly_by_airline": {
+    "airBaltic": 4,
+    "Aegean Airlines": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "BCN",
+   "to_icao": "LEBL",
+   "city": "Barcelona",
+   "airport": "Josep Tarradellas Barcelona-El Prat Airport",
+   "country": "Spain",
+   "country_code": "ES",
+   "lat": 41.2971,
+   "lon": 2.07846,
+   "airlines": [
+    "Ryanair",
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 10,
+   "weekly_winter_2026_27": 10,
+   "weekly_summer_2026": 12,
+   "weekly_by_airline": {
+    "airBaltic": 7,
+    "Ryanair": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "BER",
+   "to_icao": "EDDB",
+   "city": "Berlin",
+   "airport": "Berlin Brandenburg Airport",
+   "country": "Germany",
+   "country_code": "DE",
+   "lat": 52.36174,
+   "lon": 13.50234,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 10,
+   "weekly_winter_2026_27": 10,
+   "weekly_summer_2026": 12,
+   "weekly_by_airline": {
+    "airBaltic": 10
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "BLL",
+   "to_icao": "EKBI",
+   "city": "Billund",
+   "airport": "Billund Airport",
+   "country": "Denmark",
+   "country_code": "DK",
+   "lat": 55.74034,
+   "lon": 9.15702,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 4,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "BRU",
+   "to_icao": "EBBR",
+   "city": "Brussels",
+   "airport": "Brussels Airport",
+   "country": "Belgium",
+   "country_code": "BE",
+   "lat": 50.9014,
+   "lon": 4.48444,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 7,
+   "weekly_winter_2026_27": 7,
+   "weekly_summer_2026": 9,
+   "weekly_by_airline": {
+    "airBaltic": 7
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "OTP",
+   "to_icao": "LROP",
+   "city": "Bucharest",
+   "airport": "Bucharest Henri Coandă International Airport",
+   "country": "Romania",
+   "country_code": "RO",
+   "lat": 44.57179,
+   "lon": 26.10328,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 4,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "BUD",
+   "to_icao": "LHBP",
+   "city": "Budapest",
+   "airport": "Budapest Liszt Ferenc International Airport",
+   "country": "Hungary",
+   "country_code": "HU",
+   "lat": 47.43018,
+   "lon": 19.26239,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 5,
+   "weekly_winter_2026_27": 5,
+   "weekly_summer_2026": 6,
+   "weekly_by_airline": {
+    "airBaltic": 5
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "RMO",
+   "to_icao": "LUKK",
+   "city": "Chișinău",
+   "airport": "Chişinău International Airport",
+   "country": "Moldova",
+   "country_code": "MD",
+   "lat": 46.92774,
+   "lon": 28.9317,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 4,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "Kišiņeva; IATA kods agrāk KIV"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "CPH",
+   "to_icao": "EKCH",
+   "city": "Copenhagen",
+   "airport": "Copenhagen Kastrup Airport",
+   "country": "Denmark",
+   "country_code": "DK",
+   "lat": 55.6179,
+   "lon": 12.656,
+   "airlines": [
+    "Norwegian",
+    "SAS",
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 29,
+   "weekly_winter_2026_27": 29,
+   "weekly_summer_2026": 31,
+   "weekly_by_airline": {
+    "airBaltic": 10,
+    "Norwegian": 7,
+    "SAS": 12
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "DXB",
+   "to_icao": "OMDB",
+   "city": "Dubai",
+   "airport": "Dubai International Airport",
+   "country": "United Arab Emirates",
+   "country_code": "AE",
+   "lat": 25.24979,
+   "lon": 55.37099,
+   "airlines": [
+    "airBaltic",
+    "flydubai"
+   ],
+   "season": "year_round",
+   "weekly": 7,
+   "weekly_winter_2026_27": 7,
+   "weekly_summer_2026": 4,
+   "weekly_by_airline": {
+    "airBaltic": 3,
+    "flydubai": 4
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "flydubai no 2026-12-11"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "DUB",
+   "to_icao": "EIDW",
+   "city": "Dublin",
+   "airport": "Dublin Airport",
+   "country": "Ireland",
+   "country_code": "IE",
+   "lat": 53.42871,
+   "lon": -6.26212,
+   "airlines": [
+    "Ryanair",
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 11,
+   "weekly_winter_2026_27": 11,
+   "weekly_summer_2026": 12,
+   "weekly_by_airline": {
+    "airBaltic": 4,
+    "Ryanair": 7
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "airBaltic DUB beidzas 2027-01-04"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "DUS",
+   "to_icao": "EDDL",
+   "city": "Düsseldorf",
+   "airport": "Düsseldorf Airport",
+   "country": "Germany",
+   "country_code": "DE",
+   "lat": 51.2895,
+   "lon": 6.76678,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 7,
+   "weekly_winter_2026_27": 7,
+   "weekly_summer_2026": 9,
+   "weekly_by_airline": {
+    "airBaltic": 7
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": false,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "FRA",
+   "to_icao": "EDDF",
+   "city": "Frankfurt",
+   "airport": "Frankfurt Main Airport",
+   "country": "Germany",
+   "country_code": "DE",
+   "lat": 50.02671,
+   "lon": 8.55835,
+   "airlines": [
+    "Lufthansa",
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 22,
+   "weekly_winter_2026_27": 22,
+   "weekly_summer_2026": 24,
+   "weekly_by_airline": {
+    "airBaltic": 10,
+    "Lufthansa": 12
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "HAM",
+   "to_icao": "EDDH",
+   "city": "Hamburg",
+   "airport": "Hamburg Helmut Schmidt Airport",
+   "country": "Germany",
+   "country_code": "DE",
+   "lat": 53.6304,
+   "lon": 9.98823,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 7,
+   "weekly_winter_2026_27": 7,
+   "weekly_summer_2026": 9,
+   "weekly_by_airline": {
+    "airBaltic": 7
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": false,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "HEL",
+   "to_icao": "EFHK",
+   "city": "Helsinki",
+   "airport": "Helsinki Vantaa Airport",
+   "country": "Finland",
+   "country_code": "FI",
+   "lat": 60.31836,
+   "lon": 24.96334,
+   "airlines": [
+    "Finnair",
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 31,
+   "weekly_winter_2026_27": 31,
+   "weekly_summer_2026": 35,
+   "weekly_by_airline": {
+    "airBaltic": 14,
+    "Finnair": 17
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "IST",
+   "to_icao": "LTFM",
+   "city": "Istanbul",
+   "airport": "İstanbul Airport",
+   "country": "Turkey",
+   "country_code": "TR",
+   "lat": 41.27487,
+   "lon": 28.73214,
+   "airlines": [
+    "Turkish Airlines",
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 19,
+   "weekly_winter_2026_27": 19,
+   "weekly_summer_2026": 20,
+   "weekly_by_airline": {
+    "airBaltic": 5,
+    "Turkish Airlines": 14
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "LCA",
+   "to_icao": "LCLK",
+   "city": "Larnaca",
+   "airport": "Larnaca International Airport",
+   "country": "Cyprus",
+   "country_code": "CY",
+   "lat": 34.8751,
+   "lon": 33.6249,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 4,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "LIS",
+   "to_icao": "LPPT",
+   "city": "Lisbon",
+   "airport": "Lisbon Humberto Delgado Airport",
+   "country": "Portugal",
+   "country_code": "PT",
+   "lat": 38.7813,
+   "lon": -9.13592,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 4,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "LGW",
+   "to_icao": "EGKK",
+   "city": "London",
+   "airport": "London Gatwick Airport",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "lat": 51.14874,
+   "lon": -0.18574,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 14,
+   "weekly_winter_2026_27": 14,
+   "weekly_summer_2026": 18,
+   "weekly_by_airline": {
+    "airBaltic": 14
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": false,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "MAD",
+   "to_icao": "LEMD",
+   "city": "Madrid",
+   "airport": "Adolfo Suárez Madrid–Barajas Airport",
+   "country": "Spain",
+   "country_code": "ES",
+   "lat": 40.49341,
+   "lon": -3.57225,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 4,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "AGP",
+   "to_icao": "LEMG",
+   "city": "Málaga",
+   "airport": "Málaga-Costa del Sol Airport",
+   "country": "Spain",
+   "country_code": "ES",
+   "lat": 36.67823,
+   "lon": -4.50021,
+   "airlines": [
+    "Ryanair",
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 6,
+   "weekly_winter_2026_27": 6,
+   "weekly_summer_2026": 7,
+   "weekly_by_airline": {
+    "airBaltic": 3,
+    "Ryanair": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "MXP",
+   "to_icao": "LIMC",
+   "city": "Milan",
+   "airport": "Milan Malpensa International Airport",
+   "country": "Italy",
+   "country_code": "IT",
+   "lat": 45.6306,
+   "lon": 8.72811,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 6,
+   "weekly_winter_2026_27": 6,
+   "weekly_summer_2026": 8,
+   "weekly_by_airline": {
+    "airBaltic": 6
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": false,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "MUC",
+   "to_icao": "EDDM",
+   "city": "Munich",
+   "airport": "Munich Airport",
+   "country": "Germany",
+   "country_code": "DE",
+   "lat": 48.3538,
+   "lon": 11.7861,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 10,
+   "weekly_winter_2026_27": 10,
+   "weekly_summer_2026": 12,
+   "weekly_by_airline": {
+    "airBaltic": 10
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "NCE",
+   "to_icao": "LFMN",
+   "city": "Nice",
+   "airport": "Nice-Côte d'Azur Airport",
+   "country": "France",
+   "country_code": "FR",
+   "lat": 43.6584,
+   "lon": 7.21587,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 4,
+   "weekly_winter_2026_27": 4,
+   "weekly_summer_2026": 5,
+   "weekly_by_airline": {
+    "airBaltic": 4
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": false,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "OSL",
+   "to_icao": "ENGM",
+   "city": "Oslo",
+   "airport": "Oslo-Gardermoen International Airport",
+   "country": "Norway",
+   "country_code": "NO",
+   "lat": 60.1939,
+   "lon": 11.1004,
+   "airlines": [
+    "Norwegian",
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 17,
+   "weekly_winter_2026_27": 17,
+   "weekly_summer_2026": 19,
+   "weekly_by_airline": {
+    "airBaltic": 7,
+    "Norwegian": 10
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "OUL",
+   "to_icao": "EFOU",
+   "city": "Oulu",
+   "airport": "Oulu Airport",
+   "country": "Finland",
+   "country_code": "FI",
+   "lat": 64.9301,
+   "lon": 25.3546,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 5,
+   "weekly_winter_2026_27": 5,
+   "weekly_summer_2026": 6,
+   "weekly_by_airline": {
+    "airBaltic": 5
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": false,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "PLQ",
+   "to_icao": "EYPA",
+   "city": "Palanga",
+   "airport": "Palanga International Airport",
+   "country": "Lithuania",
+   "country_code": "LT",
+   "lat": 55.9732,
+   "lon": 21.0939,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 4,
+   "weekly_winter_2026_27": 4,
+   "weekly_summer_2026": 5,
+   "weekly_by_airline": {
+    "airBaltic": 4
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "CDG",
+   "to_icao": "LFPG",
+   "city": "Paris",
+   "airport": "Charles de Gaulle International Airport",
+   "country": "France",
+   "country_code": "FR",
+   "lat": 49.00896,
+   "lon": 2.55412,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 12,
+   "weekly_winter_2026_27": 12,
+   "weekly_summer_2026": 15,
+   "weekly_by_airline": {
+    "airBaltic": 12
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": false,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "PRG",
+   "to_icao": "LKPR",
+   "city": "Prague",
+   "airport": "Václav Havel Airport Prague",
+   "country": "Czech Republic",
+   "country_code": "CZ",
+   "lat": 50.10087,
+   "lon": 14.25991,
+   "airlines": [
+    "Ryanair",
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 8,
+   "weekly_winter_2026_27": 8,
+   "weekly_summer_2026": 9,
+   "weekly_by_airline": {
+    "airBaltic": 5,
+    "Ryanair": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "KEF",
+   "to_icao": "BIKF",
+   "city": "Reykjavík",
+   "airport": "Keflavik International Airport",
+   "country": "Iceland",
+   "country_code": "IS",
+   "lat": 63.985,
+   "lon": -22.6056,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 4,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "FCO",
+   "to_icao": "LIRF",
+   "city": "Rome",
+   "airport": "Rome–Fiumicino Leonardo da Vinci International Airport",
+   "country": "Italy",
+   "country_code": "IT",
+   "lat": 41.80453,
+   "lon": 12.252,
+   "airlines": [
+    "Ryanair",
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 10,
+   "weekly_winter_2026_27": 10,
+   "weekly_summer_2026": 12,
+   "weekly_by_airline": {
+    "airBaltic": 7,
+    "Ryanair": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "SOF",
+   "to_icao": "LBSF",
+   "city": "Sofia",
+   "airport": "Sofia Airport",
+   "country": "Bulgaria",
+   "country_code": "BG",
+   "lat": 42.69636,
+   "lon": 23.41767,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 4,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "ARN",
+   "to_icao": "ESSA",
+   "city": "Stockholm",
+   "airport": "Stockholm-Arlanda Airport",
+   "country": "Sweden",
+   "country_code": "SE",
+   "lat": 59.64849,
+   "lon": 17.92883,
+   "airlines": [
+    "Norwegian",
+    "Ryanair",
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 25,
+   "weekly_winter_2026_27": 25,
+   "weekly_summer_2026": 28,
+   "weekly_by_airline": {
+    "airBaltic": 12,
+    "Norwegian": 7,
+    "Ryanair": 6
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "TLL",
+   "to_icao": "EETN",
+   "city": "Tallinn",
+   "airport": "Lennart Meri Tallinn Airport",
+   "country": "Estonia",
+   "country_code": "EE",
+   "lat": 59.41325,
+   "lon": 24.83264,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 14,
+   "weekly_winter_2026_27": 14,
+   "weekly_summer_2026": 18,
+   "weekly_by_airline": {
+    "airBaltic": 14
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "TMP",
+   "to_icao": "EFTP",
+   "city": "Tampere",
+   "airport": "Tampere-Pirkkala Airport",
+   "country": "Finland",
+   "country_code": "FI",
+   "lat": 61.4141,
+   "lon": 23.6044,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 4,
+   "weekly_winter_2026_27": 4,
+   "weekly_summer_2026": 5,
+   "weekly_by_airline": {
+    "airBaltic": 4
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "TBS",
+   "to_icao": "UGTB",
+   "city": "Tbilisi",
+   "airport": "Tbilisi International Airport",
+   "country": "Georgia",
+   "country_code": "GE",
+   "lat": 41.6692,
+   "lon": 44.9547,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 4,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "TLV",
+   "to_icao": "LLBG",
+   "city": "Tel Aviv",
+   "airport": "Ben Gurion International Airport",
+   "country": "Israel",
+   "country_code": "IL",
+   "lat": 32.0114,
+   "lon": 34.8867,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 5,
+   "weekly_winter_2026_27": 5,
+   "weekly_summer_2026": 6,
+   "weekly_by_airline": {
+    "airBaltic": 5
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "TFS",
+   "to_icao": "GCTS",
+   "city": "Tenerife",
+   "airport": "Tenerife Sur Airport",
+   "country": "Spain",
+   "country_code": "ES",
+   "lat": 28.0445,
+   "lon": -16.5725,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 2,
+   "weekly_winter_2026_27": 2,
+   "weekly_summer_2026": 2,
+   "weekly_by_airline": {
+    "airBaltic": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "TKU",
+   "to_icao": "EFTU",
+   "city": "Turku",
+   "airport": "Turku Airport",
+   "country": "Finland",
+   "country_code": "FI",
+   "lat": 60.5141,
+   "lon": 22.2628,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 4,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "VIE",
+   "to_icao": "LOWW",
+   "city": "Vienna",
+   "airport": "Vienna International Airport",
+   "country": "Austria",
+   "country_code": "AT",
+   "lat": 48.1103,
+   "lon": 16.5697,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 12,
+   "weekly_winter_2026_27": 12,
+   "weekly_summer_2026": 15,
+   "weekly_by_airline": {
+    "airBaltic": 12
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": false,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "VNO",
+   "to_icao": "EYVI",
+   "city": "Vilnius",
+   "airport": "Vilnius International Airport",
+   "country": "Lithuania",
+   "country_code": "LT",
+   "lat": 54.6341,
+   "lon": 25.2858,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 14,
+   "weekly_winter_2026_27": 14,
+   "weekly_summer_2026": 18,
+   "weekly_by_airline": {
+    "airBaltic": 14
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "ZRH",
+   "to_icao": "LSZH",
+   "city": "Zurich",
+   "airport": "Zürich Airport",
+   "country": "Switzerland",
+   "country_code": "CH",
+   "lat": 47.45806,
+   "lon": 8.54806,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 5,
+   "weekly_winter_2026_27": 5,
+   "weekly_summer_2026": 6,
+   "weekly_by_airline": {
+    "airBaltic": 5
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "GVA",
+   "to_icao": "LSGG",
+   "city": "Geneva",
+   "airport": "Geneva International Airport",
+   "country": "Switzerland",
+   "country_code": "CH",
+   "lat": 46.2381,
+   "lon": 6.10895,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "winter",
+   "weekly": 2,
+   "weekly_winter_2026_27": 2,
+   "weekly_summer_2026": 0,
+   "weekly_by_airline": {
+    "airBaltic": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "LPA",
+   "to_icao": "GCLP",
+   "city": "Gran Canaria",
+   "airport": "Gran Canaria Airport",
+   "country": "Spain",
+   "country_code": "ES",
+   "lat": 27.9319,
+   "lon": -15.3866,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "winter",
+   "weekly": 2,
+   "weekly_winter_2026_27": 2,
+   "weekly_summer_2026": 0,
+   "weekly_by_airline": {
+    "airBaltic": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "HRG",
+   "to_icao": "HEGN",
+   "city": "Hurghada",
+   "airport": "Hurghada International Airport",
+   "country": "Egypt",
+   "country_code": "EG",
+   "lat": 27.17678,
+   "lon": 33.79669,
+   "airlines": [
+    "Skyline Express",
+    "airBaltic"
+   ],
+   "season": "winter",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 0,
+   "weekly_by_airline": {
+    "airBaltic": 2,
+    "Skyline Express": 1
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "Skyline Express — čarters"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "INN",
+   "to_icao": "LOWI",
+   "city": "Innsbruck",
+   "airport": "Innsbruck Airport",
+   "country": "Austria",
+   "country_code": "AT",
+   "lat": 47.26028,
+   "lon": 11.34389,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "winter",
+   "weekly": 1,
+   "weekly_winter_2026_27": 1,
+   "weekly_summer_2026": 0,
+   "weekly_by_airline": {
+    "airBaltic": 1
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "airBaltic INN beidzas 2026-12-20"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "KAO",
+   "to_icao": "EFKS",
+   "city": "Kuusamo",
+   "airport": "Kuusamo Airport",
+   "country": "Finland",
+   "country_code": "FI",
+   "lat": 65.9876,
+   "lon": 29.2394,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "winter",
+   "weekly": 1,
+   "weekly_winter_2026_27": 1,
+   "weekly_summer_2026": 0,
+   "weekly_by_airline": {
+    "airBaltic": 1
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "no 2026-12-11"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "RAK",
+   "to_icao": "GMMX",
+   "city": "Marrakesh",
+   "airport": "Marrakesh Menara Airport",
+   "country": "Morocco",
+   "country_code": "MA",
+   "lat": 31.60481,
+   "lon": -8.03579,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "winter",
+   "weekly": 2,
+   "weekly_winter_2026_27": 2,
+   "weekly_summer_2026": 0,
+   "weekly_by_airline": {
+    "airBaltic": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "SZG",
+   "to_icao": "LOWS",
+   "city": "Salzburg",
+   "airport": "Salzburg Airport",
+   "country": "Austria",
+   "country_code": "AT",
+   "lat": 47.7933,
+   "lon": 13.0043,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "winter",
+   "weekly": 1,
+   "weekly_winter_2026_27": 1,
+   "weekly_summer_2026": 0,
+   "weekly_by_airline": {
+    "airBaltic": 1
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "SSH",
+   "to_icao": "HESH",
+   "city": "Sharm El Sheikh",
+   "airport": "Sharm El Sheikh International Airport",
+   "country": "Egypt",
+   "country_code": "EG",
+   "lat": 27.97727,
+   "lon": 34.39472,
+   "airlines": [
+    "SkyUp Airlines",
+    "airBaltic"
+   ],
+   "season": "winter",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 0,
+   "weekly_by_airline": {
+    "airBaltic": 2,
+    "SkyUp Airlines": 1
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "SkyUp — čarters"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "TRN",
+   "to_icao": "LIMF",
+   "city": "Turin",
+   "airport": "Turin Airport",
+   "country": "Italy",
+   "country_code": "IT",
+   "lat": 45.2008,
+   "lon": 7.64963,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "winter",
+   "weekly": 1,
+   "weekly_winter_2026_27": 1,
+   "weekly_summer_2026": 0,
+   "weekly_by_airline": {
+    "airBaltic": 1
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "2027-01-30 … 2027-03-20, 1x/ned. (sestdienās)"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "FNC",
+   "to_icao": "LPMA",
+   "city": "Funchal",
+   "airport": "Cristiano Ronaldo International Airport",
+   "country": "Portugal",
+   "country_code": "PT",
+   "lat": 32.69781,
+   "lon": -16.77461,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "winter",
+   "weekly": 1,
+   "weekly_winter_2026_27": 1,
+   "weekly_summer_2026": 0,
+   "weekly_by_airline": {
+    "airBaltic": 1
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "FAO",
+   "to_icao": "LPFR",
+   "city": "Faro",
+   "airport": "Faro - Gago Coutinho International Airport",
+   "country": "Portugal",
+   "country_code": "PT",
+   "lat": 37.01591,
+   "lon": -7.97094,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "winter",
+   "weekly": 2,
+   "weekly_winter_2026_27": 2,
+   "weekly_summer_2026": 0,
+   "weekly_by_airline": {
+    "airBaltic": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "Jauns maršruts (Routesonline); sezona un biežums nav pārbaudīti"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "BEG",
+   "to_icao": "LYBE",
+   "city": "Belgrade",
+   "airport": "Belgrade Nikola Tesla Airport",
+   "country": "Serbia",
+   "country_code": "RS",
+   "lat": 44.8184,
+   "lon": 20.3091,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 2,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 2,
+   "weekly_by_airline": {
+    "airBaltic": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": false,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "BOJ",
+   "to_icao": "LBBG",
+   "city": "Burgas",
+   "airport": "Burgas Airport",
+   "country": "Bulgaria",
+   "country_code": "BG",
+   "lat": 42.56992,
+   "lon": 27.51517,
+   "airlines": [
+    "Norwegian",
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 5,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 5,
+   "weekly_by_airline": {
+    "airBaltic": 3,
+    "Norwegian": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "CTA",
+   "to_icao": "LICC",
+   "city": "Catania",
+   "airport": "Catania-Fontanarossa Airport",
+   "country": "Italy",
+   "country_code": "IT",
+   "lat": 37.4668,
+   "lon": 15.0664,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 2,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 2,
+   "weekly_by_airline": {
+    "airBaltic": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "CFU",
+   "to_icao": "LGKR",
+   "city": "Corfu",
+   "airport": "Corfu Ioannis Kapodistrias International Airport",
+   "country": "Greece",
+   "country_code": "GR",
+   "lat": 39.60145,
+   "lon": 19.91218,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 2,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 2,
+   "weekly_by_airline": {
+    "airBaltic": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "DBV",
+   "to_icao": "LDDU",
+   "city": "Dubrovnik",
+   "airport": "Dubrovnik Ruđer Bošković Airport",
+   "country": "Croatia",
+   "country_code": "HR",
+   "lat": 42.56225,
+   "lon": 18.26554,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 3,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "HER",
+   "to_icao": "LGIR",
+   "city": "Heraklion",
+   "airport": "Heraklion International Nikos Kazantzakis Airport",
+   "country": "Greece",
+   "country_code": "GR",
+   "lat": 35.3397,
+   "lon": 25.1803,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 3,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "LJU",
+   "to_icao": "LJLJ",
+   "city": "Ljubljana",
+   "airport": "Ljubljana Jože Pučnik Airport",
+   "country": "Slovenia",
+   "country_code": "SI",
+   "lat": 46.2237,
+   "lon": 14.4576,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 2,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 2,
+   "weekly_by_airline": {
+    "airBaltic": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "ziemas reisi atcelti (aeroroutes)"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "NAP",
+   "to_icao": "LIRN",
+   "city": "Naples",
+   "airport": "Naples International Airport",
+   "country": "Italy",
+   "country_code": "IT",
+   "lat": 40.886,
+   "lon": 14.2908,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 3,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "PMI",
+   "to_icao": "LEPA",
+   "city": "Palma de Mallorca",
+   "airport": "Palma de Mallorca Airport",
+   "country": "Spain",
+   "country_code": "ES",
+   "lat": 39.5517,
+   "lon": 2.73881,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 3,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "PSA",
+   "to_icao": "LIRP",
+   "city": "Pisa",
+   "airport": "Pisa International Airport",
+   "country": "Italy",
+   "country_code": "IT",
+   "lat": 43.6839,
+   "lon": 10.3927,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 3,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "OPO",
+   "to_icao": "LPPR",
+   "city": "Porto",
+   "airport": "Francisco de Sá Carneiro Airport",
+   "country": "Portugal",
+   "country_code": "PT",
+   "lat": 41.2481,
+   "lon": -8.68139,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 2,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 2,
+   "weekly_by_airline": {
+    "airBaltic": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "RHO",
+   "to_icao": "LGRP",
+   "city": "Rhodes",
+   "airport": "Rhodes International Airport \"Diagoras\"",
+   "country": "Greece",
+   "country_code": "GR",
+   "lat": 36.4054,
+   "lon": 28.0862,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 2,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 2,
+   "weekly_by_airline": {
+    "airBaltic": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "SPU",
+   "to_icao": "LDSP",
+   "city": "Split",
+   "airport": "Split Saint Jerome Airport",
+   "country": "Croatia",
+   "country_code": "HR",
+   "lat": 43.5389,
+   "lon": 16.298,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 3,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": false,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "SKG",
+   "to_icao": "LGTS",
+   "city": "Thessaloniki",
+   "airport": "Thessaloniki Macedonia International Airport",
+   "country": "Greece",
+   "country_code": "GR",
+   "lat": 40.51928,
+   "lon": 22.97001,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 2,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 2,
+   "weekly_by_airline": {
+    "airBaltic": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "TIA",
+   "to_icao": "LATI",
+   "city": "Tirana",
+   "airport": "Tirana International Airport Mother Teresa",
+   "country": "Albania",
+   "country_code": "AL",
+   "lat": 41.4147,
+   "lon": 19.7206,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 2,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 2,
+   "weekly_by_airline": {
+    "airBaltic": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "TIV",
+   "to_icao": "LYTV",
+   "city": "Tivat",
+   "airport": "Tivat Airport",
+   "country": "Montenegro",
+   "country_code": "ME",
+   "lat": 42.4047,
+   "lon": 18.7233,
+   "airlines": [
+    "Air Montenegro",
+    "Norwegian",
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 6,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 6,
+   "weekly_by_airline": {
+    "airBaltic": 3,
+    "Norwegian": 2,
+    "Air Montenegro": 1
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "Air Montenegro — čarters"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "VCE",
+   "to_icao": "LIPZ",
+   "city": "Venice",
+   "airport": "Venice Marco Polo Airport",
+   "country": "Italy",
+   "country_code": "IT",
+   "lat": 45.5053,
+   "lon": 12.3519,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 4,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 4,
+   "weekly_by_airline": {
+    "airBaltic": 4
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "VRN",
+   "to_icao": "LIPX",
+   "city": "Verona",
+   "airport": "Verona Villafranca Valerio Catullo Airport",
+   "country": "Italy",
+   "country_code": "IT",
+   "lat": 45.39496,
+   "lon": 10.8873,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 2,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 2,
+   "weekly_by_airline": {
+    "airBaltic": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "WAW",
+   "to_icao": "EPWA",
+   "city": "Warsaw",
+   "airport": "Warsaw Chopin Airport",
+   "country": "Poland",
+   "country_code": "PL",
+   "lat": 52.1657,
+   "lon": 20.9671,
+   "airlines": [
+    "LOT Polish Airlines",
+    "airBaltic"
+   ],
+   "season": "year_round",
+   "weekly": 18,
+   "weekly_winter_2026_27": 18,
+   "weekly_summer_2026": 25,
+   "weekly_by_airline": {
+    "LOT Polish Airlines": 18,
+    "airBaltic": 7
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "AYT",
+   "to_icao": "LTAI",
+   "city": "Antalya",
+   "airport": "Antalya International Airport",
+   "country": "Turkey",
+   "country_code": "TR",
+   "lat": 36.8987,
+   "lon": 30.8005,
+   "airlines": [
+    "Freebird Airlines",
+    "Mavi Gök Airlines",
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 5,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 5,
+   "weekly_by_airline": {
+    "airBaltic": 2,
+    "Freebird Airlines": 2,
+    "Mavi Gök Airlines": 1
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "Freebird/Mavi Gök — čarteri"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "EVN",
+   "to_icao": "UDYZ",
+   "city": "Yerevan",
+   "airport": "Zvartnots International Airport",
+   "country": "Armenia",
+   "country_code": "AM",
+   "lat": 40.14894,
+   "lon": 44.39789,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 3,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "airBaltic": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": false,
+   "note": "S26 atjaunots (airwaysmag)"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "KUN",
+   "to_icao": "EYKA",
+   "city": "Kaunas",
+   "airport": "Kaunas International Airport",
+   "country": "Lithuania",
+   "country_code": "LT",
+   "lat": 54.96397,
+   "lon": 24.08582,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 5,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 5,
+   "weekly_by_airline": {
+    "airBaltic": 5
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": false,
+   "note": "S26 jauns (airwaysmag); W26 sarakstā nav"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "SUF",
+   "to_icao": "LICA",
+   "city": "Lamezia Terme",
+   "airport": "Lamezia Terme Sant'Eufemia International Airport",
+   "country": "Italy",
+   "country_code": "IT",
+   "lat": 38.90621,
+   "lon": 16.24601,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 1,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 1,
+   "weekly_by_airline": {
+    "airBaltic": 1
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "čarters"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "GPA",
+   "to_icao": "LGRX",
+   "city": "Patras",
+   "airport": "Patras Araxos Agamemnon Airport",
+   "country": "Greece",
+   "country_code": "GR",
+   "lat": 38.1511,
+   "lon": 21.4256,
+   "airlines": [
+    "airBaltic"
+   ],
+   "season": "summer",
+   "weekly": 1,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 1,
+   "weekly_by_airline": {
+    "airBaltic": 1
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "čarters"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "AAR",
+   "to_icao": "EKAH",
+   "city": "Aarhus",
+   "airport": "Aarhus Airport",
+   "country": "Denmark",
+   "country_code": "DK",
+   "lat": 56.30333,
+   "lon": 10.61829,
+   "airlines": [
+    "Ryanair"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "Ryanair": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "BGY",
+   "to_icao": "LIME",
+   "city": "Milan-Bergamo",
+   "airport": "Il Caravaggio International Airport",
+   "country": "Italy",
+   "country_code": "IT",
+   "lat": 45.66936,
+   "lon": 9.70885,
+   "airlines": [
+    "Heston Airlines",
+    "Ryanair"
+   ],
+   "season": "year_round",
+   "weekly": 4,
+   "weekly_winter_2026_27": 4,
+   "weekly_summer_2026": 5,
+   "weekly_by_airline": {
+    "Ryanair": 4,
+    "Heston Airlines": 1
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "Heston — čarters"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "CRL",
+   "to_icao": "EBCI",
+   "city": "Charleroi",
+   "airport": "Brussels South Charleroi Airport",
+   "country": "Belgium",
+   "country_code": "BE",
+   "lat": 50.46196,
+   "lon": 4.45956,
+   "airlines": [
+    "Ryanair"
+   ],
+   "season": "year_round",
+   "weekly": 4,
+   "weekly_winter_2026_27": 4,
+   "weekly_summer_2026": 4,
+   "weekly_by_airline": {
+    "Ryanair": 4
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "EMA",
+   "to_icao": "EGNX",
+   "city": "East Midlands",
+   "airport": "East Midlands Airport",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "lat": 52.8311,
+   "lon": -1.32806,
+   "airlines": [
+    "Ryanair"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "Ryanair": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "EDI",
+   "to_icao": "EGPH",
+   "city": "Edinburgh",
+   "airport": "Edinburgh Airport",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "lat": 55.95014,
+   "lon": -3.37229,
+   "airlines": [
+    "Ryanair"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "Ryanair": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "KRK",
+   "to_icao": "EPKK",
+   "city": "Kraków",
+   "airport": "Kraków John Paul II International Airport",
+   "country": "Poland",
+   "country_code": "PL",
+   "lat": 50.0777,
+   "lon": 19.7848,
+   "airlines": [
+    "Ryanair"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "Ryanair": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "LBA",
+   "to_icao": "EGNM",
+   "city": "Leeds/Bradford",
+   "airport": "Leeds Bradford Airport",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "lat": 53.8659,
+   "lon": -1.66057,
+   "airlines": [
+    "Ryanair"
+   ],
+   "season": "year_round",
+   "weekly": 2,
+   "weekly_winter_2026_27": 2,
+   "weekly_summer_2026": 2,
+   "weekly_by_airline": {
+    "Ryanair": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "STN",
+   "to_icao": "EGSS",
+   "city": "London",
+   "airport": "London Stansted Airport",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "lat": 51.885,
+   "lon": 0.235,
+   "airlines": [
+    "Ryanair"
+   ],
+   "season": "year_round",
+   "weekly": 10,
+   "weekly_winter_2026_27": 10,
+   "weekly_summer_2026": 10,
+   "weekly_by_airline": {
+    "Ryanair": 10
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "MLA",
+   "to_icao": "LMML",
+   "city": "Malta",
+   "airport": "Malta International Airport",
+   "country": "Malta",
+   "country_code": "MT",
+   "lat": 35.84593,
+   "lon": 14.49155,
+   "airlines": [
+    "Ryanair"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "Ryanair": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "airBaltic MLA ziemā atcelts"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "MAN",
+   "to_icao": "EGCC",
+   "city": "Manchester",
+   "airport": "Manchester Airport",
+   "country": "United Kingdom",
+   "country_code": "GB",
+   "lat": 53.34938,
+   "lon": -2.27952,
+   "airlines": [
+    "Ryanair"
+   ],
+   "season": "year_round",
+   "weekly": 4,
+   "weekly_winter_2026_27": 4,
+   "weekly_summer_2026": 4,
+   "weekly_by_airline": {
+    "Ryanair": 4
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "FMM",
+   "to_icao": "EDJA",
+   "city": "Memmingen",
+   "airport": "Memmingen Allgau Airport",
+   "country": "Germany",
+   "country_code": "DE",
+   "lat": 47.98809,
+   "lon": 10.23825,
+   "airlines": [
+    "Ryanair"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "Ryanair": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "PFO",
+   "to_icao": "LCPH",
+   "city": "Paphos",
+   "airport": "Paphos International Airport",
+   "country": "Cyprus",
+   "country_code": "CY",
+   "lat": 34.718,
+   "lon": 32.4857,
+   "airlines": [
+    "Ryanair"
+   ],
+   "season": "year_round",
+   "weekly": 2,
+   "weekly_winter_2026_27": 2,
+   "weekly_summer_2026": 2,
+   "weekly_by_airline": {
+    "Ryanair": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "TRF",
+   "to_icao": "ENTO",
+   "city": "Sandefjord",
+   "airport": "Sandefjord Airport, Torp",
+   "country": "Norway",
+   "country_code": "NO",
+   "lat": 59.1867,
+   "lon": 10.2586,
+   "airlines": [
+    "Ryanair"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "Ryanair": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "Sandefjord-Torp"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "TSF",
+   "to_icao": "LIPH",
+   "city": "Venice-Treviso",
+   "airport": "Treviso Airport",
+   "country": "Italy",
+   "country_code": "IT",
+   "lat": 45.6484,
+   "lon": 12.1944,
+   "airlines": [
+    "Ryanair"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "Ryanair": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "Treviso (Venēcija)"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "CGN",
+   "to_icao": "EDDK",
+   "city": "Cologne",
+   "airport": "Cologne Bonn Airport",
+   "country": "Germany",
+   "country_code": "DE",
+   "lat": 50.8659,
+   "lon": 7.14274,
+   "airlines": [
+    "Ryanair"
+   ],
+   "season": "summer",
+   "weekly": 2,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 2,
+   "weekly_by_airline": {
+    "Ryanair": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "BGO",
+   "to_icao": "ENBR",
+   "city": "Bergen",
+   "airport": "Bergen Airport, Flesland",
+   "country": "Norway",
+   "country_code": "NO",
+   "lat": 60.2934,
+   "lon": 5.21814,
+   "airlines": [
+    "Norwegian"
+   ],
+   "season": "year_round",
+   "weekly": 2,
+   "weekly_winter_2026_27": 2,
+   "weekly_summer_2026": 2,
+   "weekly_by_airline": {
+    "Norwegian": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "airBaltic BGO beidzās 2026-08-29"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "TRD",
+   "to_icao": "ENVA",
+   "city": "Trondheim",
+   "airport": "Trondheim Airport, Værnes",
+   "country": "Norway",
+   "country_code": "NO",
+   "lat": 63.4578,
+   "lon": 10.924,
+   "airlines": [
+    "Norwegian"
+   ],
+   "season": "year_round",
+   "weekly": 2,
+   "weekly_winter_2026_27": 2,
+   "weekly_summer_2026": 2,
+   "weekly_by_airline": {
+    "Norwegian": 2
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": null
+  },
+  {
+   "from": "RIX",
+   "to_iata": "GOT",
+   "to_icao": "ESGG",
+   "city": "Gothenburg",
+   "airport": "Göteborg Landvetter Airport",
+   "country": "Sweden",
+   "country_code": "SE",
+   "lat": 57.6628,
+   "lon": 12.2798,
+   "airlines": [
+    "Norwegian"
+   ],
+   "season": "summer",
+   "weekly": 3,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "Norwegian": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "airBaltic GOT beidzās 2026-09-03"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "TAS",
+   "to_icao": "UTTT",
+   "city": "Tashkent",
+   "airport": "Tashkent International Airport",
+   "country": "Uzbekistan",
+   "country_code": "UZ",
+   "lat": 41.2579,
+   "lon": 69.2812,
+   "airlines": [
+    "FlyOne",
+    "Uzbekistan Airways"
+   ],
+   "season": "year_round",
+   "weekly": 3,
+   "weekly_winter_2026_27": 3,
+   "weekly_summer_2026": 3,
+   "weekly_by_airline": {
+    "Uzbekistan Airways": 2,
+    "FlyOne": 1
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "FlyOne ieraksts no Wikipedia — nav pārbaudīts"
+  },
+  {
+   "from": "RIX",
+   "to_iata": "LUX",
+   "to_icao": "ELLX",
+   "city": "Luxembourg",
+   "airport": "Luxembourg-Findel International Airport",
+   "country": "Luxembourg",
+   "country_code": "LU",
+   "lat": 49.62685,
+   "lon": 6.21213,
+   "airlines": [
+    "Luxair"
+   ],
+   "season": "planned",
+   "weekly": 0,
+   "weekly_winter_2026_27": 0,
+   "weekly_summer_2026": 0,
+   "weekly_by_airline": {
+    "Luxair": 3
+   },
+   "weekly_by_airline_note": "winter 2026/27 frequency for year-round/winter ops; summer-only ops = summer frequency",
+   "estimated": true,
+   "note": "Luxair no 2027-05-03 — nākotnē, nav ieskaitīts summās"
+  }
+ ],
+ "routes_summary": {
+  "season_current": "IATA winter 2026/27 (W26: 2026-10-25 … 2027-03-27)",
+  "destinations_total": 98,
+  "destinations_winter_2026_27": 73,
+  "destinations_summer_2026": 87,
+  "weekly_departures_winter_2026_27": 487,
+  "weekly_departures_summer_2026": 619,
+  "note": "Field 'weekly' = frequency in the season the route is operated (winter value for year-round routes). Do not sum 'weekly' over all routes as one week — use the season-specific fields. Liepāja/Ventspils/Daugavpils: no scheduled routes. Cross-check: airBaltic W26/27 RIX = 943 080 departure seats (Aviation Week) ≈ 300 dep/week at ~145 seats; this dataset has airBaltic winter ≈ 300/week. Summer values scale airBaltic year-round x1.25."
+ },
+ "rix_daily_movements": 173,
+ "rix_daily_movements_note": "2025: ~63 000 movements (take-offs + landings) / 365 ≈ 173; summer peak days ~220–250, winter ~140–150 (estimate). 2019 pre-COVID: 87 007.",
+ "rix_hourly_profile": [
+  0.432,
+  0.136,
+  0.032,
+  0.024,
+  0.048,
+  0.312,
+  0.856,
+  1.0,
+  0.72,
+  0.8,
+  1.0,
+  0.96,
+  0.8,
+  0.72,
+  0.84,
+  0.92,
+  0.84,
+  0.8,
+  0.744,
+  0.76,
+  0.72,
+  0.8,
+  0.976,
+  0.76
+ ],
+ "rix_hourly_profile_meta": {
+  "timezone": "Europe/Riga local time (EET UTC+2 / EEST UTC+3); index 0 = 00:00–00:59",
+  "normalisation": "max = 1.0 (movements = departures + arrivals)",
+  "departures_share": [
+   0.004,
+   0.002,
+   0.001,
+   0.001,
+   0.004,
+   0.035,
+   0.1,
+   0.105,
+   0.05,
+   0.04,
+   0.06,
+   0.07,
+   0.06,
+   0.045,
+   0.045,
+   0.055,
+   0.06,
+   0.06,
+   0.049,
+   0.05,
+   0.04,
+   0.03,
+   0.024,
+   0.01
+  ],
+  "arrivals_share": [
+   0.05,
+   0.015,
+   0.003,
+   0.002,
+   0.002,
+   0.004,
+   0.007,
+   0.02,
+   0.04,
+   0.06,
+   0.065,
+   0.05,
+   0.04,
+   0.045,
+   0.06,
+   0.06,
+   0.045,
+   0.04,
+   0.044,
+   0.045,
+   0.05,
+   0.07,
+   0.098,
+   0.085
+  ],
+  "calibration_check_departures": {
+   "day_07_19": 0.699,
+   "evening_19_23": 0.144,
+   "night_23_07": 0.157,
+   "target_2024": {
+    "day": 0.699,
+    "evening": 0.144,
+    "night": 0.157
+   }
+  },
+  "calibration_check_arrivals": {
+   "day_07_19": 0.569,
+   "evening_19_23": 0.263,
+   "night_23_07": 0.168,
+   "target_2024": {
+    "day": 0.569,
+    "evening": 0.263,
+    "night": 0.168
+   }
+  },
+  "estimated": true,
+  "basis": "Time-band totals from RIX Noise Reduction Action Plan 2024 (via Master Plan env. report Table 7); DDFS peaks: departures 07:00, arrivals 22:00 (Master Plan); airBaltic hub waves (morning departure bank 06–08, midday bank 10–12, afternoon 14–17, late arrival bank 21–00). Hour-level shape is an estimate."
+ },
+ "overflights": [
+  {
+   "name": "Helsinki/Tallinn ↔ Frankfurt/Rietumeiropa (Baltijas jūras rietumu daļa, Kurzeme)",
+   "entry": [
+    21.975,
+    58.3
+   ],
+   "exit": [
+    20.501,
+    57.427
+   ],
+   "per_day": 80,
+   "fl": "FL360",
+   "estimated": true,
+   "confidence": "medium",
+   "path_hint": [
+    [
+     24.963,
+     60.317
+    ],
+    [
+     21.3,
+     57.8
+    ],
+    [
+     8.57,
+     50.033
+    ]
+   ],
+   "note": "Finnair/LH/airBaltic HEL/TLL–DE/BENELUX/FR; plūsma iet gar Kurzemes krastu un jūru (Rīgas FIR)."
+  },
+  {
+   "name": "Helsinki ↔ Minhene/Vīne/Cīrihe (Centrāleiropa)",
+   "entry": [
+    23.523,
+    58.299
+   ],
+   "exit": [
+    21.278,
+    55.401
+   ],
+   "per_day": 65,
+   "fl": "FL370",
+   "estimated": true,
+   "confidence": "medium",
+   "path_hint": [
+    [
+     24.963,
+     60.317
+    ],
+    [
+     23.0,
+     57.5
+    ],
+    [
+     16.57,
+     48.11
+    ]
+   ],
+   "note": "Diagonāli pāri Rīgas jūras līcim un Zemgalei uz Lietuvu/Poliju."
+  },
+  {
+   "name": "Helsinki/Tallinn ↔ Varšava/Prāga/Krakova",
+   "entry": [
+    24.158,
+    58.3
+   ],
+   "exit": [
+    22.612,
+    55.401
+   ],
+   "per_day": 45,
+   "fl": "FL350",
+   "estimated": true,
+   "confidence": "low",
+   "path_hint": [
+    [
+     24.963,
+     60.317
+    ],
+    [
+     23.9,
+     57.6
+    ],
+    [
+     20.967,
+     52.166
+    ]
+   ],
+   "note": "Gandrīz ziemeļi–dienvidi, pāri Rīgai rietumos."
+  },
+  {
+   "name": "Helsinki/Tallinn ↔ Turcija/Tuvie Austrumi/Balkāni (apiet Baltkrieviju un Ukrainu)",
+   "entry": [
+    25.137,
+    58.299
+   ],
+   "exit": [
+    24.578,
+    55.4
+   ],
+   "per_day": 95,
+   "fl": "FL360",
+   "estimated": true,
+   "confidence": "medium",
+   "path_hint": [
+    [
+     24.963,
+     60.317
+    ],
+    [
+     25.2,
+     57.5
+    ],
+    [
+     24.2,
+     54.0
+    ],
+    [
+     22.019,
+     50.11
+    ],
+    [
+     28.752,
+     41.275
+    ]
+   ],
+   "note": "Pēc 2022. g. austrumu gaisa telpas slēgšanas plūsma 'saspiesta' koridorā Latvija–Lietuva–Polija–Rumānija."
+  },
+  {
+   "name": "Āzija (caur Krieviju, Somu līcis) ↔ Centrāleiropa/Rietumeiropa",
+   "entry": [
+    22.6,
+    58.3
+   ],
+   "exit": [
+    20.501,
+    56.299
+   ],
+   "per_day": 50,
+   "fl": "FL350",
+   "estimated": true,
+   "confidence": "low",
+   "path_hint": [
+    [
+     30.262,
+     59.8
+    ],
+    [
+     22.6,
+     58.3
+    ],
+    [
+     21.0,
+     56.5
+    ],
+    [
+     8.57,
+     50.033
+    ]
+   ],
+   "note": "Ķīnas aviokompānijas (Air China, China Eastern, Hainan, China Southern, Central Airlines kravas) — LGS top lietotāji; maršruta ģeometrija aptuvena."
+  },
+  {
+   "name": "Krievija ↔ Kaļiņingrada (starptautiskie ūdeņi virs Baltijas jūras)",
+   "entry": [
+    21.045,
+    58.3
+   ],
+   "exit": [
+    20.578,
+    55.4
+   ],
+   "per_day": 12,
+   "fl": "FL310",
+   "estimated": true,
+   "confidence": "low",
+   "path_hint": [
+    [
+     21.6,
+     59.4
+    ],
+    [
+     20.9,
+     58.0
+    ],
+    [
+     20.55,
+     56.4
+    ],
+    [
+     20.592,
+     54.89
+    ]
+   ],
+   "note": "Aeroflot/Rossiya; drīkst lidot tikai virs neitrāliem ūdeņiem Rīgas FIR rietumu daļā — kartes rietumu malā."
+  },
+  {
+   "name": "Stokholma/Oslo ↔ Viļņa/Kauņa",
+   "entry": [
+    20.502,
+    58.093
+   ],
+   "exit": [
+    24.32,
+    55.401
+   ],
+   "per_day": 18,
+   "fl": "FL320",
+   "estimated": true,
+   "confidence": "low",
+   "path_hint": [
+    [
+     17.919,
+     59.652
+    ],
+    [
+     25.288,
+     54.634
+    ]
+   ],
+   "note": "Pāri Kurzemei un Zemgalei uz dienvidaustrumiem."
+  },
+  {
+   "name": "Skandināvija ↔ Turcija/Tuvie Austrumi/Kaukāzs",
+   "entry": [
+    20.502,
+    57.815
+   ],
+   "exit": [
+    22.433,
+    55.4
+   ],
+   "per_day": 40,
+   "fl": "FL370",
+   "estimated": true,
+   "confidence": "low",
+   "path_hint": [
+    [
+     11.1,
+     60.194
+    ],
+    [
+     21.5,
+     57.5
+    ],
+    [
+     23.0,
+     54.0
+    ],
+    [
+     22.019,
+     50.11
+    ],
+    [
+     28.752,
+     41.275
+    ]
+   ],
+   "note": "Apiet Baltkrieviju caur Lietuvu/Poliju."
+  },
+  {
+   "name": "Tallinn ↔ Rietumeiropa (Amsterdama/Londona caur Kurzemi)",
+   "entry": [
+    23.048,
+    58.3
+   ],
+   "exit": [
+    20.502,
+    57.283
+   ],
+   "per_day": 35,
+   "fl": "FL350",
+   "estimated": true,
+   "confidence": "low",
+   "path_hint": [
+    [
+     24.833,
+     59.413
+    ],
+    [
+     22.0,
+     57.6
+    ],
+    [
+     4.764,
+     52.308
+    ]
+   ],
+   "note": "Daļa TLL plūsmas iet pār Kurzemi uz DR."
+  },
+  {
+   "name": "Helsinki/Tallinn ↔ Viļņa/Kauņa (reģionālie)",
+   "entry": [
+    25.4,
+    58.3
+   ],
+   "exit": [
+    25.336,
+    55.4
+   ],
+   "per_day": 12,
+   "fl": "FL290",
+   "estimated": true,
+   "confidence": "low",
+   "path_hint": [
+    [
+     24.963,
+     60.317
+    ],
+    [
+     25.5,
+     57.8
+    ],
+    [
+     25.288,
+     54.634
+    ]
+   ],
+   "note": "Zemāki līmeņi, mazāki lidaparāti."
+  }
+ ],
+ "overflights_meta": {
+  "latvia_ifr_flights_2025": 238000,
+  "rix_movements_2025": 63000,
+  "estimated_overflights_per_day": 471,
+  "sum_per_day_of_listed_flows": 452,
+  "method": "Overflights ≈ Eurocontrol state IFR flights (238k) − RIX movements (63k) − other LV aerodromes (~3k) ≈ 172k/yr ≈ 470/day. Split between flows is an expert estimate from geography (closed RU/BY/UA airspace), LGS top-user list (airBaltic 14%, Finnair 10%, Air China 7%, China Eastern 6%, Ryanair 5%, …) and typical city pairs. Entry/exit points = great-circle (with via points) clipped to bbox. Not real ATS routes.",
+  "eastern_border": "Latvijas–Krievijas/Baltkrievijas robeža: praktiski nav plūsmu (ES aizliegums RU/BY pārvadātājiem, ES/ASV pārvadātāji izvairās no RU/BY gaisa telpas). Vizualizācijā ~0–2 lidojumi/dienā (valsts/militārie, NATO patruļas).",
+  "unassigned_per_day": "≈ starpība starp estimated_overflights_per_day un sum_per_day_of_listed_flows — izkliedēta satiksme (biznesa aviācija, kravas, militārie, nelieli virzieni).",
+  "estimated": true
+ },
+ "runway_usage": {
+  "airport": "RIX",
+  "runway": "18/36 (true 185.16° / 005.15°), 3200 × 45 m",
+  "share": {
+   "18": 0.63,
+   "36": 0.37
+  },
+  "share_source": "rix_masterplan (noise modelling input: 'RWY Designation 18 - 63% / 36 - 37%')",
+  "prevailing_wind": "S–SW (METAR statistics: mean direction ~180°, mean speed ~7 kt) → RWY 18 (towards south) has headwind most often",
+  "rules": {
+   "selection": "ATC assigns runway most closely aligned to headwind; tailwind ≤5 kt allowed if crosswind ≤15 kt (eAIP EVRA AD 2.20 §5.1)",
+   "preferential_runway_system": {
+    "00:00-17:59": {
+     "takeoff": "18/36",
+     "landing": "18/36"
+    },
+    "18:00-23:59": {
+     "takeoff": "18/36",
+     "landing": "36"
+    }
+   },
+   "night_sid_rule": "21:00–05:00 UTC (summer 20:00–04:00): no lateral deviation from SIDs until RA515 (RWY36) / RA429 (RWY18)"
+  },
+  "rwy18_ops": {
+   "landing": "approach from NORTH over Gulf of Riga/Daugavgrīva–Bolderāja, ILS RWY18 FAP 4000 ft at [24.00583, 57.13228] (~12 NM N)",
+   "takeoff": "departure SOUTH over Mārupe/Jaunmārupe, then turn on course",
+   "final_approach_points": {
+    "FAP4000": [
+     24.00583,
+     57.13228
+    ],
+    "FAP2000": [
+     23.98931,
+     57.03311
+    ],
+    "FAP1500": [
+     23.98511,
+     57.00781
+    ]
+   }
+  },
+  "rwy36_ops": {
+   "landing": "approach from SOUTH over Olaine/Mārupe, ILS RWY36 FAP 4000 ft at [23.93606, 56.70942] (~12 NM S)",
+   "takeoff": "departure NORTH over Gulf of Riga coast (Bolderāja/Daugavgrīva), then turn",
+   "final_approach_points": {
+    "FAP4000": [
+     23.93606,
+     56.70942
+    ],
+    "FAP2000": [
+     23.95228,
+     56.80861
+    ],
+    "FAP1500": [
+     23.95644,
+     56.83392
+    ]
+   }
+  },
+  "radar_vectoring_points": {
+   "west": {
+    "ABAKI": [
+     23.72722,
+     56.92444
+    ],
+    "AMURA": [
+     23.71083,
+     56.82194
+    ],
+    "LARNI": [
+     23.73806,
+     56.99361
+    ]
+   },
+   "east": {
+    "ABOXA": [
+     24.21361,
+     56.91167
+    ],
+    "ADEKO": [
+     24.22167,
+     56.95889
+    ],
+    "DEMAX": [
+     24.20028,
+     56.83472
+    ],
+    "TONTI": [
+     24.18444,
+     56.74111
+    ]
+   }
+  },
+  "typical_pattern": "Arrivals from all directions join STARs to IAFs east/west of final, downwind ~6 NM abeam, base turn to ~8–12 NM final. Departures climb straight ahead to ~2500–4000 ft then turn on SID towards exit (W: Ventspils/Liepāja coast; S: Lithuania; E/NE: Tallinn/Helsinki via Vidzeme; N over Gulf).",
+  "estimated_parts": [
+   "typical_pattern"
+  ]
+ }
+}

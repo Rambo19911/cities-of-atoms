@@ -1,0 +1,1 @@
+{"arrays":{"xy":{"offset":0,"length":1431078,"type":"int16"},"w":{"offset":2862156,"length":715539,"type":"uint8"}},"bytes":3577695,"count":715539,"xy_scale":0.01,"w_note":"w = 28*log2(footprint_m2/20), 0..255; random order (any prefix is an even sample)"}

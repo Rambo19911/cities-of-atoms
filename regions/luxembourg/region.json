@@ -1,0 +1,11 @@
+{
+  "id": "luxembourg",
+  "name": { "en": "Luxembourg", "fr": "Luxembourg", "de": "Luxemburg" },
+  "locale": "en",
+  "iso3": "LUX",
+  "iso2": "LU",
+  "neighbors": ["BEL", "FRA", "DEU"],
+  "geofabrik": "europe/luxembourg",
+  "projection": { "crs": "auto" },
+  "timezone": { "utc_offset": 1, "dst": "eu" }
+}

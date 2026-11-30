@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atom Map</title>
+  <meta name="description" content="A country drawn as a million tiny lights: buildings, road traffic, trains, aircraft, ships and rivers, animated in WebGL2.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="gl" aria-label="Animated map made of points of light"></canvas>
+  <div id="labels" aria-hidden="true"></div>
+
+  <div id="loader">
+    <div class="loader-track"><div id="loader-bar"></div></div>
+    <div class="loader-text"><span id="loader-msg" data-i18n="loading.data"></span> <span id="loader-pct">0%</span></div>
+  </div>
+
+  <header class="hud title">
+    <div class="eyebrow" data-i18n="title.eyebrow"></div>
+    <h1 id="region-name"></h1>
+    <div class="sub" id="sub"></div>
+  </header>
+
+  <section class="hud clock" aria-label="Simulation time">
+    <div class="time" id="time">--:--</div>
+    <div class="date" id="date"></div>
+    <div class="phase" id="phase"></div>
+    <div class="speeds" role="radiogroup" aria-label="Simulation speed">
+      <button data-rate="0" data-i18n-title="speed.pause">❚❚</button>
+      <button data-rate="1" data-i18n-title="speed.real">1×</button>
+      <button data-rate="90" class="on" title="1 s = 1.5 min">90×</button>
+      <button data-rate="400" title="1 s ≈ 7 min">400×</button>
+      <button data-rate="1500" title="1 s = 25 min">1500×</button>
+    </div>
+  </section>
+
+  <nav class="hud layers" aria-label="Layers">
+    <button class="panel-title" id="panel-toggle" aria-expanded="true"><b data-i18n="layers"></b> <span>–</span></button>
+    <label><input type="checkbox" data-layer="lights" checked><i style="--c:#ffb466"></i><span data-i18n="layer.lights"></span></label>
+    <label><input type="checkbox" data-layer="halos" checked><i style="--c:#ff9a4a"></i><span data-i18n="layer.halos"></span></label>
+    <label><input type="checkbox" data-layer="traffic" checked><i style="--c:#ff3b2e"></i><span data-i18n="layer.traffic"></span></label>
+    <label><input type="checkbox" data-layer="rail" checked><i style="--c:#7fe0ff"></i><span data-i18n="layer.rail"></span></label>
+    <label><input type="checkbox" data-layer="air" checked><i style="--c:#ffffff"></i><span data-i18n="layer.air"></span></label>
+    <label><input type="checkbox" data-layer="sea" checked><i style="--c:#9fd4ff"></i><span data-i18n="layer.sea"></span></label>
+    <label><input type="checkbox" data-layer="rivers" checked><i style="--c:#4aa8ff"></i><span data-i18n="layer.rivers"></span></label>
+    <label><input type="checkbox" data-layer="borders"><i style="--c:#c0303f"></i><span data-i18n="layer.borders"></span></label>
+    <label><input type="checkbox" data-layer="labels" checked><i style="--c:#8890a0"></i><span data-i18n="layer.labels"></span></label>
+    <div class="slider"><span data-i18n="relief"></span><input type="range" id="relief" min="0" max="40" value="14" aria-label="Relief exaggeration"><b id="relief-v">14×</b></div>
+    <div class="row-btns">
+      <button id="tour" title="T" data-i18n="tour.start"></button>
+      <button id="home" title="H" data-i18n="home"></button>
+    </div>
+    <select id="goto" aria-label="Fly to a city"><option value="" data-i18n="goto"></option></select>
+  </nav>
+
+  <section class="hud stats" aria-live="off">
+    <div><i style="--c:#ff3b2e"></i><b id="s-cars">0</b> <span data-i18n="stats.cars"></span></div>
+    <div><i style="--c:#7fe0ff"></i><b id="s-trains">0</b> <span data-i18n="stats.trains"></span></div>
+    <div><i style="--c:#ffffff"></i><b id="s-planes">0</b> <span data-i18n="stats.planes"></span></div>
+    <div><i style="--c:#9fd4ff"></i><b id="s-ships">0</b> <span data-i18n="stats.ships"></span></div>
+    <div class="dim" id="s-fps"></div>
+  </section>
+
+  <div id="tip" class="tip" hidden></div>
+
+  <footer class="hud credits">
+    <span data-i18n="help"></span>
+    <span class="src"><span data-i18n="data"></span>: <span id="credits"></span> · <a href="docs/DATA.md" target="_blank" rel="noopener">docs</a></span>
+  </footer>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

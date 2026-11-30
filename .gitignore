@@ -1,0 +1,20 @@
+# raw downloads and intermediate files (re-created by tools/pipeline/fetch.py and build_*.py)
+.downloads/
+.cache/
+*.part
+
+# local media (the demo video is on YouTube; README images live in docs/img/)
+video/
+Video/
+screenshots/
+*.mp4
+
+# tooling
+__pycache__/
+*.pyc
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,37 @@
+{
+ "id": "luxembourg",
+ "name": {
+  "en": "Luxembourg",
+  "fr": "Luxembourg",
+  "de": "Luxemburg"
+ },
+ "locale": "en",
+ "center_ll": [
+  6.13329828250005,
+  49.81531557550005
+ ],
+ "timezone": {
+  "utc_offset": 1,
+  "dst": "eu"
+ },
+ "extent_km": [
+  -57.95746582709817,
+  -83.7369318052759,
+  57.95721478574516,
+  84.35471620798148
+ ],
+ "home_view": {
+  "x": -3.42,
+  "y": 0.01,
+  "dist": 182.3,
+  "yaw": 0,
+  "pitch": 1.45,
+  "aspect": 1.6
+ },
+ "main_airport": "LUX",
+ "credits": "© OpenStreetMap contributors (ODbL) · geoBoundaries (CC BY 4.0) · AWS Terrain Tiles · OurAirports",
+ "stats": {
+  "cities": 16,
+  "city_population": 264495
+ }
+}

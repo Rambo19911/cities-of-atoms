@@ -1,0 +1,25 @@
+{
+  "id": "latvia",
+  "name": { "en": "Latvia", "lv": "Latvija" },
+  "locale": "lv",
+
+  "iso3": "LVA",
+  "iso2": "LV",
+  "neighbors": ["EST", "LTU", "BLR", "RUS"],
+  "geofabrik": "europe/latvia",
+
+  "projection": { "crs": "EPSG:3059", "origin": [538000, 309000] },
+  "extent": [19.9, 55.35, 28.7, 58.45],
+  "timezone": { "utc_offset": 2, "dst": "eu" },
+
+  "main_airport": "RIX",
+  "inputs": {
+    "cities": "cities.json",
+    "transport": "transport.json",
+    "aviation": "aviation.json"
+  },
+
+  "home_view": { "x": -12.32, "y": 16.28, "dist": 573.5, "yaw": 0.04, "pitch": 1.52, "aspect": 1.669 },
+
+  "credits": "© OpenStreetMap contributors (ODbL) · geoBoundaries (CC BY 4.0) · CSP 2026 · AWS Terrain Tiles · OurAirports · Vivi · LVC"
+}

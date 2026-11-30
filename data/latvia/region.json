@@ -1,0 +1,36 @@
+{
+ "id": "latvia",
+ "name": {
+  "en": "Latvia",
+  "lv": "Latvija"
+ },
+ "locale": "lv",
+ "center_ll": [
+  24.299999999999997,
+  56.900000000000006
+ ],
+ "timezone": {
+  "utc_offset": 2,
+  "dst": "eu"
+ },
+ "extent_km": [
+  -297.90459763873565,
+  -167.60451700876467,
+  259.9110925091831,
+  179.40346003664285
+ ],
+ "home_view": {
+  "x": -12.32,
+  "y": 16.28,
+  "dist": 573.5,
+  "yaw": 0.04,
+  "pitch": 1.52,
+  "aspect": 1.669
+ },
+ "main_airport": "RIX",
+ "credits": "© OpenStreetMap contributors (ODbL) · geoBoundaries (CC BY 4.0) · CSP 2026 · AWS Terrain Tiles · OurAirports · Vivi · LVC",
+ "stats": {
+  "cities": 107,
+  "city_population": 1352522
+ }
+}

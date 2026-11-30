@@ -1,0 +1,5929 @@
+{
+ "generated": "2026-11-30",
+ "schema_version": 1,
+ "map_extent": {
+  "lon": [
+   20.0,
+   28.5
+  ],
+  "lat": [
+   55.3,
+   58.5
+  ]
+ },
+ "coordinate_order": {
+  "stations/ports": "lat, lon keys",
+  "waypoints": "[lon, lat]"
+ },
+ "sources": [
+  {
+   "id": "lvc_traffic",
+   "title": "VSIA Latvijas Valsts ceļi — Satiksmes dati 2016–2025 (AADT un kravas transporta % pa posmiem)",
+   "url": "https://lvceli.lv/wp-content/uploads/2026/01/Satiksmes-dati-2016-2025.xlsx",
+   "license": "Publiska informācija; licence nav norādīta — izmantot ar atsauci uz LVC",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "lvc_traffic_page",
+   "title": "LVC — Satiksmes intensitāte (lapa)",
+   "url": "https://lvceli.lv/celu-tikls/statistikas-dati/satiksmes-intensitate/",
+   "license": "Publiska informācija",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "vivi_timetables",
+   "title": "Vivi — pamata vilcienu kustības grafiki (PDF, spēkā no 05.10./13.11./17.11.2026)",
+   "url": "https://vivi.lv/en/information-for-passengers",
+   "license": "© AS Pasažieru vilciens; izmantoti tikai fakti (reisu skaits)",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "vivi_quality_2025",
+   "title": "AS Pasažieru vilciens — Pakalpojumu kvalitātes standarts 2025 (pārskats)",
+   "url": "https://www.vivi.lv/uploads/P%C4%81rskati/Pakalpojumu%20kvalitates%20standarts%202025.pdf",
+   "license": "© AS Pasažieru vilciens",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "vivi_news",
+   "title": "Vivi ziņu arhīvs 2026 (pasažieru skaits, Elron Tallina–Tartu–Rīga, Rīga–Daugavpils–Viļņa)",
+   "url": "https://vivi.lv/en/news/archive/2026",
+   "license": "© AS Pasažieru vilciens",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "wikidata_stations",
+   "title": "Wikidata — dzelzceļa stacijas Latvijā (SPARQL, P31/P279* Q55488, P17 Q211, P625)",
+   "url": "https://query.wikidata.org/",
+   "license": "CC0 1.0",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "seat61_baltic",
+   "title": "Seat61 — Vilnius, Riga & Tallinn by train",
+   "url": "https://www.seat61.com/trains-and-routes/vilnius-riga-tallinn-by-train.htm",
+   "license": "© seat61.com; tikai fakti",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "csp_freight_2025",
+   "title": "CSP — Pārvadātās kravas un ostu kravu apgrozījums 2025",
+   "url": "https://stat.gov.lv/en/statistics-themes/business-sectors/freight-transport/press-releases/27620-freight-carried-and",
+   "license": "CC BY 4.0 (Oficiālās statistikas portāls)",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "rop_cargo_2025",
+   "title": "Freeport of Riga — Cargo Traffic 2025 (I–XII)",
+   "url": "https://rop.lv/sites/default/files/2026-01/Cargo%20turnover_Freeport%20of%20Riga_12.2025.pdf",
+   "license": "© Rīgas brīvostas pārvalde; fakti",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "liepaja_sez_2025",
+   "title": "Liepājas SEZ — Ostas statistika 2025. g. decembris",
+   "url": "https://liepaja-sez.lv/doc/mod/document/341/1769427477_ostas-statistika-2025-decembris.pdf",
+   "license": "© Liepājas SEZ pārvalde; fakti",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "sam_ports_q1",
+   "title": "Satiksmes ministrija — Latvijas ostu kravu apgrozījums janv.–marts 2025–2026",
+   "url": "https://www.sam.gov.lv/lv/media/15899/download",
+   "license": "Publiska informācija",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "sam_ports_roadmap",
+   "title": "Satiksmes ministrija — Latvijas lielo ostu attīstības ceļa karte 2026.–2028.",
+   "url": "https://www.sam.gov.lv/lv/media/15956/download",
+   "license": "Publiska informācija",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "lsm_ports_2024",
+   "title": "LSM — Latvijas ostās 2024. gadā (mazo ostu dati)",
+   "url": "https://www.lsm.lv/raksts/zinas/ekonomika/15.01.2025-latvijas-ostas-pern-parkrauts-par-68-mazak-kravu.a583734/",
+   "license": "© LSM; fakti",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "viabaltica_ships_h1",
+   "title": "Via Baltica — Foreign ships made 7% fewer visits in H1/2025",
+   "url": "https://viabaltica.fi/latvia-foreign-ships-made-7-fewer-visits-in-h1-2025",
+   "license": "© Via Baltica; fakti",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "bb_rail_freight",
+   "title": "BB.LV — dzelzceļa kravu kritums 2025–2026",
+   "url": "https://en.bb.lv/article/business/2026/01/20/the-freight-railway-route-in-latvia-leads-to-the-collapse-of-the-industry-media-85211",
+   "license": "© BB.LV; fakti",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "railbaltica",
+   "title": "Rail Baltica — Industry Day 2026 project update; ziņas",
+   "url": "https://www.railbaltica.org/wp-content/uploads/2026/04/Rail-Baltica-Industry-Day-2026_Rail-Baltica-Project-Update_Marius-Narmontas.pdf",
+   "license": "© RB Rail AS; fakti",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "lvportals_rb_2026",
+   "title": "LV portāls — Rail Baltica 2026. gadā plānots apgūt 260 milj. eiro",
+   "url": "https://lvportals.lv/dienaskartiba/384222-rail-baltica-projekta-istenosanai-2026-gada-planots-apgut-260-miljonus-eiro-2025",
+   "license": "© LV portāls; fakti",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "stena_liepaja",
+   "title": "Stena Line Freight — Liepāja–Travemünde; Liepājas SEZ — prāmju satiksme",
+   "url": "https://liepaja-sez.lv/en/ferry-traffic/",
+   "license": "© Stena Line / Liepājas SEZ; fakti",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "stena_ventspils",
+   "title": "Direct Ferries — Ventspils–Nynäshamn (Stena Line) maršruta info",
+   "url": "https://www.directferries.co.uk/ventspils_nynashamn_ferry.htm",
+   "license": "© Direct Ferries; fakti",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "tallink_riga_2026",
+   "title": "LV portāls — sarunas par Rīgas–Stokholmas prāmju līnijas atjaunošanu (07.2026)",
+   "url": "https://lvportals.lv/dienaskartiba/391755-tallina-panakts-butisks-progress-sarunas-par-rigasstokholmas-pramju-linijas-atjaunosanu-2026",
+   "license": "© LV portāls; fakti",
+   "accessed": "2026-11-30"
+  },
+  {
+   "id": "helcom_ais",
+   "title": "HELCOM — AIS kuģu satiksmes blīvuma kartes (Baltic Sea shipping density)",
+   "url": "https://maps.helcom.fi/website/mapservice/",
+   "license": "HELCOM Map and Data Service (CC BY 4.0); šajā darbā NAV lejupielādēts — joslas zīmētas ar roku pēc vispārzināmā satiksmes izvietojuma",
+   "accessed": null
+  },
+  {
+   "id": "geoboundaries",
+   "title": "geoBoundaries ADM0 (LVA, EST, LTU, RUS) — izmantots tikai ūdens/sauszemes pārbaudei",
+   "url": "https://www.geoboundaries.org/",
+   "license": "CC BY 4.0",
+   "accessed": "2026-11-30"
+  }
+ ],
+ "rail_summary": {
+  "passengers_2025": 21300000,
+  "trips_executed_2025": 117947,
+  "avg_trips_per_day_2025": 323,
+  "punctuality_2025_pct": 98.4,
+  "ticket_share_9m_2025_pct": {
+   "Tukums": 49,
+   "Skulte": 24,
+   "Jelgava": 15,
+   "Aizkraukle": 12
+  },
+  "note": "Vivi 2025: rekordliels pasažieru skaits; 2026. gadā Tukuma līnijā mazāk reisu LDz remontu dēļ."
+ },
+ "rail_lines": [
+  {
+   "id": "riga-tukums",
+   "name": "Rīga–Tukums (Jūrmala)",
+   "operator": "Vivi (AS Pasažieru vilciens)",
+   "stations": [
+    {
+     "name": "Rīga",
+     "lat": 56.94628,
+     "lon": 24.12183,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Zasulauks",
+     "lat": 56.94175,
+     "lon": 24.05155,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Zolitūde",
+     "lat": 56.94969,
+     "lon": 24.01997,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Babīte",
+     "lat": 56.95728,
+     "lon": 23.95283,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Priedaine",
+     "lat": 56.97157,
+     "lon": 23.88702,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Lielupe",
+     "lat": 56.98231,
+     "lon": 23.86968,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Dzintari",
+     "lat": 56.97369,
+     "lon": 23.82159,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Majori",
+     "lat": 56.97156,
+     "lon": 23.7951,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Dubulti",
+     "lat": 56.96887,
+     "lon": 23.77513,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Jaundubulti",
+     "lat": 56.96103,
+     "lon": 23.75706,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Pumpuri",
+     "lat": 56.96008,
+     "lon": 23.73668,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Asari",
+     "lat": 56.95717,
+     "lon": 23.68942,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Sloka",
+     "lat": 56.94743,
+     "lon": 23.61804,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ķemeri",
+     "lat": 56.9384,
+     "lon": 23.48964,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Smārde",
+     "lat": 56.95523,
+     "lon": 23.33685,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Tukums I",
+     "lat": 56.96573,
+     "lon": 23.16858,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Tukums II",
+     "lat": 56.95968,
+     "lon": 23.11587,
+     "coord_src": "wikidata"
+    }
+   ],
+   "trains_per_day_each_way": 50,
+   "trains_per_day_each_way_detail": {
+    "Rīga–Sloka/Ķemeri (visi)": 50,
+    "līdz Dubultiem un tālāk": 41,
+    "līdz Tukumam II": 21
+   },
+   "duration_min": 80,
+   "traction": "electric",
+   "estimated": false,
+   "notes": "Vivi pamatgrafiks no 13.11.2026: 53 izbraukumi no Rīgas (15 tikai darbdienās, 3 tikai brīvdienās). 2026. gadā LDz remontdarbu dēļ reisu skaits samazināts; visnoslogotākā līnija (~50% vienoto biļešu). Ilgums Rīga–Tukums II ~1 h 15–20 min."
+  },
+  {
+   "id": "riga-skulte",
+   "name": "Rīga–Skulte",
+   "operator": "Vivi",
+   "stations": [
+    {
+     "name": "Rīga",
+     "lat": 56.94628,
+     "lon": 24.12183,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Zemitāni",
+     "lat": 56.9655,
+     "lon": 24.15631,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Sarkandaugava",
+     "lat": 56.99266,
+     "lon": 24.13447,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Mangaļi",
+     "lat": 57.01839,
+     "lon": 24.12962,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ziemeļblāzma",
+     "lat": 57.03611,
+     "lon": 24.11327,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Vecāķi",
+     "lat": 57.07451,
+     "lon": 24.11485,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Garciems",
+     "lat": 57.093,
+     "lon": 24.187,
+     "coord_src": "manual"
+    },
+    {
+     "name": "Carnikava",
+     "lat": 57.1283,
+     "lon": 24.27923,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Lilaste",
+     "lat": 57.18201,
+     "lon": 24.33731,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Saulkrasti",
+     "lat": 57.26921,
+     "lon": 24.42638,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Skulte",
+     "lat": 57.33338,
+     "lon": 24.46301,
+     "coord_src": "wikidata"
+    }
+   ],
+   "trains_per_day_each_way": 28,
+   "trains_per_day_each_way_detail": {
+    "no Rīgas (visi)": 29,
+    "līdz Saulkrastiem": 24,
+    "līdz Skultei": 12
+   },
+   "duration_min": 75,
+   "traction": "electric",
+   "estimated": false,
+   "notes": "Vivi grafiks no 05.10.2026 (izmaiņu grafiks). Daļa reisu beidzas Saulkrastos."
+  },
+  {
+   "id": "riga-jelgava",
+   "name": "Rīga–Jelgava",
+   "operator": "Vivi",
+   "stations": [
+    {
+     "name": "Rīga",
+     "lat": 56.94628,
+     "lon": 24.12183,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Torņakalns",
+     "lat": 56.93249,
+     "lon": 24.08948,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Bieriņi",
+     "lat": 56.92194,
+     "lon": 24.08161,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Tīraine",
+     "lat": 56.88792,
+     "lon": 24.07378,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Jaunolaine",
+     "lat": 56.8045,
+     "lon": 23.98027,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Olaine",
+     "lat": 56.78541,
+     "lon": 23.94369,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Dalbe",
+     "lat": 56.74144,
+     "lon": 23.87499,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ozolnieki",
+     "lat": 56.6905,
+     "lon": 23.7895,
+     "coord_src": "manual"
+    },
+    {
+     "name": "Jelgava",
+     "lat": 56.64059,
+     "lon": 23.73207,
+     "coord_src": "wikidata"
+    }
+   ],
+   "trains_per_day_each_way": 24,
+   "duration_min": 45,
+   "traction": "electric",
+   "estimated": false,
+   "notes": "Vivi grafiks no 17.11.2026: 26 izbraukumi (ieskaitot 2 Liepājas dīzeļvilcienus), 7 tikai darbdienās."
+  },
+  {
+   "id": "riga-aizkraukle",
+   "name": "Rīga–Aizkraukle",
+   "operator": "Vivi",
+   "stations": [
+    {
+     "name": "Rīga",
+     "lat": 56.94628,
+     "lon": 24.12183,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Vagonu parks",
+     "lat": 56.94402,
+     "lon": 24.15695,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Šķirotava",
+     "lat": 56.90494,
+     "lon": 24.21093,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Rumbula",
+     "lat": 56.88297,
+     "lon": 24.25317,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Salaspils",
+     "lat": 56.86056,
+     "lon": 24.35278,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Saulkalne",
+     "lat": 56.8496,
+     "lon": 24.43672,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ikšķile",
+     "lat": 56.83957,
+     "lon": 24.5058,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ogre",
+     "lat": 56.81635,
+     "lon": 24.60094,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ķegums",
+     "lat": 56.74684,
+     "lon": 24.71861,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Lielvārde",
+     "lat": 56.72225,
+     "lon": 24.80754,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Skrīveri",
+     "lat": 56.64742,
+     "lon": 25.12282,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Aizkraukle",
+     "lat": 56.62286,
+     "lon": 25.27396,
+     "coord_src": "wikidata"
+    }
+   ],
+   "trains_per_day_each_way": 34,
+   "trains_per_day_each_way_detail": {
+    "no Rīgas (visi, ieskaitot dīzeļvilcienus uz austrumiem)": 48,
+    "elektrovilcieni līdz Ogrei+": 34,
+    "līdz Aizkrauklei": 18
+   },
+   "duration_min": 90,
+   "traction": "electric",
+   "estimated": true,
+   "notes": "Kopīgs grafiks ar Daugavpils/Zilupes/Gulbenes dīzeļvilcieniem (48 izbraukumi). Sadalījums pa galapunktiem aplēsts no grafika PDF (tabulas teksta izkārtojums nav viennozīmīgs)."
+  },
+  {
+   "id": "riga-valga",
+   "name": "Rīga–Sigulda–Valmiera–Valga",
+   "operator": "Vivi",
+   "stations": [
+    {
+     "name": "Rīga",
+     "lat": 56.94628,
+     "lon": 24.12183,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Jugla",
+     "lat": 56.99222,
+     "lon": 24.235,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Garkalne",
+     "lat": 57.04667,
+     "lon": 24.41389,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Vangaži",
+     "lat": 57.07861,
+     "lon": 24.58694,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Inčukalns",
+     "lat": 57.09639,
+     "lon": 24.68722,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Sigulda",
+     "lat": 57.15306,
+     "lon": 24.85389,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Līgatne",
+     "lat": 57.18417,
+     "lon": 25.02417,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Cēsis",
+     "lat": 57.31306,
+     "lon": 25.28194,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Valmiera",
+     "lat": 57.52222,
+     "lon": 25.44083,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Lugaži",
+     "lat": 57.75346,
+     "lon": 26.00262,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Valga",
+     "lat": 57.7752,
+     "lon": 26.0335,
+     "coord_src": "manual"
+    }
+   ],
+   "trains_per_day_each_way": 15,
+   "trains_per_day_each_way_detail": {
+    "līdz Siguldai": 15,
+    "līdz Cēsīm": 9,
+    "līdz Valmierai": 8,
+    "līdz Valgai": 4
+   },
+   "duration_min": 195,
+   "traction": "diesel",
+   "estimated": true,
+   "notes": "Vivi grafiks no 05.10.2026: 19 izbraukumi Siguldas virzienā (ieskaitot Elron Rīga–Tartu–Tallina vilcienu). Valgā pārsēšanās uz Elron vilcieniem uz Tallinu. Sadalījums pa galapunktiem aplēsts."
+  },
+  {
+   "id": "riga-daugavpils",
+   "name": "Rīga–Krustpils–Daugavpils(–Krāslava–Indra)",
+   "operator": "Vivi",
+   "stations": [
+    {
+     "name": "Rīga",
+     "lat": 56.94628,
+     "lon": 24.12183,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Salaspils",
+     "lat": 56.86056,
+     "lon": 24.35278,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ogre",
+     "lat": 56.81635,
+     "lon": 24.60094,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Lielvārde",
+     "lat": 56.72225,
+     "lon": 24.80754,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Aizkraukle",
+     "lat": 56.62286,
+     "lon": 25.27396,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Koknese",
+     "lat": 56.65053,
+     "lon": 25.43987,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Pļaviņas",
+     "lat": 56.61708,
+     "lon": 25.71642,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Krustpils",
+     "lat": 56.52064,
+     "lon": 25.85957,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Līvāni",
+     "lat": 56.35046,
+     "lon": 26.18098,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Daugavpils",
+     "lat": 55.87492,
+     "lon": 26.52749,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Krāslava",
+     "lat": 55.92509,
+     "lon": 27.14529,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Indra",
+     "lat": 55.87639,
+     "lon": 27.54127,
+     "coord_src": "wikidata"
+    }
+   ],
+   "trains_per_day_each_way": 6,
+   "trains_per_day_each_way_detail": {
+    "līdz Daugavpilij": 6,
+    "līdz Indrai": 1
+   },
+   "duration_min": 190,
+   "traction": "diesel",
+   "estimated": true,
+   "notes": "Rīga–Daugavpils ~3 h 10 min. No 13.12.2026 plānots jauns Rīga–Daugavpils–Viļņa vilciens (sk. starptautiskās līnijas)."
+  },
+  {
+   "id": "riga-zilupe",
+   "name": "Rīga–Rēzekne–Zilupe",
+   "operator": "Vivi",
+   "stations": [
+    {
+     "name": "Rīga",
+     "lat": 56.94628,
+     "lon": 24.12183,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ogre",
+     "lat": 56.81635,
+     "lon": 24.60094,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Aizkraukle",
+     "lat": 56.62286,
+     "lon": 25.27396,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Pļaviņas",
+     "lat": 56.61708,
+     "lon": 25.71642,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Krustpils",
+     "lat": 56.52064,
+     "lon": 25.85957,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Stirniene",
+     "lat": 56.5659,
+     "lon": 26.6368,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Varakļāni",
+     "lat": 56.56083,
+     "lon": 26.76889,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Rēzekne II",
+     "lat": 56.51972,
+     "lon": 27.345,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ludza",
+     "lat": 56.53307,
+     "lon": 27.7215,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Zilupe",
+     "lat": 56.39167,
+     "lon": 28.11611,
+     "coord_src": "wikidata"
+    }
+   ],
+   "trains_per_day_each_way": 2,
+   "trains_per_day_each_way_detail": {
+    "līdz Rēzeknei": 3,
+    "līdz Zilupei": 2
+   },
+   "duration_min": 290,
+   "traction": "diesel",
+   "estimated": true,
+   "notes": "Zilupes rindā grafikā 2 laiki (2 reisi dienā). Ilgums ~4 h 45 min aplēsts."
+  },
+  {
+   "id": "riga-gulbene",
+   "name": "Rīga–Madona–Gulbene",
+   "operator": "Vivi",
+   "stations": [
+    {
+     "name": "Rīga",
+     "lat": 56.94628,
+     "lon": 24.12183,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ogre",
+     "lat": 56.81635,
+     "lon": 24.60094,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Aizkraukle",
+     "lat": 56.62286,
+     "lon": 25.27396,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Koknese",
+     "lat": 56.65053,
+     "lon": 25.43987,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Pļaviņas",
+     "lat": 56.61708,
+     "lon": 25.71642,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Jaunkalsnava",
+     "lat": 56.68711,
+     "lon": 25.97631,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Madona",
+     "lat": 56.85119,
+     "lon": 26.22047,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Cesvaine",
+     "lat": 56.95814,
+     "lon": 26.33122,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Jaungulbene",
+     "lat": 57.0708,
+     "lon": 26.60678,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Gulbene",
+     "lat": 57.18278,
+     "lon": 26.76583,
+     "coord_src": "wikidata"
+    }
+   ],
+   "trains_per_day_each_way": 2,
+   "trains_per_day_each_way_detail": {
+    "līdz Madonai": 4,
+    "līdz Gulbenei": 2
+   },
+   "duration_min": 225,
+   "traction": "diesel",
+   "estimated": true,
+   "notes": "Grafikā Madonai ~4–6 laiki, Jaungulbenei 2. Ilgums ~3 h 45 min aplēsts."
+  },
+  {
+   "id": "riga-liepaja",
+   "name": "Rīga–Jelgava–Liepāja",
+   "operator": "Vivi",
+   "stations": [
+    {
+     "name": "Rīga",
+     "lat": 56.94628,
+     "lon": 24.12183,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Olaine",
+     "lat": 56.78541,
+     "lon": 23.94369,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Jelgava",
+     "lat": 56.64059,
+     "lon": 23.73207,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Glūda",
+     "lat": 56.59814,
+     "lon": 23.48546,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Dobele",
+     "lat": 56.62864,
+     "lon": 23.28451,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Biksti",
+     "lat": 56.69169,
+     "lon": 22.98112,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Saldus",
+     "lat": 56.68613,
+     "lon": 22.47201,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Skrunda",
+     "lat": 56.68033,
+     "lon": 22.01209,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Liepāja",
+     "lat": 56.52414,
+     "lon": 21.01693,
+     "coord_src": "wikidata"
+    }
+   ],
+   "trains_per_day_each_way": 2,
+   "duration_min": 210,
+   "traction": "diesel",
+   "estimated": true,
+   "notes": "Grafikā no 17.11.2026 divi vilcieni ar galapunktu Liepāja. Ilgums ~3 h 30 min aplēsts."
+  },
+  {
+   "id": "gulbene-aluksne",
+   "name": "Gulbene–Alūksne (bānītis, 750 mm šaursliežu)",
+   "operator": "SIA Gulbenes–Alūksnes bānītis",
+   "stations": [
+    {
+     "name": "Gulbene",
+     "lat": 57.18278,
+     "lon": 26.76583,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Stāmeriena",
+     "lat": 57.2235,
+     "lon": 26.886,
+     "coord_src": "manual"
+    },
+    {
+     "name": "Kalniena",
+     "lat": 57.25883,
+     "lon": 26.93775,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Alūksne",
+     "lat": 57.41222,
+     "lon": 27.04569,
+     "coord_src": "wikidata"
+    }
+   ],
+   "trains_per_day_each_way": 2,
+   "duration_min": 90,
+   "traction": "diesel",
+   "estimated": true,
+   "notes": "33 km šaursliežu dzelzceļš; kustība nav Vivi sistēmā, biežums aplēsts (2 reisi/dienā, vasarā vairāk tūristu vilcienu)."
+  }
+ ],
+ "international_rail": [
+  {
+   "id": "vilnius-riga-ltglink",
+   "name": "Viļņa–Šauļi–Jelgava–Rīga",
+   "operator": "LTG Link",
+   "stations": [
+    {
+     "name": "Rīga",
+     "lat": 56.94628,
+     "lon": 24.12183,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Jelgava",
+     "lat": 56.64059,
+     "lon": 23.73207,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Meitene",
+     "lat": 56.4089,
+     "lon": 23.6778,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Joniškis",
+     "lat": 56.2405,
+     "lon": 23.609,
+     "coord_src": "manual"
+    },
+    {
+     "name": "Šiauliai",
+     "lat": 55.9254,
+     "lon": 23.3085,
+     "coord_src": "manual"
+    },
+    {
+     "name": "Radviliškis",
+     "lat": 55.8125,
+     "lon": 23.5395,
+     "coord_src": "manual"
+    },
+    {
+     "name": "Kaišiadorys",
+     "lat": 54.8655,
+     "lon": 24.458,
+     "coord_src": "manual"
+    },
+    {
+     "name": "Vilnius",
+     "lat": 54.6705,
+     "lon": 25.2835,
+     "coord_src": "manual"
+    }
+   ],
+   "trains_per_day_each_way": 1,
+   "duration_min": 250,
+   "traction": "diesel",
+   "estimated": true,
+   "notes": "Kursē kopš 2023. gada decembra, katru dienu; ilgums ~4 h (aplēsts). Pieturu saraksts aptuvens."
+  },
+  {
+   "id": "riga-daugavpils-vilnius",
+   "name": "Rīga–Daugavpils–Viļņa",
+   "operator": "Vivi + LTG Link",
+   "stations": [
+    {
+     "name": "Rīga",
+     "lat": 56.94628,
+     "lon": 24.12183,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ogre",
+     "lat": 56.81635,
+     "lon": 24.60094,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Aizkraukle",
+     "lat": 56.62286,
+     "lon": 25.27396,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Krustpils",
+     "lat": 56.52064,
+     "lon": 25.85957,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Līvāni",
+     "lat": 56.35046,
+     "lon": 26.18098,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Daugavpils",
+     "lat": 55.87492,
+     "lon": 26.52749,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Turmantas",
+     "lat": 55.688,
+     "lon": 26.458,
+     "coord_src": "manual"
+    },
+    {
+     "name": "Švenčionėliai",
+     "lat": 55.164,
+     "lon": 26.001,
+     "coord_src": "manual"
+    },
+    {
+     "name": "Pabradė",
+     "lat": 54.984,
+     "lon": 25.76,
+     "coord_src": "manual"
+    },
+    {
+     "name": "Vilnius",
+     "lat": 54.6705,
+     "lon": 25.2835,
+     "coord_src": "manual"
+    }
+   ],
+   "trains_per_day_each_way": 1,
+   "duration_min": 330,
+   "traction": "diesel",
+   "status": "planned_from_2026-12-13",
+   "estimated": true,
+   "notes": "Vivi ziņa 20.11.2026: jauns maršruts no 13. decembra. Biežums un ilgums aplēsti."
+  },
+  {
+   "id": "tallinn-tartu-riga-elron",
+   "name": "Tallina–Tartu–Valga–Rīga",
+   "operator": "Elron",
+   "stations": [
+    {
+     "name": "Rīga",
+     "lat": 56.94628,
+     "lon": 24.12183,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Sigulda",
+     "lat": 57.15306,
+     "lon": 24.85389,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Cēsis",
+     "lat": 57.31306,
+     "lon": 25.28194,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Valmiera",
+     "lat": 57.52222,
+     "lon": 25.44083,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Valga",
+     "lat": 57.7752,
+     "lon": 26.0335,
+     "coord_src": "manual"
+    },
+    {
+     "name": "Elva",
+     "lat": 58.2245,
+     "lon": 26.4135,
+     "coord_src": "manual"
+    },
+    {
+     "name": "Tartu",
+     "lat": 58.3728,
+     "lon": 26.7036,
+     "coord_src": "manual"
+    },
+    {
+     "name": "Tallinn (Balti jaam)",
+     "lat": 59.4402,
+     "lon": 24.737,
+     "coord_src": "manual"
+    }
+   ],
+   "trains_per_day_each_way": 1,
+   "duration_min": 356,
+   "traction": "diesel",
+   "estimated": false,
+   "notes": "Regulāra satiksme kopš 12.01.2026 (Tallina 14:50 → Rīga 20:46). No 30.03.2026 pārdod arī iekšzemes biļetes Valmiera–Rīga."
+  }
+ ],
+ "rail_hourly_departure_profile": [
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0439,
+  0.0702,
+  0.0789,
+  0.0789,
+  0.0439,
+  0.0351,
+  0.0351,
+  0.0439,
+  0.0439,
+  0.0526,
+  0.0526,
+  0.0702,
+  0.0877,
+  0.0702,
+  0.0526,
+  0.0439,
+  0.0439,
+  0.0263,
+  0.0263
+ ],
+ "rail_hourly_profile_note": "Izbraukumu sadalījums pa stundām no Rīgas (Tukuma+Skultes+austrumu grafiki, Vivi 2026), normēts uz 1.",
+ "freight_summary": {
+  "rail_freight_mt": {
+   "2019": 41.0,
+   "2023": 13.4,
+   "2024": 11.1,
+   "2025": 9.5
+  },
+  "international_mt_2025": 7.6,
+  "international_mt_2019": 39.8,
+  "russia_traffic_mt": {
+   "2019": 25.9,
+   "2025": 2.1
+  },
+  "note": "Kravu apjomi pēc 2022. g. sabruka (Krievijas/Baltkrievijas tranzīta sankcijas). 2026. g. 5 mēn. vēl −18,5%. Koridoru sadalījums, vilcienu skaits/dienā un relatīvā intensitāte ir AUTORA APLĒSE no kopsummām (pieņemts ~3 000 t neto/vilciens, ieskaitot tukšos atpakaļceļā). 2023./2024. g. kopsummas aptuvenas.",
+  "estimated": true
+ },
+ "freight_corridors": [
+  {
+   "id": "east-zilupe-rezekne-krustpils",
+   "name": "Austrumu koridors: Zilupe (RU robeža)–Rēzekne–Krustpils",
+   "nodes": [
+    {
+     "name": "Zilupe",
+     "lat": 56.39167,
+     "lon": 28.11611,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ludza",
+     "lat": 56.53307,
+     "lon": 27.7215,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Rēzekne II",
+     "lat": 56.51972,
+     "lon": 27.345,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Varakļāni",
+     "lat": 56.56083,
+     "lon": 26.76889,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Stirniene",
+     "lat": 56.5659,
+     "lon": 26.6368,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Krustpils",
+     "lat": 56.52064,
+     "lon": 25.85957,
+     "coord_src": "wikidata"
+    }
+   ],
+   "border": "RU (Posiņi/Zilupe)",
+   "mt_per_year_2025": 2.0,
+   "mt_per_year_2019": 22.0,
+   "freight_trains_per_day": 4,
+   "relative_intensity": 0.45,
+   "estimated": true,
+   "notes": "Satiksme ar Krieviju 2025. g. ~2,1 Mt (2019: 25,9 Mt, −92%). Kazahstānas ogles u.c. tranzīts uz Ventspili."
+  },
+  {
+   "id": "east-karsava",
+   "name": "Rēzekne–Kārsava (RU robeža, Pitalova virziens)",
+   "nodes": [
+    {
+     "name": "Rēzekne II",
+     "lat": 56.51972,
+     "lon": 27.345,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Kārsava",
+     "lat": 56.81477,
+     "lon": 27.69405,
+     "coord_src": "wikidata"
+    }
+   ],
+   "border": "RU (Kārsava)",
+   "mt_per_year_2025": 0.3,
+   "freight_trains_per_day": 1,
+   "relative_intensity": 0.08,
+   "estimated": true
+  },
+  {
+   "id": "southeast-indra-daugavpils",
+   "name": "Dienvidaustrumu koridors: Indra (BY robeža)–Daugavpils–Krustpils",
+   "nodes": [
+    {
+     "name": "Indra",
+     "lat": 55.87639,
+     "lon": 27.54127,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Krāslava",
+     "lat": 55.92509,
+     "lon": 27.14529,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Daugavpils",
+     "lat": 55.87492,
+     "lon": 26.52749,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Līvāni",
+     "lat": 56.35046,
+     "lon": 26.18098,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Krustpils",
+     "lat": 56.52064,
+     "lon": 25.85957,
+     "coord_src": "wikidata"
+    }
+   ],
+   "border": "BY (Indra)",
+   "mt_per_year_2025": 1.5,
+   "mt_per_year_2019": 9.0,
+   "freight_trains_per_day": 3,
+   "relative_intensity": 0.3,
+   "estimated": true,
+   "notes": "Baltkrievijas kālija/naftas produktu tranzīts apstājies 2022. g. sankciju dēļ."
+  },
+  {
+   "id": "daugavpils-lt",
+   "name": "Daugavpils–Kurcums (LT robeža)",
+   "nodes": [
+    {
+     "name": "Daugavpils",
+     "lat": 55.87492,
+     "lon": 26.52749,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Kurcums",
+     "lat": 55.75845,
+     "lon": 26.4811,
+     "coord_src": "wikidata"
+    }
+   ],
+   "border": "LT (Turmantas)",
+   "mt_per_year_2025": 0.6,
+   "freight_trains_per_day": 1,
+   "relative_intensity": 0.12,
+   "estimated": true
+  },
+  {
+   "id": "daugavpils-rezekne",
+   "name": "Daugavpils–Rēzekne (Pēterburgas–Varšavas līnija)",
+   "nodes": [
+    {
+     "name": "Daugavpils",
+     "lat": 55.87492,
+     "lon": 26.52749,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Rēzekne I",
+     "lat": 56.50166,
+     "lon": 27.31537,
+     "coord_src": "wikidata"
+    }
+   ],
+   "mt_per_year_2025": 0.5,
+   "freight_trains_per_day": 1,
+   "relative_intensity": 0.1,
+   "estimated": true
+  },
+  {
+   "id": "trunk-krustpils-riga",
+   "name": "Maģistrāle Krustpils–Rīga (Šķirotava)",
+   "nodes": [
+    {
+     "name": "Krustpils",
+     "lat": 56.52064,
+     "lon": 25.85957,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Pļaviņas",
+     "lat": 56.61708,
+     "lon": 25.71642,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Aizkraukle",
+     "lat": 56.62286,
+     "lon": 25.27396,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Lielvārde",
+     "lat": 56.72225,
+     "lon": 24.80754,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ogre",
+     "lat": 56.81635,
+     "lon": 24.60094,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Salaspils",
+     "lat": 56.86056,
+     "lon": 24.35278,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Rumbula",
+     "lat": 56.88297,
+     "lon": 24.25317,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Šķirotava",
+     "lat": 56.90494,
+     "lon": 24.21093,
+     "coord_src": "wikidata"
+    }
+   ],
+   "mt_per_year_2025": 4.5,
+   "mt_per_year_2019": 33.0,
+   "freight_trains_per_day": 8,
+   "relative_intensity": 1.0,
+   "estimated": true,
+   "notes": "Visintensīvākais kravu posms; Šķirotava – galvenā šķirošanas stacija."
+  },
+  {
+   "id": "riga-port-right-bank",
+   "name": "Rīgas osta, labais krasts (Šķirotava–Krasta–Mangaļi–Ziemeļblāzma)",
+   "nodes": [
+    {
+     "name": "Šķirotava",
+     "lat": 56.90494,
+     "lon": 24.21093,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Rīga Preču",
+     "lat": 56.92,
+     "lon": 24.22417,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Rīga Krasta",
+     "lat": 56.96556,
+     "lon": 24.09694,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Sarkandaugava",
+     "lat": 56.99266,
+     "lon": 24.13447,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Mangaļi",
+     "lat": 57.01839,
+     "lon": 24.12962,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ziemeļblāzma",
+     "lat": 57.03611,
+     "lon": 24.11327,
+     "coord_src": "wikidata"
+    }
+   ],
+   "mt_per_year_2025": 2.5,
+   "freight_trains_per_day": 5,
+   "relative_intensity": 0.55,
+   "estimated": true
+  },
+  {
+   "id": "riga-port-left-bank",
+   "name": "Rīgas osta, kreisais krasts (Torņakalns–Zasulauks–Bolderāja)",
+   "nodes": [
+    {
+     "name": "Torņakalns",
+     "lat": 56.93249,
+     "lon": 24.08948,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Zasulauks",
+     "lat": 56.94175,
+     "lon": 24.05155,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Bolderāja 2",
+     "lat": 56.99806,
+     "lon": 24.04833,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Bolderāja",
+     "lat": 57.0192,
+     "lon": 24.0501,
+     "coord_src": "wikidata"
+    }
+   ],
+   "mt_per_year_2025": 1.5,
+   "freight_trains_per_day": 3,
+   "relative_intensity": 0.35,
+   "estimated": true,
+   "notes": "Krievu salas un Bolderājas termināļi (ogles termināļi faktiski bez darba kopš 2022)."
+  },
+  {
+   "id": "riga-jelgava",
+   "name": "Šķirotava/Torņakalns–Olaine–Jelgava",
+   "nodes": [
+    {
+     "name": "Šķirotava",
+     "lat": 56.90494,
+     "lon": 24.21093,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Torņakalns",
+     "lat": 56.93249,
+     "lon": 24.08948,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Olaine",
+     "lat": 56.78541,
+     "lon": 23.94369,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Jelgava",
+     "lat": 56.64059,
+     "lon": 23.73207,
+     "coord_src": "wikidata"
+    }
+   ],
+   "mt_per_year_2025": 2.5,
+   "freight_trains_per_day": 5,
+   "relative_intensity": 0.55,
+   "estimated": true,
+   "notes": "Kravas no austrumiem uz Ventspili/Liepāju iet caur Jelgavu un Glūdu."
+  },
+  {
+   "id": "jelgava-ventspils",
+   "name": "Jelgava–Glūda–Tukums II–Ventspils",
+   "nodes": [
+    {
+     "name": "Jelgava",
+     "lat": 56.64059,
+     "lon": 23.73207,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Glūda",
+     "lat": 56.59814,
+     "lon": 23.48546,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Tukums II",
+     "lat": 56.95968,
+     "lon": 23.11587,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ventspils II",
+     "lat": 57.38415,
+     "lon": 21.6698,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Ventspils",
+     "lat": 57.39361,
+     "lon": 21.59746,
+     "coord_src": "wikidata"
+    }
+   ],
+   "port": "Ventspils",
+   "mt_per_year_2025": 2.0,
+   "mt_per_year_2019": 9.0,
+   "freight_trains_per_day": 3,
+   "relative_intensity": 0.45,
+   "estimated": true,
+   "notes": "Kazahstānas ogles ~1,3 Mt 2025. g. (+47%)."
+  },
+  {
+   "id": "jelgava-liepaja",
+   "name": "Glūda–Dobele–Saldus–Liepāja",
+   "nodes": [
+    {
+     "name": "Glūda",
+     "lat": 56.59814,
+     "lon": 23.48546,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Dobele",
+     "lat": 56.62864,
+     "lon": 23.28451,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Saldus",
+     "lat": 56.68613,
+     "lon": 22.47201,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Skrunda",
+     "lat": 56.68033,
+     "lon": 22.01209,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Liepāja",
+     "lat": 56.52414,
+     "lon": 21.01693,
+     "coord_src": "wikidata"
+    }
+   ],
+   "port": "Liepāja",
+   "mt_per_year_2025": 1.0,
+   "freight_trains_per_day": 2,
+   "relative_intensity": 0.25,
+   "estimated": true
+  },
+  {
+   "id": "jelgava-meitene",
+   "name": "Jelgava–Meitene (LT robeža, Šauļu virziens)",
+   "nodes": [
+    {
+     "name": "Jelgava",
+     "lat": 56.64059,
+     "lon": 23.73207,
+     "coord_src": "wikidata"
+    },
+    {
+     "name": "Meitene",
+     "lat": 56.4089,
+     "lon": 23.6778,
+     "coord_src": "wikidata"
+    }
+   ],
+   "border": "LT (Joniškis)",
+   "mt_per_year_2025": 0.8,
+   "freight_trains_per_day": 2,
+   "relative_intensity": 0.2,
+   "estimated": true
+  }
+ ],
+ "rail_baltica": {
+  "status": "under_construction",
+  "status_detail": "1. kārta (viens ceļš Tallina–Polijas robeža) oficiāli mērķis 2030, bet LV pusē iespējama 3–5 gadu nokavēšanās; 2026. g. darbi: dienvidu posms Misa–LT robeža (~45 km, 11 būvatļaujas), Iecavas apkopes centrs, Rīgas Centrālā stacija (dienvidu daļa 'Power On' 05.2026), Lidostas stacija. 21.05.2026 Saeima noteica secīgu (pakāpenisku) īstenošanu.",
+  "gauge_mm": 1435,
+  "design_speed_kmh": {
+   "passenger": 249,
+   "freight": 120
+  },
+  "length_km_latvia": 265,
+  "budget_2026_meur": 260,
+  "alignment_key_points": [
+   {
+    "name": "LT robeža (uz dienvidiem no Bauskas)",
+    "lat": 56.33,
+    "lon": 24.31,
+    "segment_status": "design/construction"
+   },
+   {
+    "name": "Bauska (apvedums)",
+    "lat": 56.42,
+    "lon": 24.27,
+    "segment_status": "under_construction"
+   },
+   {
+    "name": "Iecava (apkopes centrs)",
+    "lat": 56.6,
+    "lon": 24.28,
+    "segment_status": "under_construction"
+   },
+   {
+    "name": "Misa / Ķekavas dienvidi",
+    "lat": 56.7,
+    "lon": 24.22,
+    "segment_status": "under_construction"
+   },
+   {
+    "name": "Ķekava (rietumi)",
+    "lat": 56.82,
+    "lon": 24.17,
+    "segment_status": "design"
+   },
+   {
+    "name": "Lidosta Rīga (RB stacija)",
+    "lat": 56.9235,
+    "lon": 23.98,
+    "segment_status": "under_construction"
+   },
+   {
+    "name": "Torņakalns",
+    "lat": 56.932,
+    "lon": 24.088,
+    "segment_status": "design"
+   },
+   {
+    "name": "Rīgas Centrālā stacija",
+    "lat": 56.9463,
+    "lon": 24.1215,
+    "segment_status": "under_construction"
+   },
+   {
+    "name": "Daugavas tilts / Rīgas austrumi",
+    "lat": 56.96,
+    "lon": 24.2,
+    "segment_status": "design"
+   },
+   {
+    "name": "Upeslejas (Ropažu nov.)",
+    "lat": 56.975,
+    "lon": 24.33,
+    "segment_status": "design"
+   },
+   {
+    "name": "Vangažu apkārtne",
+    "lat": 57.09,
+    "lon": 24.5,
+    "segment_status": "design"
+   },
+   {
+    "name": "Sēja / Lēdurga",
+    "lat": 57.27,
+    "lon": 24.62,
+    "segment_status": "design"
+   },
+   {
+    "name": "Limbaži (austrumi)",
+    "lat": 57.5,
+    "lon": 24.75,
+    "segment_status": "design"
+   },
+   {
+    "name": "Salacgrīvas apkārtne (iekšzemē)",
+    "lat": 57.72,
+    "lon": 24.58,
+    "segment_status": "design"
+   },
+   {
+    "name": "EE robeža (Ikla virziens, uz Pērnavu)",
+    "lat": 57.875,
+    "lon": 24.5,
+    "segment_status": "design"
+   }
+  ],
+  "stations_planned_lv": [
+   "Rīgas Centrālā",
+   "Lidosta Rīga",
+   "reģionālās: Iecava, Ķekava, Upeslejas, Vangaži, Saulkrasti (Skulte?), Limbaži, Salacgrīva u.c."
+  ],
+  "estimated": true,
+  "notes": "Trases punkti aptuveni (±2–4 km), no RB shēmām/vispārzināmā trases apraksta; precīzu ģeometriju ņemt no OSM (railway=construction, name~'Rail Baltica')."
+ },
+ "roads": [
+  {
+   "ref": "A1",
+   "name": "Rīga (Baltezers) - Igaunijas robeža (Ainaži)",
+   "year": 2025,
+   "aadt": {
+    "start": 28264,
+    "mid": 7051,
+    "end": 4823
+   },
+   "aadt_max": 28264,
+   "aadt_min": 4823,
+   "aadt_length_weighted": 9344,
+   "heavy_share": 0.303,
+   "measured_km": 101.7,
+   "segments": [
+    {
+     "from_km": 0.0,
+     "to_km": 6.94,
+     "aadt_2025": 28264,
+     "aadt_2019": 27425,
+     "heavy_share": 0.164
+    },
+    {
+     "from_km": 6.94,
+     "to_km": 13.03,
+     "aadt_2025": 16654,
+     "aadt_2019": 14742,
+     "heavy_share": 0.199
+    },
+    {
+     "from_km": 13.03,
+     "to_km": 21.3,
+     "aadt_2025": 14280,
+     "aadt_2019": 13517,
+     "heavy_share": 0.213
+    },
+    {
+     "from_km": 21.3,
+     "to_km": 31.62,
+     "aadt_2025": 9944,
+     "aadt_2019": 9743,
+     "heavy_share": 0.255
+    },
+    {
+     "from_km": 31.62,
+     "to_km": 40.41,
+     "aadt_2025": 9200,
+     "aadt_2019": 8880,
+     "heavy_share": 0.307
+    },
+    {
+     "from_km": 40.41,
+     "to_km": 57.68,
+     "aadt_2025": 7051,
+     "aadt_2019": 6947,
+     "heavy_share": 0.384
+    },
+    {
+     "from_km": 57.68,
+     "to_km": 83.88,
+     "aadt_2025": 5482,
+     "aadt_2019": 5648,
+     "heavy_share": 0.471
+    },
+    {
+     "from_km": 83.88,
+     "to_km": 101.74,
+     "aadt_2025": 4823,
+     "aadt_2019": 4728,
+     "heavy_share": 0.519
+    }
+   ],
+   "estimated": false,
+   "notes": "Rīga (Baltezers)–Ainaži; Via Baltica uz Tallinu."
+  },
+  {
+   "ref": "A2",
+   "name": "Rīga - Sigulda - Igaunijas robeža (Veclaicene)",
+   "year": 2025,
+   "aadt": {
+    "start": 40981,
+    "mid": 3641,
+    "end": 610
+   },
+   "aadt_max": 40981,
+   "aadt_min": 610,
+   "aadt_length_weighted": 7123,
+   "heavy_share": 0.165,
+   "measured_km": 183.2,
+   "segments": [
+    {
+     "from_km": 12.4,
+     "to_km": 14.13,
+     "aadt_2025": 40981,
+     "aadt_2019": 40994,
+     "heavy_share": 0.135
+    },
+    {
+     "from_km": 14.13,
+     "to_km": 21.52,
+     "aadt_2025": 27987,
+     "aadt_2019": 29463,
+     "heavy_share": 0.157
+    },
+    {
+     "from_km": 21.52,
+     "to_km": 37.71,
+     "aadt_2025": 21103,
+     "aadt_2019": 21845,
+     "heavy_share": 0.135
+    },
+    {
+     "from_km": 37.71,
+     "to_km": 51.46,
+     "aadt_2025": 12936,
+     "aadt_2019": 13584,
+     "heavy_share": 0.124
+    },
+    {
+     "from_km": 51.46,
+     "to_km": 63.31,
+     "aadt_2025": 10662,
+     "aadt_2019": 11481,
+     "heavy_share": 0.174
+    },
+    {
+     "from_km": 63.31,
+     "to_km": 77.77,
+     "aadt_2025": 7615,
+     "aadt_2019": 8671,
+     "heavy_share": 0.16
+    },
+    {
+     "from_km": 77.77,
+     "to_km": 94.18,
+     "aadt_2025": 4176,
+     "aadt_2019": 3285,
+     "heavy_share": 0.225
+    },
+    {
+     "from_km": 94.18,
+     "to_km": 126.5,
+     "aadt_2025": 3641,
+     "aadt_2019": 3836,
+     "heavy_share": 0.249
+    },
+    {
+     "from_km": 126.5,
+     "to_km": 176.42,
+     "aadt_2025": 1466,
+     "aadt_2019": 1699,
+     "heavy_share": 0.242
+    },
+    {
+     "from_km": 176.42,
+     "to_km": 195.57,
+     "aadt_2025": 610,
+     "aadt_2019": 999,
+     "heavy_share": 0.289
+    }
+   ],
+   "estimated": false,
+   "notes": "Rīga–Sigulda–Veclaicene (EE); km 12–14 pie Rīgas ~41 000."
+  },
+  {
+   "ref": "A3",
+   "name": "Inčukalns - Valmiera - Igaunijas robeža (Valka)",
+   "year": 2025,
+   "aadt": {
+    "start": 9681,
+    "mid": 6440,
+    "end": 2065
+   },
+   "aadt_max": 11014,
+   "aadt_min": 2065,
+   "aadt_length_weighted": 5508,
+   "heavy_share": 0.212,
+   "measured_km": 113.2,
+   "segments": [
+    {
+     "from_km": 0.0,
+     "to_km": 8.61,
+     "aadt_2025": 9681,
+     "aadt_2019": 9370,
+     "heavy_share": 0.187
+    },
+    {
+     "from_km": 8.61,
+     "to_km": 39.09,
+     "aadt_2025": 6389,
+     "aadt_2019": 5642,
+     "heavy_share": 0.192
+    },
+    {
+     "from_km": 39.09,
+     "to_km": 62.95,
+     "aadt_2025": 6440,
+     "aadt_2019": 6066,
+     "heavy_share": 0.242
+    },
+    {
+     "from_km": 62.95,
+     "to_km": 66.18,
+     "aadt_2025": 11014,
+     "aadt_2019": 10402,
+     "heavy_share": 0.177
+    },
+    {
+     "from_km": 66.18,
+     "to_km": 73.17,
+     "aadt_2025": 7375,
+     "aadt_2019": 6017,
+     "heavy_share": 0.194
+    },
+    {
+     "from_km": 73.17,
+     "to_km": 89.14,
+     "aadt_2025": 3435,
+     "aadt_2019": 3288,
+     "heavy_share": 0.221
+    },
+    {
+     "from_km": 92.27,
+     "to_km": 116.3,
+     "aadt_2025": 2065,
+     "aadt_2019": 2274,
+     "heavy_share": 0.276
+    }
+   ],
+   "estimated": false
+  },
+  {
+   "ref": "A4",
+   "name": "Rīgas apvedceļš (Baltezers - Saulkalne)",
+   "year": 2025,
+   "aadt": {
+    "start": 18222,
+    "mid": 12481,
+    "end": 9353
+   },
+   "aadt_max": 18222,
+   "aadt_min": 9353,
+   "aadt_length_weighted": 12738,
+   "heavy_share": 0.273,
+   "measured_km": 20.4,
+   "segments": [
+    {
+     "from_km": 0.0,
+     "to_km": 4.88,
+     "aadt_2025": 18222,
+     "aadt_2019": 17869,
+     "heavy_share": 0.246
+    },
+    {
+     "from_km": 4.88,
+     "to_km": 9.36,
+     "aadt_2025": 11703,
+     "aadt_2019": 10835,
+     "heavy_share": 0.275
+    },
+    {
+     "from_km": 9.36,
+     "to_km": 14.29,
+     "aadt_2025": 12481,
+     "aadt_2019": 12103,
+     "heavy_share": 0.281
+    },
+    {
+     "from_km": 14.29,
+     "to_km": 20.45,
+     "aadt_2025": 9353,
+     "aadt_2019": 8856,
+     "heavy_share": 0.303
+    }
+   ],
+   "estimated": false,
+   "notes": "Rīgas apvedceļš Baltezers–Saulkalne."
+  },
+  {
+   "ref": "A5",
+   "name": "Rīgas apvedceļš (Salaspils - Babīte)",
+   "year": 2025,
+   "aadt": {
+    "start": 14397,
+    "mid": 15747,
+    "end": 17032
+   },
+   "aadt_max": 25890,
+   "aadt_min": 14397,
+   "aadt_length_weighted": 16649,
+   "heavy_share": 0.184,
+   "measured_km": 40.9,
+   "segments": [
+    {
+     "from_km": 0.0,
+     "to_km": 7.0,
+     "aadt_2025": 14397,
+     "aadt_2019": 15112,
+     "heavy_share": 0.263
+    },
+    {
+     "from_km": 7.0,
+     "to_km": 8.64,
+     "aadt_2025": 16944,
+     "aadt_2019": 14546,
+     "heavy_share": 0.244
+    },
+    {
+     "from_km": 8.64,
+     "to_km": 21.82,
+     "aadt_2025": 15747,
+     "aadt_2019": 11732,
+     "heavy_share": 0.187
+    },
+    {
+     "from_km": 21.82,
+     "to_km": 35.35,
+     "aadt_2025": 16634,
+     "aadt_2019": 14288,
+     "heavy_share": 0.163
+    },
+    {
+     "from_km": 35.35,
+     "to_km": 38.2,
+     "aadt_2025": 25890,
+     "aadt_2019": 22214,
+     "heavy_share": 0.149
+    },
+    {
+     "from_km": 38.2,
+     "to_km": 40.85,
+     "aadt_2025": 17032,
+     "aadt_2019": 15473,
+     "heavy_share": 0.114
+    }
+   ],
+   "estimated": false,
+   "notes": "Rīgas apvedceļš Salaspils–Babīte; Ķekava–A8 posmā līdz ~26 000."
+  },
+  {
+   "ref": "A6",
+   "name": "Rīga - Daugavpils - Krāslava - Baltkrievijas robeža (Patarnieki)",
+   "year": 2025,
+   "aadt": {
+    "start": 30021,
+    "mid": 3824,
+    "end": 1518
+   },
+   "aadt_max": 30021,
+   "aadt_min": 1518,
+   "aadt_length_weighted": 4796,
+   "heavy_share": 0.181,
+   "measured_km": 268.4,
+   "segments": [
+    {
+     "from_km": 17.37,
+     "to_km": 19.13,
+     "aadt_2025": 30021,
+     "aadt_2019": 25273,
+     "heavy_share": 0.163
+    },
+    {
+     "from_km": 19.13,
+     "to_km": 22.96,
+     "aadt_2025": 25547,
+     "aadt_2019": 24360,
+     "heavy_share": 0.198
+    },
+    {
+     "from_km": 22.96,
+     "to_km": 29.35,
+     "aadt_2025": 18700,
+     "aadt_2019": 19077,
+     "heavy_share": 0.102
+    },
+    {
+     "from_km": 29.35,
+     "to_km": 33.95,
+     "aadt_2025": 17389,
+     "aadt_2019": 20253,
+     "heavy_share": 0.088
+    },
+    {
+     "from_km": 39.05,
+     "to_km": 46.98,
+     "aadt_2025": 8542,
+     "aadt_2019": 9967,
+     "heavy_share": 0.095
+    },
+    {
+     "from_km": 46.98,
+     "to_km": 51.78,
+     "aadt_2025": 6704,
+     "aadt_2019": 7638,
+     "heavy_share": 0.115
+    },
+    {
+     "from_km": 51.78,
+     "to_km": 77.85,
+     "aadt_2025": 3656,
+     "aadt_2019": 6313,
+     "heavy_share": 0.129
+    },
+    {
+     "from_km": 77.85,
+     "to_km": 87.07,
+     "aadt_2025": 4465,
+     "aadt_2019": 7074,
+     "heavy_share": 0.125
+    },
+    {
+     "from_km": 87.07,
+     "to_km": 117.72,
+     "aadt_2025": 5880,
+     "aadt_2019": 7011,
+     "heavy_share": 0.216
+    },
+    {
+     "from_km": 117.72,
+     "to_km": 131.66,
+     "aadt_2025": 3014,
+     "aadt_2019": 3692,
+     "heavy_share": 0.373
+    },
+    {
+     "from_km": 131.66,
+     "to_km": 143.9,
+     "aadt_2025": 6476,
+     "aadt_2019": 6991,
+     "heavy_share": 0.212
+    },
+    {
+     "from_km": 149.54,
+     "to_km": 171.64,
+     "aadt_2025": 3824,
+     "aadt_2019": 4211,
+     "heavy_share": 0.179
+    },
+    {
+     "from_km": 176.21,
+     "to_km": 201.74,
+     "aadt_2025": 2412,
+     "aadt_2019": 2810,
+     "heavy_share": 0.204
+    },
+    {
+     "from_km": 201.74,
+     "to_km": 224.55,
+     "aadt_2025": 3504,
+     "aadt_2019": 3651,
+     "heavy_share": 0.2
+    },
+    {
+     "from_km": 224.55,
+     "to_km": 238.65,
+     "aadt_2025": 1900,
+     "aadt_2019": 1772,
+     "heavy_share": 0.467
+    },
+    {
+     "from_km": 238.65,
+     "to_km": 268.71,
+     "aadt_2025": 3240,
+     "aadt_2019": 3068,
+     "heavy_share": 0.159
+    },
+    {
+     "from_km": 274.08,
+     "to_km": 306.49,
+     "aadt_2025": 1518,
+     "aadt_2019": 1500,
+     "heavy_share": 0.301
+    }
+   ],
+   "estimated": false,
+   "notes": "Rīga–Daugavpils–Krāslava–BY robeža; Rīgas izeja ~30 000."
+  },
+  {
+   "ref": "A7",
+   "name": "Rīga - Bauska - Lietuvas robeža (Grenctāle)",
+   "year": 2025,
+   "aadt": {
+    "start": 30365,
+    "mid": 10877,
+    "end": 6016
+   },
+   "aadt_max": 30365,
+   "aadt_min": 6016,
+   "aadt_length_weighted": 11937,
+   "heavy_share": 0.295,
+   "measured_km": 75.5,
+   "segments": [
+    {
+     "from_km": 7.47,
+     "to_km": 9.53,
+     "aadt_2025": 30365,
+     "aadt_2019": 28307,
+     "heavy_share": 0.099
+    },
+    {
+     "from_km": 9.53,
+     "to_km": 10.52,
+     "aadt_2025": 23413,
+     "aadt_2019": 19746,
+     "heavy_share": 0.116
+    },
+    {
+     "from_km": 10.52,
+     "to_km": 19.32,
+     "aadt_2025": 14685,
+     "aadt_2019": null,
+     "heavy_share": 0.131
+    },
+    {
+     "from_km": 19.32,
+     "to_km": 24.27,
+     "aadt_2025": 9190,
+     "aadt_2019": null,
+     "heavy_share": 0.234
+    },
+    {
+     "from_km": 24.27,
+     "to_km": 44.6,
+     "aadt_2025": 15067,
+     "aadt_2019": 14333,
+     "heavy_share": 0.303
+    },
+    {
+     "from_km": 44.6,
+     "to_km": 65.99,
+     "aadt_2025": 10877,
+     "aadt_2019": 11490,
+     "heavy_share": 0.349
+    },
+    {
+     "from_km": 69.09,
+     "to_km": 86.12,
+     "aadt_2025": 6016,
+     "aadt_2019": 5943,
+     "heavy_share": 0.544
+    }
+   ],
+   "estimated": false,
+   "notes": "Rīga–Bauska–LT robeža (Via Baltica); Ķekavas apvedceļš atvērts 2023."
+  },
+  {
+   "ref": "A8",
+   "name": "Rīga - Jelgava - Lietuvas robeža (Meitene)",
+   "year": 2025,
+   "aadt": {
+    "start": 20898,
+    "mid": 10593,
+    "end": 2618
+   },
+   "aadt_max": 31080,
+   "aadt_min": 2618,
+   "aadt_length_weighted": 12405,
+   "heavy_share": 0.152,
+   "measured_km": 60.0,
+   "segments": [
+    {
+     "from_km": 9.93,
+     "to_km": 15.1,
+     "aadt_2025": 20898,
+     "aadt_2019": 27110,
+     "heavy_share": 0.084
+    },
+    {
+     "from_km": 15.1,
+     "to_km": 22.08,
+     "aadt_2025": 31080,
+     "aadt_2019": 31186,
+     "heavy_share": 0.128
+    },
+    {
+     "from_km": 22.08,
+     "to_km": 30.46,
+     "aadt_2025": 20085,
+     "aadt_2019": 22430,
+     "heavy_share": 0.123
+    },
+    {
+     "from_km": 30.46,
+     "to_km": 43.14,
+     "aadt_2025": 10593,
+     "aadt_2019": 11189,
+     "heavy_share": 0.189
+    },
+    {
+     "from_km": 49.38,
+     "to_km": 70.47,
+     "aadt_2025": 4815,
+     "aadt_2019": 6758,
+     "heavy_share": 0.25
+    },
+    {
+     "from_km": 70.47,
+     "to_km": 76.15,
+     "aadt_2025": 2618,
+     "aadt_2019": 2949,
+     "heavy_share": 0.342
+    }
+   ],
+   "estimated": false,
+   "notes": "Rīga–Jelgava–Meitene (LT)."
+  },
+  {
+   "ref": "A9",
+   "name": "Rīga (Skulte) - Liepāja",
+   "year": 2025,
+   "aadt": {
+    "start": 8115,
+    "mid": 9861,
+    "end": 14738
+   },
+   "aadt_max": 14738,
+   "aadt_min": 3552,
+   "aadt_length_weighted": 6058,
+   "heavy_share": 0.227,
+   "measured_km": 189.6,
+   "segments": [
+    {
+     "from_km": 0.0,
+     "to_km": 23.44,
+     "aadt_2025": 8115,
+     "aadt_2019": 7585,
+     "heavy_share": 0.225
+    },
+    {
+     "from_km": 23.44,
+     "to_km": 38.21,
+     "aadt_2025": 7777,
+     "aadt_2019": 8098,
+     "heavy_share": 0.231
+    },
+    {
+     "from_km": 38.21,
+     "to_km": 60.07,
+     "aadt_2025": 5788,
+     "aadt_2019": 5048,
+     "heavy_share": 0.209
+    },
+    {
+     "from_km": 60.07,
+     "to_km": 94.79,
+     "aadt_2025": 6645,
+     "aadt_2019": 6361,
+     "heavy_share": 0.222
+    },
+    {
+     "from_km": 94.79,
+     "to_km": 95.98,
+     "aadt_2025": 9861,
+     "aadt_2019": 9102,
+     "heavy_share": 0.17
+    },
+    {
+     "from_km": 95.98,
+     "to_km": 101.33,
+     "aadt_2025": 6892,
+     "aadt_2019": 7189,
+     "heavy_share": 0.259
+    },
+    {
+     "from_km": 101.33,
+     "to_km": 127.08,
+     "aadt_2025": 4971,
+     "aadt_2019": 4589,
+     "heavy_share": 0.243
+    },
+    {
+     "from_km": 127.08,
+     "to_km": 129.58,
+     "aadt_2025": 5192,
+     "aadt_2019": 4726,
+     "heavy_share": 0.225
+    },
+    {
+     "from_km": 131.63,
+     "to_km": 179.67,
+     "aadt_2025": 3552,
+     "aadt_2019": 3458,
+     "heavy_share": 0.28
+    },
+    {
+     "from_km": 179.67,
+     "to_km": 186.12,
+     "aadt_2025": 6874,
+     "aadt_2019": 6704,
+     "heavy_share": 0.193
+    },
+    {
+     "from_km": 186.12,
+     "to_km": 191.68,
+     "aadt_2025": 14738,
+     "aadt_2019": 13365,
+     "heavy_share": 0.139
+    }
+   ],
+   "estimated": false,
+   "notes": "Rīga (Skulte, Mārupe)–Liepāja."
+  },
+  {
+   "ref": "A10",
+   "name": "Rīga - Ventspils",
+   "year": 2025,
+   "aadt": {
+    "start": 61502,
+    "mid": 5425,
+    "end": 3964
+   },
+   "aadt_max": 61502,
+   "aadt_min": 2827,
+   "aadt_length_weighted": 7839,
+   "heavy_share": 0.145,
+   "measured_km": 168.9,
+   "segments": [
+    {
+     "from_km": 13.45,
+     "to_km": 15.37,
+     "aadt_2025": 61502,
+     "aadt_2019": 48540,
+     "heavy_share": 0.098
+    },
+    {
+     "from_km": 15.37,
+     "to_km": 19.28,
+     "aadt_2025": 45584,
+     "aadt_2019": 41316,
+     "heavy_share": 0.064
+    },
+    {
+     "from_km": 20.06,
+     "to_km": 38.16,
+     "aadt_2025": 15219,
+     "aadt_2019": 12994,
+     "heavy_share": 0.123
+    },
+    {
+     "from_km": 38.16,
+     "to_km": 44.65,
+     "aadt_2025": 11382,
+     "aadt_2019": 11404,
+     "heavy_share": 0.154
+    },
+    {
+     "from_km": 44.65,
+     "to_km": 62.89,
+     "aadt_2025": 9532,
+     "aadt_2019": 8700,
+     "heavy_share": 0.168
+    },
+    {
+     "from_km": 62.89,
+     "to_km": 80.25,
+     "aadt_2025": 5346,
+     "aadt_2019": 5233,
+     "heavy_share": 0.187
+    },
+    {
+     "from_km": 80.25,
+     "to_km": 91.42,
+     "aadt_2025": 7093,
+     "aadt_2019": 6353,
+     "heavy_share": 0.155
+    },
+    {
+     "from_km": 91.42,
+     "to_km": 113.77,
+     "aadt_2025": 5425,
+     "aadt_2019": 5049,
+     "heavy_share": 0.177
+    },
+    {
+     "from_km": 113.77,
+     "to_km": 151.04,
+     "aadt_2025": 3180,
+     "aadt_2019": 3020,
+     "heavy_share": 0.213
+    },
+    {
+     "from_km": 151.04,
+     "to_km": 181.41,
+     "aadt_2025": 2827,
+     "aadt_2019": 2688,
+     "heavy_share": 0.194
+    },
+    {
+     "from_km": 181.41,
+     "to_km": 183.13,
+     "aadt_2025": 3964,
+     "aadt_2019": 3860,
+     "heavy_share": 0.186
+    }
+   ],
+   "estimated": false,
+   "notes": "Rīga–Jūrmala–Ventspils; Jūrmalas šoseja km 13–15: ~61 500 — augstākā AADT valsts tīklā."
+  },
+  {
+   "ref": "A11",
+   "name": "Liepāja - Lietuvas robeža (Rucava)",
+   "year": 2025,
+   "aadt": {
+    "start": 5147,
+    "mid": 2192,
+    "end": 1806
+   },
+   "aadt_max": 5147,
+   "aadt_min": 1806,
+   "aadt_length_weighted": 3296,
+   "heavy_share": 0.143,
+   "measured_km": 48.5,
+   "segments": [
+    {
+     "from_km": 10.43,
+     "to_km": 30.1,
+     "aadt_2025": 5147,
+     "aadt_2019": 5166,
+     "heavy_share": 0.112
+    },
+    {
+     "from_km": 30.1,
+     "to_km": 47.08,
+     "aadt_2025": 2192,
+     "aadt_2019": 1952,
+     "heavy_share": 0.195
+    },
+    {
+     "from_km": 47.08,
+     "to_km": 58.94,
+     "aadt_2025": 1806,
+     "aadt_2019": 1927,
+     "heavy_share": 0.2
+    }
+   ],
+   "estimated": false
+  },
+  {
+   "ref": "A12",
+   "name": "Jēkabpils - Rēzekne - Ludza - Krievijas robeža (Terehova)",
+   "year": 2025,
+   "aadt": {
+    "start": 3300,
+    "mid": 3825,
+    "end": 898
+   },
+   "aadt_max": 3825,
+   "aadt_min": 898,
+   "aadt_length_weighted": 2674,
+   "heavy_share": 0.244,
+   "measured_km": 159.8,
+   "segments": [
+    {
+     "from_km": 3.9,
+     "to_km": 12.98,
+     "aadt_2025": 3300,
+     "aadt_2019": 2969,
+     "heavy_share": 0.214
+    },
+    {
+     "from_km": 12.98,
+     "to_km": 54.91,
+     "aadt_2025": 2725,
+     "aadt_2019": 2341,
+     "heavy_share": 0.28
+    },
+    {
+     "from_km": 54.91,
+     "to_km": 72.69,
+     "aadt_2025": 3313,
+     "aadt_2019": 2965,
+     "heavy_share": 0.206
+    },
+    {
+     "from_km": 72.69,
+     "to_km": 95.17,
+     "aadt_2025": 3825,
+     "aadt_2019": 3738,
+     "heavy_share": 0.199
+    },
+    {
+     "from_km": 95.17,
+     "to_km": 100.48,
+     "aadt_2025": 2824,
+     "aadt_2019": 3035,
+     "heavy_share": 0.395
+    },
+    {
+     "from_km": 100.48,
+     "to_km": 106.16,
+     "aadt_2025": 2026,
+     "aadt_2019": 1667,
+     "heavy_share": 0.274
+    },
+    {
+     "from_km": 106.16,
+     "to_km": 127.96,
+     "aadt_2025": 3261,
+     "aadt_2019": 3293,
+     "heavy_share": 0.203
+    },
+    {
+     "from_km": 127.96,
+     "to_km": 146.05,
+     "aadt_2025": 1371,
+     "aadt_2019": 1735,
+     "heavy_share": 0.334
+    },
+    {
+     "from_km": 146.05,
+     "to_km": 163.73,
+     "aadt_2025": 898,
+     "aadt_2019": 1497,
+     "heavy_share": 0.316
+    }
+   ],
+   "estimated": false,
+   "notes": "Jēkabpils–Rēzekne–Ludza–RU robeža (Terehova)."
+  },
+  {
+   "ref": "A13",
+   "name": "Krievijas robeža (Grebņeva) - Rēzekne - Daugavpils - Lietuvas robeža (Medumi)",
+   "year": 2025,
+   "aadt": {
+    "start": 490,
+    "mid": 2443,
+    "end": 2886
+   },
+   "aadt_max": 6887,
+   "aadt_min": 490,
+   "aadt_length_weighted": 3140,
+   "heavy_share": 0.206,
+   "measured_km": 147.0,
+   "segments": [
+    {
+     "from_km": 0.76,
+     "to_km": 13.17,
+     "aadt_2025": 490,
+     "aadt_2019": 869,
+     "heavy_share": 0.38
+    },
+    {
+     "from_km": 13.17,
+     "to_km": 47.65,
+     "aadt_2025": 3644,
+     "aadt_2019": 3653,
+     "heavy_share": 0.145
+    },
+    {
+     "from_km": 53.22,
+     "to_km": 72.44,
+     "aadt_2025": 4342,
+     "aadt_2019": 4164,
+     "heavy_share": 0.191
+    },
+    {
+     "from_km": 72.44,
+     "to_km": 98.08,
+     "aadt_2025": 2443,
+     "aadt_2019": 2654,
+     "heavy_share": 0.256
+    },
+    {
+     "from_km": 98.08,
+     "to_km": 113.13,
+     "aadt_2025": 2132,
+     "aadt_2019": 2391,
+     "heavy_share": 0.282
+    },
+    {
+     "from_km": 113.13,
+     "to_km": 130.7,
+     "aadt_2025": 3969,
+     "aadt_2019": 4023,
+     "heavy_share": 0.216
+    },
+    {
+     "from_km": 130.7,
+     "to_km": 134.72,
+     "aadt_2025": 6887,
+     "aadt_2019": 6601,
+     "heavy_share": 0.108
+    },
+    {
+     "from_km": 144.84,
+     "to_km": 147.97,
+     "aadt_2025": 3049,
+     "aadt_2019": 3023,
+     "heavy_share": 0.148
+    },
+    {
+     "from_km": 147.97,
+     "to_km": 163.44,
+     "aadt_2025": 2886,
+     "aadt_2019": 3008,
+     "heavy_share": 0.315
+    }
+   ],
+   "estimated": false,
+   "notes": "RU robeža (Grebņeva)–Rēzekne–Daugavpils–LT robeža (Medumi)."
+  },
+  {
+   "ref": "A14",
+   "name": "Daugavpils apvedceļš (Kalkūni - Tilti)",
+   "year": 2025,
+   "aadt": {
+    "start": 1406,
+    "mid": 1406,
+    "end": 2383
+   },
+   "aadt_max": 2383,
+   "aadt_min": 1406,
+   "aadt_length_weighted": 1892,
+   "heavy_share": 0.387,
+   "measured_km": 15.6,
+   "segments": [
+    {
+     "from_km": 0.0,
+     "to_km": 7.82,
+     "aadt_2025": 1406,
+     "aadt_2019": 1760,
+     "heavy_share": 0.415
+    },
+    {
+     "from_km": 7.82,
+     "to_km": 15.56,
+     "aadt_2025": 2383,
+     "aadt_2019": 2626,
+     "heavy_share": 0.371
+    }
+   ],
+   "estimated": false
+  },
+  {
+   "ref": "A15",
+   "name": "Rēzeknes apvedceļš",
+   "year": 2025,
+   "aadt": {
+    "start": 1746,
+    "mid": 1746,
+    "end": 1746
+   },
+   "aadt_max": 1746,
+   "aadt_min": 1746,
+   "aadt_length_weighted": 1746,
+   "heavy_share": 0.34,
+   "measured_km": 7.2,
+   "segments": [
+    {
+     "from_km": 0.0,
+     "to_km": 7.18,
+     "aadt_2025": 1746,
+     "aadt_2019": 1657,
+     "heavy_share": 0.34
+    }
+   ],
+   "estimated": false
+  }
+ ],
+ "regional_roads": [
+  {
+   "ref": "P1",
+   "name": "Rīgas rob. (Jaunciems) - Carnikava - Ādaži",
+   "year": 2025,
+   "aadt": {
+    "start": 8343,
+    "mid": 6572,
+    "end": 4999
+   },
+   "aadt_max": 8343,
+   "aadt_min": 4999,
+   "aadt_length_weighted": 7042,
+   "heavy_share": 0.044,
+   "measured_km": 16.5,
+   "estimated": false
+  },
+  {
+   "ref": "P2",
+   "name": "Juglas papīrfabrika - Upesciems",
+   "year": 2025,
+   "aadt": {
+    "start": 10880,
+    "mid": 10880,
+    "end": 10880
+   },
+   "aadt_max": 10880,
+   "aadt_min": 10880,
+   "aadt_length_weighted": 10880,
+   "heavy_share": 0.083,
+   "measured_km": 2.7,
+   "estimated": false
+  },
+  {
+   "ref": "P3",
+   "name": "Garkalne - Alauksts",
+   "year": 2025,
+   "aadt": {
+    "start": 1926,
+    "mid": 362,
+    "end": 362
+   },
+   "aadt_max": 2285,
+   "aadt_min": 362,
+   "aadt_length_weighted": 969,
+   "heavy_share": 0.13,
+   "measured_km": 92.7,
+   "estimated": false
+  },
+  {
+   "ref": "P4",
+   "name": "Rīga - Ērgļi",
+   "year": 2025,
+   "aadt": {
+    "start": 21994,
+    "mid": 944,
+    "end": 894
+   },
+   "aadt_max": 21994,
+   "aadt_min": 894,
+   "aadt_length_weighted": 2289,
+   "heavy_share": 0.122,
+   "measured_km": 93.7,
+   "estimated": false
+  },
+  {
+   "ref": "P5",
+   "name": "Ulbroka - Ogre",
+   "year": 2025,
+   "aadt": {
+    "start": 9149,
+    "mid": 9008,
+    "end": 5392
+   },
+   "aadt_max": 9149,
+   "aadt_min": 5392,
+   "aadt_length_weighted": 8370,
+   "heavy_share": 0.135,
+   "measured_km": 24.7,
+   "estimated": false
+  },
+  {
+   "ref": "P6",
+   "name": "Saulkrasti - Sēja - Ragana",
+   "year": 2025,
+   "aadt": {
+    "start": 714,
+    "mid": 714,
+    "end": 440
+   },
+   "aadt_max": 714,
+   "aadt_min": 440,
+   "aadt_length_weighted": 628,
+   "heavy_share": 0.094,
+   "measured_km": 22.4,
+   "estimated": false
+  },
+  {
+   "ref": "P7",
+   "name": "Ragana - Turaida",
+   "year": 2025,
+   "aadt": {
+    "start": 2221,
+    "mid": 2221,
+    "end": 2221
+   },
+   "aadt_max": 2221,
+   "aadt_min": 2221,
+   "aadt_length_weighted": 2221,
+   "heavy_share": 0.107,
+   "measured_km": 9.8,
+   "estimated": false
+  },
+  {
+   "ref": "P8",
+   "name": "Inciems - Sigulda - Ķegums",
+   "year": 2025,
+   "aadt": {
+    "start": 1720,
+    "mid": 1647,
+    "end": 3570
+   },
+   "aadt_max": 5802,
+   "aadt_min": 1647,
+   "aadt_length_weighted": 2446,
+   "heavy_share": 0.118,
+   "measured_km": 73.8,
+   "estimated": false
+  },
+  {
+   "ref": "P9",
+   "name": "Ragana - Limbaži",
+   "year": 2025,
+   "aadt": {
+    "start": 2681,
+    "mid": 1341,
+    "end": 1341
+   },
+   "aadt_max": 2681,
+   "aadt_min": 1341,
+   "aadt_length_weighted": 1645,
+   "heavy_share": 0.137,
+   "measured_km": 37.1,
+   "estimated": false
+  },
+  {
+   "ref": "P10",
+   "name": "Inčukalns - Ropaži - Ikšķile",
+   "year": 2025,
+   "aadt": {
+    "start": 4285,
+    "mid": 5314,
+    "end": 3223
+   },
+   "aadt_max": 5314,
+   "aadt_min": 1486,
+   "aadt_length_weighted": 2647,
+   "heavy_share": 0.148,
+   "measured_km": 39.7,
+   "estimated": false
+  },
+  {
+   "ref": "P11",
+   "name": "Kocēni - Limbaži - Tūja",
+   "year": 2025,
+   "aadt": {
+    "start": 1834,
+    "mid": 1834,
+    "end": 606
+   },
+   "aadt_max": 3158,
+   "aadt_min": 606,
+   "aadt_length_weighted": 1853,
+   "heavy_share": 0.173,
+   "measured_km": 55.6,
+   "estimated": false
+  },
+  {
+   "ref": "P12",
+   "name": "Limbaži - Salacgrīva",
+   "year": 2025,
+   "aadt": {
+    "start": 1050,
+    "mid": 539,
+    "end": 539
+   },
+   "aadt_max": 1050,
+   "aadt_min": 539,
+   "aadt_length_weighted": 780,
+   "heavy_share": 0.071,
+   "measured_km": 44.1,
+   "estimated": false
+  },
+  {
+   "ref": "P13",
+   "name": "Limbaži - Aloja",
+   "year": 2025,
+   "aadt": {
+    "start": 2574,
+    "mid": 953,
+    "end": 953
+   },
+   "aadt_max": 2574,
+   "aadt_min": 953,
+   "aadt_length_weighted": 1550,
+   "heavy_share": 0.091,
+   "measured_km": 30.3,
+   "estimated": false
+  },
+  {
+   "ref": "P14",
+   "name": "Umurga - Cēsis - Līvi",
+   "year": 2025,
+   "aadt": {
+    "start": 1281,
+    "mid": 2222,
+    "end": 3684
+   },
+   "aadt_max": 3684,
+   "aadt_min": 1281,
+   "aadt_length_weighted": 1803,
+   "heavy_share": 0.106,
+   "measured_km": 37.1,
+   "estimated": false
+  },
+  {
+   "ref": "P15",
+   "name": "Ainaži - Matīši",
+   "year": 2025,
+   "aadt": {
+    "start": 1140,
+    "mid": 1656,
+    "end": 1340
+   },
+   "aadt_max": 1656,
+   "aadt_min": 1140,
+   "aadt_length_weighted": 1307,
+   "heavy_share": 0.2,
+   "measured_km": 56.6,
+   "estimated": false
+  },
+  {
+   "ref": "P16",
+   "name": "Valmiera - Matīši - Mazsalaca",
+   "year": 2025,
+   "aadt": {
+    "start": 3647,
+    "mid": 3647,
+    "end": 1432
+   },
+   "aadt_max": 3647,
+   "aadt_min": 1432,
+   "aadt_length_weighted": 2620,
+   "heavy_share": 0.068,
+   "measured_km": 42.0,
+   "estimated": false
+  },
+  {
+   "ref": "P17",
+   "name": "Valmiera - Rūjiena - Igaunijas robeža (Unguriņi)",
+   "year": 2025,
+   "aadt": {
+    "start": 3306,
+    "mid": 1814,
+    "end": 416
+   },
+   "aadt_max": 3306,
+   "aadt_min": 416,
+   "aadt_length_weighted": 1906,
+   "heavy_share": 0.123,
+   "measured_km": 53.1,
+   "estimated": false
+  },
+  {
+   "ref": "P18",
+   "name": "Valmiera - Smiltene",
+   "year": 2025,
+   "aadt": {
+    "start": 7804,
+    "mid": 2900,
+    "end": 2900
+   },
+   "aadt_max": 7804,
+   "aadt_min": 2900,
+   "aadt_length_weighted": 3410,
+   "heavy_share": 0.147,
+   "measured_km": 32.9,
+   "estimated": false
+  },
+  {
+   "ref": "P19",
+   "name": "Ape (Vidzemes šoseja) - LR robeža",
+   "year": 2025,
+   "aadt": {
+    "start": 903,
+    "mid": 903,
+    "end": 416
+   },
+   "aadt_max": 903,
+   "aadt_min": 416,
+   "aadt_length_weighted": 689,
+   "heavy_share": 0.199,
+   "measured_km": 3.2,
+   "estimated": false
+  },
+  {
+   "ref": "P20",
+   "name": "Valmiera - Cēsis - Drabeši",
+   "year": 2025,
+   "aadt": {
+    "start": 7244,
+    "mid": 3495,
+    "end": 5142
+   },
+   "aadt_max": 7244,
+   "aadt_min": 3495,
+   "aadt_length_weighted": 5455,
+   "heavy_share": 0.084,
+   "measured_km": 36.6,
+   "estimated": false
+  },
+  {
+   "ref": "P21",
+   "name": "Rūjiena - Mazsalaca",
+   "year": 2025,
+   "aadt": {
+    "start": 1018,
+    "mid": 608,
+    "end": 608
+   },
+   "aadt_max": 1018,
+   "aadt_min": 608,
+   "aadt_length_weighted": 678,
+   "heavy_share": 0.107,
+   "measured_km": 18.6,
+   "estimated": false
+  },
+  {
+   "ref": "P22",
+   "name": "Valka - Rūjiena",
+   "year": 2025,
+   "aadt": {
+    "start": 1056,
+    "mid": 718,
+    "end": 1551
+   },
+   "aadt_max": 1551,
+   "aadt_min": 314,
+   "aadt_length_weighted": 804,
+   "heavy_share": 0.104,
+   "measured_km": 45.5,
+   "estimated": false
+  },
+  {
+   "ref": "P23",
+   "name": "Valka - Vireši",
+   "year": 2025,
+   "aadt": {
+    "start": 203,
+    "mid": 140,
+    "end": 444
+   },
+   "aadt_max": 444,
+   "aadt_min": 140,
+   "aadt_length_weighted": 207,
+   "heavy_share": 0.127,
+   "measured_km": 48.1,
+   "estimated": false
+  },
+  {
+   "ref": "P24",
+   "name": "Smiltene - Valka",
+   "year": 2025,
+   "aadt": {
+    "start": 1945,
+    "mid": 1375,
+    "end": 1191
+   },
+   "aadt_max": 1945,
+   "aadt_min": 1191,
+   "aadt_length_weighted": 1440,
+   "heavy_share": 0.149,
+   "measured_km": 41.0,
+   "estimated": false
+  },
+  {
+   "ref": "P25",
+   "name": "Smiltene - Strenči",
+   "year": 2025,
+   "aadt": {
+    "start": 1120,
+    "mid": 1120,
+    "end": 857
+   },
+   "aadt_max": 1120,
+   "aadt_min": 857,
+   "aadt_length_weighted": 998,
+   "heavy_share": 0.138,
+   "measured_km": 26.7,
+   "estimated": false
+  },
+  {
+   "ref": "P26",
+   "name": "Sedas pievedceļš",
+   "year": 2025,
+   "aadt": {
+    "start": 990,
+    "mid": 990,
+    "end": 990
+   },
+   "aadt_max": 990,
+   "aadt_min": 990,
+   "aadt_length_weighted": 990,
+   "heavy_share": 0.112,
+   "measured_km": 2.4,
+   "estimated": false
+  },
+  {
+   "ref": "P27",
+   "name": "Smiltene - Gulbene",
+   "year": 2025,
+   "aadt": {
+    "start": 4271,
+    "mid": 2484,
+    "end": 3195
+   },
+   "aadt_max": 4271,
+   "aadt_min": 2484,
+   "aadt_length_weighted": 2937,
+   "heavy_share": 0.201,
+   "measured_km": 59.7,
+   "estimated": false
+  },
+  {
+   "ref": "P28",
+   "name": "Priekuļi - Rauna",
+   "year": 2025,
+   "aadt": {
+    "start": 1501,
+    "mid": 1418,
+    "end": 602
+   },
+   "aadt_max": 1501,
+   "aadt_min": 602,
+   "aadt_length_weighted": 1153,
+   "heavy_share": 0.104,
+   "measured_km": 21.8,
+   "estimated": false
+  },
+  {
+   "ref": "P29",
+   "name": "Rauna ( Vidzemes šos.) - Drusti - Jaunpiebalga",
+   "year": 2025,
+   "aadt": {
+    "start": 343,
+    "mid": 343,
+    "end": 343
+   },
+   "aadt_max": 343,
+   "aadt_min": 343,
+   "aadt_length_weighted": 343,
+   "heavy_share": 0.078,
+   "measured_km": 31.8,
+   "estimated": false
+  },
+  {
+   "ref": "P30",
+   "name": "Cēsis - Vecpiebalga - Madona",
+   "year": 2025,
+   "aadt": {
+    "start": 9561,
+    "mid": 2250,
+    "end": 1434
+   },
+   "aadt_max": 9561,
+   "aadt_min": 1434,
+   "aadt_length_weighted": 2085,
+   "heavy_share": 0.116,
+   "measured_km": 81.8,
+   "estimated": false
+  },
+  {
+   "ref": "P31",
+   "name": "Ērgļi - Drabeši",
+   "year": 2025,
+   "aadt": {
+    "start": 251,
+    "mid": 251,
+    "end": 630
+   },
+   "aadt_max": 630,
+   "aadt_min": 251,
+   "aadt_length_weighted": 405,
+   "heavy_share": 0.073,
+   "measured_km": 52.0,
+   "estimated": false
+  },
+  {
+   "ref": "P32",
+   "name": "Augšlīgatne - Skrīveri",
+   "year": 2025,
+   "aadt": {
+    "start": 1395,
+    "mid": 518,
+    "end": 1046
+   },
+   "aadt_max": 1709,
+   "aadt_min": 518,
+   "aadt_length_weighted": 1213,
+   "heavy_share": 0.129,
+   "measured_km": 72.5,
+   "estimated": false
+  },
+  {
+   "ref": "P33",
+   "name": "Ērgļi - Jaunpiebalga - Saliņkrogs",
+   "year": 2025,
+   "aadt": {
+    "start": 565,
+    "mid": 904,
+    "end": 610
+   },
+   "aadt_max": 904,
+   "aadt_min": 136,
+   "aadt_length_weighted": 683,
+   "heavy_share": 0.115,
+   "measured_km": 60.3,
+   "estimated": false
+  },
+  {
+   "ref": "P34",
+   "name": "Sinole - Silakrogs",
+   "year": 2025,
+   "aadt": {
+    "start": 1003,
+    "mid": 596,
+    "end": 596
+   },
+   "aadt_max": 1003,
+   "aadt_min": 596,
+   "aadt_length_weighted": 723,
+   "heavy_share": 0.078,
+   "measured_km": 41.6,
+   "estimated": false
+  },
+  {
+   "ref": "P35",
+   "name": "Gulbene - Balvi - Viļaka - Krievijas rob.(Vientuļi)",
+   "year": 2025,
+   "aadt": {
+    "start": 3197,
+    "mid": 2422,
+    "end": 913
+   },
+   "aadt_max": 3197,
+   "aadt_min": 913,
+   "aadt_length_weighted": 2013,
+   "heavy_share": 0.165,
+   "measured_km": 56.7,
+   "estimated": false
+  },
+  {
+   "ref": "P36",
+   "name": "Rēzekne - Gulbene",
+   "year": 2025,
+   "aadt": {
+    "start": 4895,
+    "mid": 1559,
+    "end": 1704
+   },
+   "aadt_max": 4895,
+   "aadt_min": 1228,
+   "aadt_length_weighted": 1645,
+   "heavy_share": 0.159,
+   "measured_km": 82.7,
+   "estimated": false
+  },
+  {
+   "ref": "P37",
+   "name": "Pļaviņas (Gostiņi) - Madona - Gulbene",
+   "year": 2025,
+   "aadt": {
+    "start": 2638,
+    "mid": 2866,
+    "end": 1927
+   },
+   "aadt_max": 4025,
+   "aadt_min": 1927,
+   "aadt_length_weighted": 2561,
+   "heavy_share": 0.156,
+   "measured_km": 85.5,
+   "estimated": false
+  },
+  {
+   "ref": "P38",
+   "name": "Cesvaine - Velēna",
+   "year": 2025,
+   "aadt": {
+    "start": 362,
+    "mid": 362,
+    "end": 1174
+   },
+   "aadt_max": 1174,
+   "aadt_min": 312,
+   "aadt_length_weighted": 498,
+   "heavy_share": 0.183,
+   "measured_km": 36.6,
+   "estimated": false
+  },
+  {
+   "ref": "P39",
+   "name": "Alūksne - Ape",
+   "year": 2025,
+   "aadt": {
+    "start": 2113,
+    "mid": 1166,
+    "end": 650
+   },
+   "aadt_max": 2113,
+   "aadt_min": 650,
+   "aadt_length_weighted": 1221,
+   "heavy_share": 0.148,
+   "measured_km": 23.8,
+   "estimated": false
+  },
+  {
+   "ref": "P40",
+   "name": "Alūksne - Zaiceva",
+   "year": 2025,
+   "aadt": {
+    "start": 1421,
+    "mid": 457,
+    "end": 457
+   },
+   "aadt_max": 1421,
+   "aadt_min": 457,
+   "aadt_length_weighted": 512,
+   "heavy_share": 0.078,
+   "measured_km": 22.0,
+   "estimated": false
+  },
+  {
+   "ref": "P41",
+   "name": "Alūksne - Liepna",
+   "year": 2025,
+   "aadt": {
+    "start": 997,
+    "mid": 360,
+    "end": 360
+   },
+   "aadt_max": 997,
+   "aadt_min": 360,
+   "aadt_length_weighted": 456,
+   "heavy_share": 0.106,
+   "measured_km": 30.6,
+   "estimated": false
+  },
+  {
+   "ref": "P42",
+   "name": "Viļaka - Zaiceva - Krievijas rob. (Pededze )",
+   "year": 2025,
+   "aadt": {
+    "start": 197,
+    "mid": 197,
+    "end": 211
+   },
+   "aadt_max": 211,
+   "aadt_min": 140,
+   "aadt_length_weighted": 182,
+   "heavy_share": 0.194,
+   "measured_km": 47.5,
+   "estimated": false
+  },
+  {
+   "ref": "P43",
+   "name": "Litene - Alūksne",
+   "year": 2025,
+   "aadt": {
+    "start": 1759,
+    "mid": 1759,
+    "end": 2305
+   },
+   "aadt_max": 2305,
+   "aadt_min": 1759,
+   "aadt_length_weighted": 1856,
+   "heavy_share": 0.064,
+   "measured_km": 24.3,
+   "estimated": false
+  },
+  {
+   "ref": "P44",
+   "name": "Ilzene - Līzespasts",
+   "year": 2025,
+   "aadt": {
+    "start": 392,
+    "mid": 392,
+    "end": 392
+   },
+   "aadt_max": 392,
+   "aadt_min": 392,
+   "aadt_length_weighted": 392,
+   "heavy_share": 0.162,
+   "measured_km": 21.8,
+   "estimated": false
+  },
+  {
+   "ref": "P45",
+   "name": "Viļaka - Kārsava",
+   "year": 2025,
+   "aadt": {
+    "start": 579,
+    "mid": 778,
+    "end": 778
+   },
+   "aadt_max": 778,
+   "aadt_min": 579,
+   "aadt_length_weighted": 690,
+   "heavy_share": 0.159,
+   "measured_km": 49.7,
+   "estimated": false
+  },
+  {
+   "ref": "P46",
+   "name": "Dubļeva - Cērpene",
+   "year": 2025,
+   "aadt": {
+    "start": 779,
+    "mid": 779,
+    "end": 779
+   },
+   "aadt_max": 779,
+   "aadt_min": 779,
+   "aadt_length_weighted": 779,
+   "heavy_share": 0.142,
+   "measured_km": 22.8,
+   "estimated": false
+  },
+  {
+   "ref": "P47",
+   "name": "Balvi - Kapūne",
+   "year": 2025,
+   "aadt": {
+    "start": 1842,
+    "mid": 1044,
+    "end": 1044
+   },
+   "aadt_max": 1842,
+   "aadt_min": 1044,
+   "aadt_length_weighted": 1334,
+   "heavy_share": 0.108,
+   "measured_km": 22.6,
+   "estimated": false
+  },
+  {
+   "ref": "P48",
+   "name": "Kārsava - Tilža - Dubļukalns",
+   "year": 2025,
+   "aadt": {
+    "start": 703,
+    "mid": 703,
+    "end": 522
+   },
+   "aadt_max": 703,
+   "aadt_min": 522,
+   "aadt_length_weighted": 623,
+   "heavy_share": 0.075,
+   "measured_km": 47.2,
+   "estimated": false
+  },
+  {
+   "ref": "P49",
+   "name": "Kārsava - Ludza - Ezernieki",
+   "year": 2025,
+   "aadt": {
+    "start": 875,
+    "mid": 959,
+    "end": 316
+   },
+   "aadt_max": 1282,
+   "aadt_min": 316,
+   "aadt_length_weighted": 736,
+   "heavy_share": 0.128,
+   "measured_km": 71.4,
+   "estimated": false
+  },
+  {
+   "ref": "P50",
+   "name": "Kārsava - LV robeža (Aizgārša)",
+   "year": 2025,
+   "aadt": {
+    "start": 1229,
+    "mid": 662,
+    "end": 662
+   },
+   "aadt_max": 1229,
+   "aadt_min": 662,
+   "aadt_length_weighted": 739,
+   "heavy_share": 0.147,
+   "measured_km": 15.2,
+   "estimated": false
+  },
+  {
+   "ref": "P51",
+   "name": "Ventspils pievedceļš",
+   "year": 2025,
+   "aadt": {
+    "start": 2711,
+    "mid": 2711,
+    "end": 2711
+   },
+   "aadt_max": 2711,
+   "aadt_min": 2711,
+   "aadt_length_weighted": 2711,
+   "heavy_share": 0.095,
+   "measured_km": 1.1,
+   "estimated": false
+  },
+  {
+   "ref": "P52",
+   "name": "Ploski - Zilupe - Šķaune - Ezernieki",
+   "year": 2025,
+   "aadt": {
+    "start": 827,
+    "mid": 472,
+    "end": 319
+   },
+   "aadt_max": 827,
+   "aadt_min": 319,
+   "aadt_length_weighted": 422,
+   "heavy_share": 0.155,
+   "measured_km": 57.6,
+   "estimated": false
+  },
+  {
+   "ref": "P53",
+   "name": "Duči - Limbaži",
+   "year": 2025,
+   "aadt": {
+    "start": 1803,
+    "mid": 1803,
+    "end": 2118
+   },
+   "aadt_max": 2118,
+   "aadt_min": 1803,
+   "aadt_length_weighted": 1895,
+   "heavy_share": 0.109,
+   "measured_km": 25.9,
+   "estimated": false
+  },
+  {
+   "ref": "P54",
+   "name": "Rēzekne - Greiškāni",
+   "year": 2025,
+   "aadt": {
+    "start": 2619,
+    "mid": 2619,
+    "end": 2619
+   },
+   "aadt_max": 2619,
+   "aadt_min": 2619,
+   "aadt_length_weighted": 2619,
+   "heavy_share": 0.092,
+   "measured_km": 2.6,
+   "estimated": false
+  },
+  {
+   "ref": "P55",
+   "name": "Rēzekne - Dagda",
+   "year": 2025,
+   "aadt": {
+    "start": 2133,
+    "mid": 627,
+    "end": 919
+   },
+   "aadt_max": 2133,
+   "aadt_min": 627,
+   "aadt_length_weighted": 1366,
+   "heavy_share": 0.136,
+   "measured_km": 55.1,
+   "estimated": false
+  },
+  {
+   "ref": "P56",
+   "name": "Malta - Kaunata",
+   "year": 2025,
+   "aadt": {
+    "start": 202,
+    "mid": 202,
+    "end": 382
+   },
+   "aadt_max": 382,
+   "aadt_min": 202,
+   "aadt_length_weighted": 248,
+   "heavy_share": 0.146,
+   "measured_km": 26.9,
+   "estimated": false
+  },
+  {
+   "ref": "P57",
+   "name": "Malta - Sloboda",
+   "year": 2025,
+   "aadt": {
+    "start": 1116,
+    "mid": 601,
+    "end": 481
+   },
+   "aadt_max": 1116,
+   "aadt_min": 481,
+   "aadt_length_weighted": 593,
+   "heavy_share": 0.114,
+   "measured_km": 36.2,
+   "estimated": false
+  },
+  {
+   "ref": "P58",
+   "name": "Viļāni - Preiļi - Špoģi",
+   "year": 2025,
+   "aadt": {
+    "start": 1227,
+    "mid": 2437,
+    "end": 2431
+   },
+   "aadt_max": 2437,
+   "aadt_min": 1227,
+   "aadt_length_weighted": 1898,
+   "heavy_share": 0.121,
+   "measured_km": 58.2,
+   "estimated": false
+  },
+  {
+   "ref": "P59",
+   "name": "Viļāni - Ružina - Malta",
+   "year": 2025,
+   "aadt": {
+    "start": 896,
+    "mid": 896,
+    "end": 896
+   },
+   "aadt_max": 896,
+   "aadt_min": 896,
+   "aadt_length_weighted": 896,
+   "heavy_share": 0.112,
+   "measured_km": 27.4,
+   "estimated": false
+  },
+  {
+   "ref": "P60",
+   "name": "Dagda - Aglona",
+   "year": 2025,
+   "aadt": {
+    "start": 1138,
+    "mid": 631,
+    "end": 631
+   },
+   "aadt_max": 1138,
+   "aadt_min": 631,
+   "aadt_length_weighted": 684,
+   "heavy_share": 0.17,
+   "measured_km": 34.0,
+   "estimated": false
+  },
+  {
+   "ref": "P61",
+   "name": "Krāslava - Dagda",
+   "year": 2025,
+   "aadt": {
+    "start": 1560,
+    "mid": 1560,
+    "end": 1560
+   },
+   "aadt_max": 1560,
+   "aadt_min": 1560,
+   "aadt_length_weighted": 1560,
+   "heavy_share": 0.163,
+   "measured_km": 31.0,
+   "estimated": false
+  },
+  {
+   "ref": "P62",
+   "name": "Krāslava - Preiļi - Madona (Madonas apvedceļš)",
+   "year": 2025,
+   "aadt": {
+    "start": 1233,
+    "mid": 683,
+    "end": 1012
+   },
+   "aadt_max": 1956,
+   "aadt_min": 384,
+   "aadt_length_weighted": 990,
+   "heavy_share": 0.112,
+   "measured_km": 137.2,
+   "estimated": false
+  },
+  {
+   "ref": "P63",
+   "name": "Līvāni - Preiļi",
+   "year": 2025,
+   "aadt": {
+    "start": 2238,
+    "mid": 2238,
+    "end": 2238
+   },
+   "aadt_max": 2238,
+   "aadt_min": 2238,
+   "aadt_length_weighted": 2238,
+   "heavy_share": 0.146,
+   "measured_km": 33.7,
+   "estimated": false
+  },
+  {
+   "ref": "P64",
+   "name": "Višķi - Nīcgale",
+   "year": 2025,
+   "aadt": {
+    "start": 830,
+    "mid": 565,
+    "end": 565
+   },
+   "aadt_max": 830,
+   "aadt_min": 565,
+   "aadt_length_weighted": 605,
+   "heavy_share": 0.082,
+   "measured_km": 31.4,
+   "estimated": false
+  },
+  {
+   "ref": "P65",
+   "name": "Stropi - Krauja",
+   "year": 2025,
+   "aadt": {
+    "start": 3459,
+    "mid": 3459,
+    "end": 3459
+   },
+   "aadt_max": 3459,
+   "aadt_min": 3459,
+   "aadt_length_weighted": 3459,
+   "heavy_share": 0.098,
+   "measured_km": 4.5,
+   "estimated": false
+  },
+  {
+   "ref": "P67",
+   "name": "Daugavpils - Tilti",
+   "year": 2025,
+   "aadt": {
+    "start": 4047,
+    "mid": 4047,
+    "end": 4047
+   },
+   "aadt_max": 4047,
+   "aadt_min": 4047,
+   "aadt_length_weighted": 4047,
+   "heavy_share": 0.141,
+   "measured_km": 2.7,
+   "estimated": false
+  },
+  {
+   "ref": "P68",
+   "name": "Daugavpils - Skrudaliena - Baltkrievijas rob.(Silene)",
+   "year": 2025,
+   "aadt": {
+    "start": 1807,
+    "mid": 678,
+    "end": 678
+   },
+   "aadt_max": 1807,
+   "aadt_min": 678,
+   "aadt_length_weighted": 1179,
+   "heavy_share": 0.101,
+   "measured_km": 25.8,
+   "estimated": false
+  },
+  {
+   "ref": "P69",
+   "name": "Skrudaliena - Kaplava - Krāslava",
+   "year": 2025,
+   "aadt": {
+    "start": 832,
+    "mid": 832,
+    "end": 570
+   },
+   "aadt_max": 832,
+   "aadt_min": 570,
+   "aadt_length_weighted": 720,
+   "heavy_share": 0.171,
+   "measured_km": 33.4,
+   "estimated": false
+  },
+  {
+   "ref": "P70",
+   "name": "Svente - Lietuvas rob. ( Subate )",
+   "year": 2025,
+   "aadt": {
+    "start": 1458,
+    "mid": 1911,
+    "end": 715
+   },
+   "aadt_max": 1911,
+   "aadt_min": 715,
+   "aadt_length_weighted": 1727,
+   "heavy_share": 0.233,
+   "measured_km": 39.0,
+   "estimated": false
+  },
+  {
+   "ref": "P72",
+   "name": "Ilūkste - Bebrene - Birži",
+   "year": 2025,
+   "aadt": {
+    "start": 329,
+    "mid": 262,
+    "end": 1819
+   },
+   "aadt_max": 1819,
+   "aadt_min": 262,
+   "aadt_length_weighted": 564,
+   "heavy_share": 0.149,
+   "measured_km": 68.3,
+   "estimated": false
+  },
+  {
+   "ref": "P73",
+   "name": "Vecumnieki - Nereta - Subate",
+   "year": 2025,
+   "aadt": {
+    "start": 2842,
+    "mid": 2231,
+    "end": 2089
+   },
+   "aadt_max": 2842,
+   "aadt_min": 1770,
+   "aadt_length_weighted": 1979,
+   "heavy_share": 0.167,
+   "measured_km": 113.2,
+   "estimated": false
+  },
+  {
+   "ref": "P74",
+   "name": "Siliņi - Aknīste - LR robeža",
+   "year": 2025,
+   "aadt": {
+    "start": 1088,
+    "mid": 1088,
+    "end": 240
+   },
+   "aadt_max": 1088,
+   "aadt_min": 240,
+   "aadt_length_weighted": 943,
+   "heavy_share": 0.238,
+   "measured_km": 27.2,
+   "estimated": false
+  },
+  {
+   "ref": "P75",
+   "name": "Jēkabpils - LR robeža (Nereta)",
+   "year": 2025,
+   "aadt": {
+    "start": 3475,
+    "mid": 656,
+    "end": 293
+   },
+   "aadt_max": 3475,
+   "aadt_min": 293,
+   "aadt_length_weighted": 1338,
+   "heavy_share": 0.178,
+   "measured_km": 49.9,
+   "estimated": false
+  },
+  {
+   "ref": "P76",
+   "name": "Aizkraukle - Jēkabpils",
+   "year": 2025,
+   "aadt": {
+    "start": 3571,
+    "mid": 3571,
+    "end": 4924
+   },
+   "aadt_max": 4924,
+   "aadt_min": 3571,
+   "aadt_length_weighted": 3726,
+   "heavy_share": 0.147,
+   "measured_km": 42.6,
+   "estimated": false
+  },
+  {
+   "ref": "P77",
+   "name": "Ventspils - Dundaga",
+   "year": 2025,
+   "aadt": {
+    "start": 1239,
+    "mid": 483,
+    "end": 760
+   },
+   "aadt_max": 1239,
+   "aadt_min": 483,
+   "aadt_length_weighted": 619,
+   "heavy_share": 0.101,
+   "measured_km": 49.8,
+   "estimated": false
+  },
+  {
+   "ref": "P78",
+   "name": "Pļaviņas - Ērgļi",
+   "year": 2025,
+   "aadt": {
+    "start": 532,
+    "mid": 532,
+    "end": 1209
+   },
+   "aadt_max": 1209,
+   "aadt_min": 272,
+   "aadt_length_weighted": 508,
+   "heavy_share": 0.098,
+   "measured_km": 32.2,
+   "estimated": false
+  },
+  {
+   "ref": "P79",
+   "name": "Koknese - Ērgļi",
+   "year": 2025,
+   "aadt": {
+    "start": 5396,
+    "mid": 1228,
+    "end": 1228
+   },
+   "aadt_max": 5396,
+   "aadt_min": 1228,
+   "aadt_length_weighted": 2687,
+   "heavy_share": 0.218,
+   "measured_km": 10.0,
+   "estimated": false
+  },
+  {
+   "ref": "P80",
+   "name": "Tīnūži - Koknese",
+   "year": 2025,
+   "aadt": {
+    "start": 6781,
+    "mid": 7005,
+    "end": 3932
+   },
+   "aadt_max": 7005,
+   "aadt_min": 3932,
+   "aadt_length_weighted": 5898,
+   "heavy_share": 0.227,
+   "measured_km": 61.2,
+   "estimated": false
+  },
+  {
+   "ref": "P81",
+   "name": "Bērzaune - Vestiene - Ērgļi",
+   "year": 2025,
+   "aadt": {
+    "start": 882,
+    "mid": 882,
+    "end": 882
+   },
+   "aadt_max": 882,
+   "aadt_min": 882,
+   "aadt_length_weighted": 882,
+   "heavy_share": 0.109,
+   "measured_km": 27.0,
+   "estimated": false
+  },
+  {
+   "ref": "P82",
+   "name": "Jaunkalsnava - Lubāna",
+   "year": 2025,
+   "aadt": {
+    "start": 373,
+    "mid": 171,
+    "end": 1179
+   },
+   "aadt_max": 1179,
+   "aadt_min": 171,
+   "aadt_length_weighted": 585,
+   "heavy_share": 0.096,
+   "measured_km": 54.6,
+   "estimated": false
+  },
+  {
+   "ref": "P83",
+   "name": "Lubāna - Dzelzava",
+   "year": 2025,
+   "aadt": {
+    "start": 363,
+    "mid": 363,
+    "end": 363
+   },
+   "aadt_max": 363,
+   "aadt_min": 363,
+   "aadt_length_weighted": 363,
+   "heavy_share": 0.073,
+   "measured_km": 23.1,
+   "estimated": false
+  },
+  {
+   "ref": "P84",
+   "name": "Madona - Varakļāni",
+   "year": 2025,
+   "aadt": {
+    "start": 1594,
+    "mid": 1252,
+    "end": 1252
+   },
+   "aadt_max": 1594,
+   "aadt_min": 1252,
+   "aadt_length_weighted": 1392,
+   "heavy_share": 0.164,
+   "measured_km": 46.8,
+   "estimated": false
+  },
+  {
+   "ref": "P85",
+   "name": "Rīgas HES - Jaunjelgava",
+   "year": 2025,
+   "aadt": {
+    "start": 4992,
+    "mid": 4992,
+    "end": 3273
+   },
+   "aadt_max": 4992,
+   "aadt_min": 3273,
+   "aadt_length_weighted": 4308,
+   "heavy_share": 0.169,
+   "measured_km": 56.9,
+   "estimated": false
+  },
+  {
+   "ref": "P86",
+   "name": "Sērene - Kalnieši",
+   "year": 2025,
+   "aadt": {
+    "start": 1847,
+    "mid": 755,
+    "end": 755
+   },
+   "aadt_max": 1847,
+   "aadt_min": 755,
+   "aadt_length_weighted": 1000,
+   "heavy_share": 0.163,
+   "measured_km": 37.9,
+   "estimated": false
+  },
+  {
+   "ref": "P87",
+   "name": "Bauska - Aizkraukle",
+   "year": 2025,
+   "aadt": {
+    "start": 1891,
+    "mid": 250,
+    "end": 5697
+   },
+   "aadt_max": 5697,
+   "aadt_min": 250,
+   "aadt_length_weighted": 1598,
+   "heavy_share": 0.152,
+   "measured_km": 77.0,
+   "estimated": false
+  },
+  {
+   "ref": "P88",
+   "name": "Bauska - Linde",
+   "year": 2025,
+   "aadt": {
+    "start": 1002,
+    "mid": 1002,
+    "end": 700
+   },
+   "aadt_max": 1002,
+   "aadt_min": 276,
+   "aadt_length_weighted": 716,
+   "heavy_share": 0.087,
+   "measured_km": 51.0,
+   "estimated": false
+  },
+  {
+   "ref": "P89",
+   "name": "Ķekava - Skaistkalne",
+   "year": 2025,
+   "aadt": {
+    "start": 7463,
+    "mid": 4842,
+    "end": 1295
+   },
+   "aadt_max": 7934,
+   "aadt_min": 1295,
+   "aadt_length_weighted": 4174,
+   "heavy_share": 0.16,
+   "measured_km": 55.8,
+   "estimated": false
+  },
+  {
+   "ref": "P90",
+   "name": "Rīgas HES- Pulkarne",
+   "year": 2025,
+   "aadt": {
+    "start": 2754,
+    "mid": 2754,
+    "end": 2754
+   },
+   "aadt_max": 2754,
+   "aadt_min": 2754,
+   "aadt_length_weighted": 2754,
+   "heavy_share": 0.121,
+   "measured_km": 2.3,
+   "estimated": false
+  },
+  {
+   "ref": "P91",
+   "name": "Mežvidi - Baldone",
+   "year": 2025,
+   "aadt": {
+    "start": 4344,
+    "mid": 4344,
+    "end": 4344
+   },
+   "aadt_max": 4344,
+   "aadt_min": 4344,
+   "aadt_length_weighted": 4344,
+   "heavy_share": 0.082,
+   "measured_km": 3.2,
+   "estimated": false
+  },
+  {
+   "ref": "P92",
+   "name": "Iecava - Stelpe",
+   "year": 2025,
+   "aadt": {
+    "start": 1031,
+    "mid": 1031,
+    "end": 1031
+   },
+   "aadt_max": 1031,
+   "aadt_min": 1031,
+   "aadt_length_weighted": 1031,
+   "heavy_share": 0.194,
+   "measured_km": 24.6,
+   "estimated": false
+  },
+  {
+   "ref": "P93",
+   "name": "Jelgava - Iecava",
+   "year": 2025,
+   "aadt": {
+    "start": 5997,
+    "mid": 2935,
+    "end": 2935
+   },
+   "aadt_max": 5997,
+   "aadt_min": 2935,
+   "aadt_length_weighted": 3289,
+   "heavy_share": 0.143,
+   "measured_km": 27.4,
+   "estimated": false
+  },
+  {
+   "ref": "P94",
+   "name": "Jelgava - Staļģene - Code",
+   "year": 2025,
+   "aadt": {
+    "start": 1018,
+    "mid": 424,
+    "end": 424
+   },
+   "aadt_max": 1018,
+   "aadt_min": 424,
+   "aadt_length_weighted": 702,
+   "heavy_share": 0.083,
+   "measured_km": 34.2,
+   "estimated": false
+  },
+  {
+   "ref": "P95",
+   "name": "Jelgava - Tērvete - LV robeža (Žagare )",
+   "year": 2025,
+   "aadt": {
+    "start": 2066,
+    "mid": 2066,
+    "end": 588
+   },
+   "aadt_max": 2066,
+   "aadt_min": 588,
+   "aadt_length_weighted": 1718,
+   "heavy_share": 0.123,
+   "measured_km": 37.8,
+   "estimated": false
+  },
+  {
+   "ref": "P96",
+   "name": "Pūri - Auce - Grīvaiši",
+   "year": 2025,
+   "aadt": {
+    "start": 1469,
+    "mid": 1808,
+    "end": 532
+   },
+   "aadt_max": 2190,
+   "aadt_min": 532,
+   "aadt_length_weighted": 1300,
+   "heavy_share": 0.126,
+   "measured_km": 74.9,
+   "estimated": false
+  },
+  {
+   "ref": "P97",
+   "name": "Jelgava - Dobele - Annenieki",
+   "year": 2025,
+   "aadt": {
+    "start": 12779,
+    "mid": 4854,
+    "end": 2554
+   },
+   "aadt_max": 12779,
+   "aadt_min": 2554,
+   "aadt_length_weighted": 4749,
+   "heavy_share": 0.128,
+   "measured_km": 33.2,
+   "estimated": false
+  },
+  {
+   "ref": "P98",
+   "name": "Jelgava (Tušķi) - Tukums",
+   "year": 2025,
+   "aadt": {
+    "start": 2594,
+    "mid": 3729,
+    "end": 5820
+   },
+   "aadt_max": 5820,
+   "aadt_min": 2594,
+   "aadt_length_weighted": 3087,
+   "heavy_share": 0.153,
+   "measured_km": 46.5,
+   "estimated": false
+  },
+  {
+   "ref": "P99",
+   "name": "Jelgava - Kalnciems",
+   "year": 2025,
+   "aadt": {
+    "start": 2451,
+    "mid": 2451,
+    "end": 2451
+   },
+   "aadt_max": 2451,
+   "aadt_min": 2451,
+   "aadt_length_weighted": 2451,
+   "heavy_share": 0.061,
+   "measured_km": 19.6,
+   "estimated": false
+  },
+  {
+   "ref": "P100",
+   "name": "Jelgava- Dalbe",
+   "year": 2025,
+   "aadt": {
+    "start": 11616,
+    "mid": 11616,
+    "end": 11616
+   },
+   "aadt_max": 11616,
+   "aadt_min": 11616,
+   "aadt_length_weighted": 11616,
+   "heavy_share": 0.05,
+   "measured_km": 6.7,
+   "estimated": false
+  },
+  {
+   "ref": "P101",
+   "name": "Kalnciems - Kūdra",
+   "year": 2025,
+   "aadt": {
+    "start": 1439,
+    "mid": 1439,
+    "end": 1439
+   },
+   "aadt_max": 1439,
+   "aadt_min": 1439,
+   "aadt_length_weighted": 1439,
+   "heavy_share": 0.129,
+   "measured_km": 11.6,
+   "estimated": false
+  },
+  {
+   "ref": "P102",
+   "name": "Dobele - Jaunbērze",
+   "year": 2025,
+   "aadt": {
+    "start": 3208,
+    "mid": 3208,
+    "end": 3208
+   },
+   "aadt_max": 3208,
+   "aadt_min": 3208,
+   "aadt_length_weighted": 3208,
+   "heavy_share": 0.177,
+   "measured_km": 12.5,
+   "estimated": false
+  },
+  {
+   "ref": "P103",
+   "name": "Dobele - Bauska",
+   "year": 2025,
+   "aadt": {
+    "start": 3166,
+    "mid": 2020,
+    "end": 3407
+   },
+   "aadt_max": 3407,
+   "aadt_min": 1606,
+   "aadt_length_weighted": 2248,
+   "heavy_share": 0.173,
+   "measured_km": 67.3,
+   "estimated": false
+  },
+  {
+   "ref": "P104",
+   "name": "Tukums - Auce - LR robeža ( Vītiņi )",
+   "year": 2025,
+   "aadt": {
+    "start": 1461,
+    "mid": 841,
+    "end": 859
+   },
+   "aadt_max": 1461,
+   "aadt_min": 742,
+   "aadt_length_weighted": 1050,
+   "heavy_share": 0.207,
+   "measured_km": 65.2,
+   "estimated": false
+  },
+  {
+   "ref": "P105",
+   "name": "Butnāri - Saldus - Ezere",
+   "year": 2025,
+   "aadt": {
+    "start": 1988,
+    "mid": 1818,
+    "end": 1856
+   },
+   "aadt_max": 3195,
+   "aadt_min": 1818,
+   "aadt_length_weighted": 1954,
+   "heavy_share": 0.198,
+   "measured_km": 35.3,
+   "estimated": false
+  },
+  {
+   "ref": "P106",
+   "name": "Ezere - Embūte - Grobiņa",
+   "year": 2025,
+   "aadt": {
+    "start": 986,
+    "mid": 124,
+    "end": 2899
+   },
+   "aadt_max": 2899,
+   "aadt_min": 124,
+   "aadt_length_weighted": 1129,
+   "heavy_share": 0.106,
+   "measured_km": 80.7,
+   "estimated": false
+  },
+  {
+   "ref": "P107",
+   "name": "Skrunda - Ezere",
+   "year": 2025,
+   "aadt": {
+    "start": 612,
+    "mid": 148,
+    "end": 110
+   },
+   "aadt_max": 820,
+   "aadt_min": 110,
+   "aadt_length_weighted": 272,
+   "heavy_share": 0.082,
+   "measured_km": 36.5,
+   "estimated": false
+  },
+  {
+   "ref": "P108",
+   "name": "Ventspils - Kuldīga - Saldus",
+   "year": 2025,
+   "aadt": {
+    "start": 3942,
+    "mid": 3376,
+    "end": 6304
+   },
+   "aadt_max": 6304,
+   "aadt_min": 1731,
+   "aadt_length_weighted": 2376,
+   "heavy_share": 0.157,
+   "measured_km": 95.0,
+   "estimated": false
+  },
+  {
+   "ref": "P109",
+   "name": "Kandava - Saldus",
+   "year": 2025,
+   "aadt": {
+    "start": 685,
+    "mid": 770,
+    "end": 4437
+   },
+   "aadt_max": 4437,
+   "aadt_min": 685,
+   "aadt_length_weighted": 1136,
+   "heavy_share": 0.121,
+   "measured_km": 49.0,
+   "estimated": false
+  },
+  {
+   "ref": "P110",
+   "name": "Liepāja - Tāši",
+   "year": 2025,
+   "aadt": {
+    "start": 3080,
+    "mid": 3080,
+    "end": 3080
+   },
+   "aadt_max": 3080,
+   "aadt_min": 3080,
+   "aadt_length_weighted": 3080,
+   "heavy_share": 0.036,
+   "measured_km": 3.1,
+   "estimated": false
+  },
+  {
+   "ref": "P111",
+   "name": "Ventspils ( Leči ) - Grobiņa",
+   "year": 2025,
+   "aadt": {
+    "start": 1383,
+    "mid": 1369,
+    "end": 1570
+   },
+   "aadt_max": 3745,
+   "aadt_min": 1369,
+   "aadt_length_weighted": 1854,
+   "heavy_share": 0.149,
+   "measured_km": 93.3,
+   "estimated": false
+  },
+  {
+   "ref": "P112",
+   "name": "Kuldīga - Aizpute - Līči",
+   "year": 2025,
+   "aadt": {
+    "start": 3075,
+    "mid": 1586,
+    "end": 2224
+   },
+   "aadt_max": 3075,
+   "aadt_min": 1586,
+   "aadt_length_weighted": 1966,
+   "heavy_share": 0.15,
+   "measured_km": 65.0,
+   "estimated": false
+  },
+  {
+   "ref": "P113",
+   "name": "Grobiņa - Bārta - Rucava",
+   "year": 2025,
+   "aadt": {
+    "start": 2036,
+    "mid": 287,
+    "end": 393
+   },
+   "aadt_max": 2036,
+   "aadt_min": 269,
+   "aadt_length_weighted": 782,
+   "heavy_share": 0.066,
+   "measured_km": 51.6,
+   "estimated": false
+  },
+  {
+   "ref": "P114",
+   "name": "Ilmāja - Priekule - Lietuvas rob. ( Plūdoņi )",
+   "year": 2025,
+   "aadt": {
+    "start": 285,
+    "mid": 1967,
+    "end": 511
+   },
+   "aadt_max": 1967,
+   "aadt_min": 285,
+   "aadt_length_weighted": 659,
+   "heavy_share": 0.132,
+   "measured_km": 35.6,
+   "estimated": false
+  },
+  {
+   "ref": "P115",
+   "name": "Aizpute - Kalvene",
+   "year": 2025,
+   "aadt": {
+    "start": 418,
+    "mid": 418,
+    "end": 418
+   },
+   "aadt_max": 418,
+   "aadt_min": 418,
+   "aadt_length_weighted": 418,
+   "heavy_share": 0.078,
+   "measured_km": 15.1,
+   "estimated": false
+  },
+  {
+   "ref": "P116",
+   "name": "Kuldīga - Skrunda - Embūte",
+   "year": 2025,
+   "aadt": {
+    "start": 2631,
+    "mid": 868,
+    "end": 342
+   },
+   "aadt_max": 2631,
+   "aadt_min": 342,
+   "aadt_length_weighted": 875,
+   "heavy_share": 0.113,
+   "measured_km": 57.1,
+   "estimated": false
+  },
+  {
+   "ref": "P117",
+   "name": "Skrunda - Aizpute",
+   "year": 2025,
+   "aadt": {
+    "start": 925,
+    "mid": 925,
+    "end": 1390
+   },
+   "aadt_max": 1390,
+   "aadt_min": 925,
+   "aadt_length_weighted": 1052,
+   "heavy_share": 0.079,
+   "measured_km": 24.7,
+   "estimated": false
+  },
+  {
+   "ref": "P118",
+   "name": "Kuldīgas apvedceļš",
+   "year": 2025,
+   "aadt": {
+    "start": 4421,
+    "mid": 4421,
+    "end": 2628
+   },
+   "aadt_max": 5049,
+   "aadt_min": 2628,
+   "aadt_length_weighted": 4078,
+   "heavy_share": 0.162,
+   "measured_km": 9.4,
+   "estimated": false
+  },
+  {
+   "ref": "P119",
+   "name": "Kuldīga - Alsunga - Jūrkalne",
+   "year": 2025,
+   "aadt": {
+    "start": 5191,
+    "mid": 1289,
+    "end": 786
+   },
+   "aadt_max": 5191,
+   "aadt_min": 786,
+   "aadt_length_weighted": 1368,
+   "heavy_share": 0.103,
+   "measured_km": 38.5,
+   "estimated": false
+  },
+  {
+   "ref": "P120",
+   "name": "Talsi - Stende - Kuldīga",
+   "year": 2025,
+   "aadt": {
+    "start": 6068,
+    "mid": 2200,
+    "end": 2200
+   },
+   "aadt_max": 6068,
+   "aadt_min": 1176,
+   "aadt_length_weighted": 2544,
+   "heavy_share": 0.129,
+   "measured_km": 50.6,
+   "estimated": false
+  },
+  {
+   "ref": "P121",
+   "name": "Tukums - Kuldīga",
+   "year": 2025,
+   "aadt": {
+    "start": 4526,
+    "mid": 1920,
+    "end": 580
+   },
+   "aadt_max": 4526,
+   "aadt_min": 580,
+   "aadt_length_weighted": 2045,
+   "heavy_share": 0.096,
+   "measured_km": 78.0,
+   "estimated": false
+  },
+  {
+   "ref": "P122",
+   "name": "Venstpils - Piltene",
+   "year": 2025,
+   "aadt": {
+    "start": 2944,
+    "mid": 1110,
+    "end": 1110
+   },
+   "aadt_max": 2944,
+   "aadt_min": 1110,
+   "aadt_length_weighted": 1460,
+   "heavy_share": 0.043,
+   "measured_km": 16.4,
+   "estimated": false
+  },
+  {
+   "ref": "P123",
+   "name": "Zlēkas - Ugāle",
+   "year": 2025,
+   "aadt": {
+    "start": 862,
+    "mid": 946,
+    "end": 946
+   },
+   "aadt_max": 946,
+   "aadt_min": 862,
+   "aadt_length_weighted": 934,
+   "heavy_share": 0.045,
+   "measured_km": 25.9,
+   "estimated": false
+  },
+  {
+   "ref": "P124",
+   "name": "Venstpils - Kolka",
+   "year": 2025,
+   "aadt": {
+    "start": 707,
+    "mid": 278,
+    "end": 278
+   },
+   "aadt_max": 966,
+   "aadt_min": 278,
+   "aadt_length_weighted": 431,
+   "heavy_share": 0.1,
+   "measured_km": 74.8,
+   "estimated": false
+  },
+  {
+   "ref": "P125",
+   "name": "Talsi - Dundaga - Mazirbe",
+   "year": 2025,
+   "aadt": {
+    "start": 4329,
+    "mid": 2203,
+    "end": 560
+   },
+   "aadt_max": 4329,
+   "aadt_min": 560,
+   "aadt_length_weighted": 1660,
+   "heavy_share": 0.057,
+   "measured_km": 55.2,
+   "estimated": false
+  },
+  {
+   "ref": "P126",
+   "name": "Valdgale - Roja",
+   "year": 2025,
+   "aadt": {
+    "start": 2473,
+    "mid": 1483,
+    "end": 1483
+   },
+   "aadt_max": 2473,
+   "aadt_min": 1483,
+   "aadt_length_weighted": 1776,
+   "heavy_share": 0.053,
+   "measured_km": 30.3,
+   "estimated": false
+  },
+  {
+   "ref": "P127",
+   "name": "Talsi - Upesgrīva",
+   "year": 2025,
+   "aadt": {
+    "start": 2060,
+    "mid": 701,
+    "end": 701
+   },
+   "aadt_max": 2733,
+   "aadt_min": 701,
+   "aadt_length_weighted": 1327,
+   "heavy_share": 0.094,
+   "measured_km": 32.9,
+   "estimated": false
+  },
+  {
+   "ref": "P128",
+   "name": "Sloka - Talsi",
+   "year": 2025,
+   "aadt": {
+    "start": 5424,
+    "mid": 698,
+    "end": 1927
+   },
+   "aadt_max": 5424,
+   "aadt_min": 698,
+   "aadt_length_weighted": 2060,
+   "heavy_share": 0.072,
+   "measured_km": 67.7,
+   "estimated": false
+  },
+  {
+   "ref": "P129",
+   "name": "Talsu apvedceļš",
+   "year": 2025,
+   "aadt": {
+    "start": 3206,
+    "mid": 1973,
+    "end": 2607
+   },
+   "aadt_max": 3206,
+   "aadt_min": 1973,
+   "aadt_length_weighted": 2448,
+   "heavy_share": 0.09,
+   "measured_km": 6.7,
+   "estimated": false
+  },
+  {
+   "ref": "P130",
+   "name": "Līgas - Kandava - Veģi",
+   "year": 2025,
+   "aadt": {
+    "start": 3435,
+    "mid": 1663,
+    "end": 757
+   },
+   "aadt_max": 3435,
+   "aadt_min": 757,
+   "aadt_length_weighted": 1705,
+   "heavy_share": 0.087,
+   "measured_km": 22.6,
+   "estimated": false
+  },
+  {
+   "ref": "P131",
+   "name": "Tukums - Ķesterciems - Mērsrags - Kolka",
+   "year": 2025,
+   "aadt": {
+    "start": 1585,
+    "mid": 858,
+    "end": 938
+   },
+   "aadt_max": 2294,
+   "aadt_min": 858,
+   "aadt_length_weighted": 1212,
+   "heavy_share": 0.076,
+   "measured_km": 105.2,
+   "estimated": false
+  },
+  {
+   "ref": "P132",
+   "name": "Rīga - Jaunmārupe",
+   "year": 2025,
+   "aadt": {
+    "start": 13903,
+    "mid": 13903,
+    "end": 13903
+   },
+   "aadt_max": 13903,
+   "aadt_min": 13903,
+   "aadt_length_weighted": 13903,
+   "heavy_share": 0.117,
+   "measured_km": 8.1,
+   "estimated": false
+  },
+  {
+   "ref": "P133",
+   "name": "Lidostas ''Rīga'' pievedceļš",
+   "year": 2025,
+   "aadt": {
+    "start": 31552,
+    "mid": 31552,
+    "end": 31552
+   },
+   "aadt_max": 31552,
+   "aadt_min": 31552,
+   "aadt_length_weighted": 31552,
+   "heavy_share": 0.088,
+   "measured_km": 0.9,
+   "estimated": false
+  },
+  {
+   "ref": "P134",
+   "name": "Pievedceļš Liepājas lidostai",
+   "year": 2025,
+   "aadt": {
+    "start": 1773,
+    "mid": 1773,
+    "end": 1773
+   },
+   "aadt_max": 1773,
+   "aadt_min": 1773,
+   "aadt_length_weighted": 1773,
+   "heavy_share": 0.027,
+   "measured_km": 2.4,
+   "estimated": false
+  },
+  {
+   "ref": "P135",
+   "name": "Priekule - Vaiņode",
+   "year": 2025,
+   "aadt": {
+    "start": 1428,
+    "mid": 1428,
+    "end": 1428
+   },
+   "aadt_max": 1428,
+   "aadt_min": 1428,
+   "aadt_length_weighted": 1428,
+   "heavy_share": 0.113,
+   "measured_km": 19.3,
+   "estimated": false
+  },
+  {
+   "ref": "P136",
+   "name": "Ludza - Brigi - Zilupe",
+   "year": 2025,
+   "aadt": {
+    "start": 363,
+    "mid": 363,
+    "end": 363
+   },
+   "aadt_max": 363,
+   "aadt_min": 363,
+   "aadt_length_weighted": 363,
+   "heavy_share": 0.131,
+   "measured_km": 28.1,
+   "estimated": false
+  },
+  {
+   "ref": "P137",
+   "name": "Lapenieki - Ķekava - Ģūģi",
+   "year": 2025,
+   "aadt": {
+    "start": 12470,
+    "mid": 9224,
+    "end": 7937
+   },
+   "aadt_max": 15167,
+   "aadt_min": 7937,
+   "aadt_length_weighted": 10841,
+   "heavy_share": 0.155,
+   "measured_km": 13.4,
+   "estimated": false
+  }
+ ],
+ "road_hourly_profile": [
+  0.0082,
+  0.0051,
+  0.0041,
+  0.0041,
+  0.0072,
+  0.0164,
+  0.0378,
+  0.0654,
+  0.0716,
+  0.0583,
+  0.0521,
+  0.0532,
+  0.0552,
+  0.0573,
+  0.0613,
+  0.0685,
+  0.0777,
+  0.0798,
+  0.0654,
+  0.0491,
+  0.0378,
+  0.0297,
+  0.0215,
+  0.0133
+ ],
+ "road_hourly_profile_weekend": [
+  0.0134,
+  0.0093,
+  0.0072,
+  0.0062,
+  0.0062,
+  0.0093,
+  0.0165,
+  0.0268,
+  0.0402,
+  0.0546,
+  0.066,
+  0.0722,
+  0.0753,
+  0.0753,
+  0.0742,
+  0.0732,
+  0.0711,
+  0.067,
+  0.0608,
+  0.0515,
+  0.0433,
+  0.0351,
+  0.0268,
+  0.0186
+ ],
+ "road_hourly_profile_note": "Daļa no diennakts satiksmes katrā stundā (0–23, vietējais laiks), darbdiena; estimated: true — tipisks Eiropas starppilsētu/piepilsētas profils (rīta pīķis 8:00, vakara 17:00), nav LVC datu.",
+ "road_hourly_profile_estimated": true,
+ "ports_summary": {
+  "total_cargo_t_2025": 34300000,
+  "small_ports_cargo_t_2025": 2200000,
+  "ferry_passengers_2025": 369400,
+  "change_vs_2024_pct": -4.9
+ },
+ "ports": [
+  {
+   "id": "riga",
+   "name": "Rīgas brīvosta (Freeport of Riga)",
+   "type": "large",
+   "entrance": {
+    "lat": 57.061,
+    "lon": 24.017
+   },
+   "lat": 57.061,
+   "lon": 24.017,
+   "cargo_t": 16749500,
+   "cargo_year": 2025,
+   "cargo_t_2024": 18062500,
+   "containers_teu_2025": 495748,
+   "ship_calls_per_year": 2700,
+   "ship_calls_estimated": true,
+   "passengers": 115469,
+   "passengers_note": "2025, galvenokārt kruīza pasažieri (~85–98 kruīza kuģu ienākšanas); regulāras prāmju līnijas nav kopš 2020.",
+   "estimated": false,
+   "notes": "Ārvalstu karoga kuģi 1. pusgadā 2025: 1 293 ienākšanas → gadā ~2 600 + LV karoga/servisa kuģi ⇒ ~2 700 (aplēse)."
+  },
+  {
+   "id": "ventspils",
+   "name": "Ventspils brīvosta",
+   "type": "large",
+   "entrance": {
+    "lat": 57.4,
+    "lon": 21.528
+   },
+   "lat": 57.4,
+   "lon": 21.528,
+   "cargo_t": 8533000,
+   "cargo_year": 2025,
+   "ship_calls_per_year": 1050,
+   "ship_calls_estimated": true,
+   "passengers": 270200,
+   "passengers_note": "2025, Stena Line prāmis uz Nīneshamnu",
+   "estimated": false,
+   "notes": "Ārvalstu kuģi 1. pusg. 2025: 494 ienākšanas (ieskaitot prāmjus) ⇒ ~1 000–1 100 gadā (aplēse). 2026. g. 1. cet. kravas −25%."
+  },
+  {
+   "id": "liepaja",
+   "name": "Liepājas osta (Liepājas SEZ)",
+   "type": "large",
+   "entrance": {
+    "lat": 56.5204,
+    "lon": 20.9824
+   },
+   "lat": 56.5204,
+   "lon": 20.9824,
+   "cargo_t": 6870100,
+   "cargo_year": 2025,
+   "ship_calls_per_year": 1154,
+   "ship_calls_estimated": false,
+   "passengers": 99942,
+   "passengers_note": "2025, Stena Line prāmis uz Travemindi",
+   "estimated": false,
+   "notes": "Liepājas SEZ ostas statistika 12/2025 (kuģu skaits 1 154)."
+  },
+  {
+   "id": "skulte",
+   "name": "Skultes osta",
+   "type": "small",
+   "entrance": {
+    "lat": 57.315,
+    "lon": 24.392
+   },
+   "lat": 57.315,
+   "lon": 24.392,
+   "cargo_t": 1150000,
+   "cargo_year": 2025,
+   "cargo_t_2024": 1412000,
+   "ship_calls_per_year": 330,
+   "passengers": 0,
+   "estimated": true,
+   "notes": "Lielākā mazā osta (koksne, šķelda, granulas). 2025 aplēsts no 2024 (1,412 Mt) un mazo ostu kopsummas 2,2 Mt (−18,5%); 1. cet. 2025 328,4 kt."
+  },
+  {
+   "id": "mersrags",
+   "name": "Mērsraga osta",
+   "type": "small",
+   "entrance": {
+    "lat": 57.3391,
+    "lon": 23.1286
+   },
+   "lat": 57.3391,
+   "lon": 23.1286,
+   "cargo_t": 600000,
+   "cargo_year": 2025,
+   "cargo_t_2024": 687300,
+   "ship_calls_per_year": 170,
+   "passengers": 0,
+   "estimated": true,
+   "notes": "1. cet. 2025 230,0 kt."
+  },
+  {
+   "id": "salacgriva",
+   "name": "Salacgrīvas osta",
+   "type": "small",
+   "entrance": {
+    "lat": 57.7563,
+    "lon": 24.3456
+   },
+   "lat": 57.7563,
+   "lon": 24.3456,
+   "cargo_t": 400000,
+   "cargo_year": 2025,
+   "cargo_t_2024": 517000,
+   "ship_calls_per_year": 130,
+   "passengers": 0,
+   "estimated": true,
+   "notes": "1. cet. 2025 152,9 kt."
+  },
+  {
+   "id": "roja",
+   "name": "Rojas osta",
+   "type": "small",
+   "entrance": {
+    "lat": 57.511,
+    "lon": 22.808
+   },
+   "lat": 57.511,
+   "lon": 22.808,
+   "cargo_t": 60000,
+   "cargo_year": 2025,
+   "ship_calls_per_year": 30,
+   "passengers": 0,
+   "estimated": true,
+   "notes": "Zvejas osta; 1. cet. 2025 19,8 kt."
+  },
+  {
+   "id": "pavilosta",
+   "name": "Pāvilostas osta",
+   "type": "small",
+   "entrance": {
+    "lat": 56.8907,
+    "lon": 21.172
+   },
+   "lat": 56.8907,
+   "lon": 21.172,
+   "cargo_t": 0,
+   "cargo_year": 2025,
+   "ship_calls_per_year": 0,
+   "passengers": 0,
+   "estimated": true,
+   "notes": "Kravu apgrozījums 0 (SAM tabulas); zvejas un jahtu osta."
+  },
+  {
+   "id": "engure",
+   "name": "Engures osta",
+   "type": "small",
+   "entrance": {
+    "lat": 57.1599,
+    "lon": 23.2326
+   },
+   "lat": 57.1599,
+   "lon": 23.2326,
+   "cargo_t": 0,
+   "cargo_year": 2025,
+   "ship_calls_per_year": 0,
+   "passengers": 0,
+   "estimated": true,
+   "notes": "Zvejas un jahtu osta; kravu nav."
+  },
+  {
+   "id": "lielupe",
+   "name": "Lielupes osta (Jūrmala)",
+   "type": "small",
+   "entrance": {
+    "lat": 57.03,
+    "lon": 23.936
+   },
+   "lat": 57.03,
+   "lon": 23.936,
+   "cargo_t": 0,
+   "cargo_year": 2025,
+   "ship_calls_per_year": 0,
+   "passengers": 0,
+   "estimated": true,
+   "notes": "Jahtu osta Lielupes grīvā; kravu nav. Koordināte = upes grīva."
+  }
+ ],
+ "ferries": [
+  {
+   "id": "ventspils-nynashamn",
+   "name": "Ventspils–Nīneshamna",
+   "operator": "Stena Line",
+   "from": "Ventspils",
+   "to": "Nynäshamn (SE)",
+   "status": "operating",
+   "per_week": 9,
+   "per_week_note": "katrā virzienā; 2 kuģi, pārsvarā nakts reisi (8–10/ned.)",
+   "duration_h": 9.5,
+   "estimated": true,
+   "waypoints": [
+    [
+     21.528,
+     57.4
+    ],
+    [
+     21.42,
+     57.43
+    ],
+    [
+     21.1,
+     57.55
+    ],
+    [
+     20.6,
+     57.75
+    ],
+    [
+     20.0,
+     57.98
+    ],
+    [
+     19.55,
+     58.12
+    ],
+    [
+     19.0,
+     58.35
+    ],
+    [
+     18.4,
+     58.65
+    ],
+    [
+     18.05,
+     58.86
+    ],
+    [
+     17.95,
+     58.9
+    ]
+   ]
+  },
+  {
+   "id": "liepaja-travemunde",
+   "name": "Liepāja–Travemünde",
+   "operator": "Stena Line",
+   "from": "Liepāja",
+   "to": "Travemünde (DE)",
+   "status": "operating",
+   "per_week": 6,
+   "per_week_note": "katrā virzienā",
+   "duration_h": 23.0,
+   "estimated": true,
+   "waypoints": [
+    [
+     20.9824,
+     56.5204
+    ],
+    [
+     20.85,
+     56.51
+    ],
+    [
+     20.4,
+     56.45
+    ],
+    [
+     20.0,
+     56.35
+    ],
+    [
+     19.2,
+     56.1
+    ],
+    [
+     17.5,
+     55.65
+    ],
+    [
+     16.0,
+     55.2
+    ],
+    [
+     14.6,
+     54.85
+    ],
+    [
+     13.0,
+     54.7
+    ],
+    [
+     12.2,
+     54.47
+    ],
+    [
+     11.4,
+     54.25
+    ],
+    [
+     10.92,
+     53.97
+    ],
+    [
+     10.88,
+     53.96
+    ]
+   ]
+  },
+  {
+   "id": "riga-stockholm",
+   "name": "Rīga–Stokholma",
+   "operator": "Tallink",
+   "from": "Rīga",
+   "to": "Stockholm (SE)",
+   "status": "suspended",
+   "per_week": 0,
+   "per_week_historic": 3.5,
+   "duration_h": 17.0,
+   "status_note": "Apturēta kopš 16.03.2020; 07.2026 sarunas par atjaunošanu (nav apstiprināta). Ģeometrija dota, lai var rādīt kā 'spoku' līniju.",
+   "estimated": true,
+   "waypoints": [
+    [
+     24.017,
+     57.061
+    ],
+    [
+     23.98,
+     57.12
+    ],
+    [
+     23.75,
+     57.25
+    ],
+    [
+     23.4,
+     57.48
+    ],
+    [
+     23.05,
+     57.72
+    ],
+    [
+     22.8,
+     57.84
+    ],
+    [
+     22.55,
+     57.83
+    ],
+    [
+     22.25,
+     57.81
+    ],
+    [
+     21.95,
+     57.8
+    ],
+    [
+     21.7,
+     57.79
+    ],
+    [
+     21.3,
+     57.8
+    ],
+    [
+     20.6,
+     57.95
+    ],
+    [
+     20.0,
+     58.1
+    ],
+    [
+     19.5,
+     58.25
+    ],
+    [
+     19.0,
+     58.5
+    ],
+    [
+     18.8,
+     58.85
+    ],
+    [
+     18.9,
+     59.2
+    ],
+    [
+     18.6,
+     59.32
+    ],
+    [
+     18.2,
+     59.35
+    ],
+    [
+     18.08,
+     59.33
+    ]
+   ]
+  },
+  {
+   "id": "parnu-ruhnu",
+   "name": "Pērnava/Romassāre–Rūnu sala",
+   "operator": "Kihnu Veeteed (EE)",
+   "from": "Pärnu",
+   "to": "Ruhnu",
+   "status": "seasonal",
+   "per_week": 3,
+   "duration_h": 3.0,
+   "estimated": true,
+   "notes": "Igaunijas vietējā līnija Rīgas jūras līcī (karte to ietver). Biežums aplēsts (vasarā).",
+   "waypoints": [
+    [
+     24.475,
+     58.375
+    ],
+    [
+     24.42,
+     58.33
+    ],
+    [
+     24.3,
+     58.24
+    ],
+    [
+     24.05,
+     58.05
+    ],
+    [
+     23.7,
+     57.9
+    ],
+    [
+     23.4,
+     57.81
+    ],
+    [
+     23.281,
+     57.8
+    ]
+   ]
+  },
+  {
+   "id": "roomassaare-ruhnu",
+   "name": "Romassāre (Kuresāre)–Rūnu sala",
+   "operator": "Kihnu Veeteed (EE)",
+   "from": "Roomassaare",
+   "to": "Ruhnu",
+   "status": "seasonal",
+   "per_week": 3,
+   "duration_h": 2.5,
+   "estimated": true,
+   "waypoints": [
+    [
+     22.525,
+     58.215
+    ],
+    [
+     22.6,
+     58.17
+    ],
+    [
+     22.85,
+     58.02
+    ],
+    [
+     23.1,
+     57.88
+    ],
+    [
+     23.25,
+     57.845
+    ],
+    [
+     23.29,
+     57.81
+    ],
+    [
+     23.281,
+     57.8
+    ]
+   ]
+  },
+  {
+   "id": "munalaid-kihnu",
+   "name": "Munalaid–Kihnu sala",
+   "operator": "Kihnu Veeteed (EE)",
+   "from": "Munalaid",
+   "to": "Kihnu",
+   "status": "operating",
+   "per_week": 28,
+   "duration_h": 1.0,
+   "estimated": true,
+   "notes": "~4 reisi dienā katrā virzienā (aplēse).",
+   "waypoints": [
+    [
+     24.121,
+     58.226
+    ],
+    [
+     24.08,
+     58.19
+    ],
+    [
+     24.06,
+     58.15
+    ],
+    [
+     24.03,
+     58.11
+    ],
+    [
+     24.0,
+     58.09
+    ],
+    [
+     23.985,
+     58.098
+    ]
+   ]
+  }
+ ],
+ "shipping_lanes": [
+  {
+   "id": "baltic-main-ns",
+   "name": "Baltijas galvenais Z–D ceļš (Somu līcis ↔ Dānijas šaurumi), uz rietumiem no Kurzemes",
+   "ships_per_day": 80,
+   "estimated": true,
+   "notes": "Abos virzienos kopā; HELCOM AIS blīvuma kartēs izteikts koridors starp Gotlandi un Latvijas krastu (20–21° E). Daļa satiksmes iet uz rietumiem no Gotlandes (ārpus kartes).",
+   "waypoints": [
+    [
+     21.75,
+     59.1
+    ],
+    [
+     21.45,
+     58.6
+    ],
+    [
+     21.1,
+     58.1
+    ],
+    [
+     20.75,
+     57.6
+    ],
+    [
+     20.48,
+     57.1
+    ],
+    [
+     20.3,
+     56.6
+    ],
+    [
+     20.15,
+     56.1
+    ],
+    [
+     19.95,
+     55.6
+    ],
+    [
+     19.4,
+     55.25
+    ],
+    [
+     18.5,
+     55.0
+    ]
+   ]
+  },
+  {
+   "id": "klaipeda-coastal",
+   "name": "Piekrastes ceļš Klaipēda/Būtiņģe ↔ ziemeļi (gar Kurzemes krastu)",
+   "ships_per_day": 15,
+   "estimated": true,
+   "waypoints": [
+    [
+     21.03,
+     55.73
+    ],
+    [
+     20.85,
+     55.85
+    ],
+    [
+     20.7,
+     56.2
+    ],
+    [
+     20.62,
+     56.6
+    ],
+    [
+     20.62,
+     57.0
+    ],
+    [
+     20.75,
+     57.4
+    ],
+    [
+     20.95,
+     57.8
+    ],
+    [
+     21.2,
+     58.2
+    ],
+    [
+     21.45,
+     58.6
+    ]
+   ]
+  },
+  {
+   "id": "irbe-gulf-riga",
+   "name": "Irbes šaurums → Rīgas jūras līcis → Rīgas osta",
+   "ships_per_day": 18,
+   "estimated": true,
+   "notes": "Rīgas ostas ~2 700 ienākšanas/gadā ⇒ ~15 kustības/dienā + Pērnavas un mazo ostu satiksme. Irbes TSS ~57,8° N, kuģi apiet Kolkas rifu ziemeļos.",
+   "waypoints": [
+    [
+     20.7,
+     57.62
+    ],
+    [
+     21.1,
+     57.72
+    ],
+    [
+     21.55,
+     57.78
+    ],
+    [
+     21.85,
+     57.8
+    ],
+    [
+     22.15,
+     57.81
+    ],
+    [
+     22.45,
+     57.83
+    ],
+    [
+     22.7,
+     57.86
+    ],
+    [
+     22.95,
+     57.8
+    ],
+    [
+     23.25,
+     57.62
+    ],
+    [
+     23.55,
+     57.4
+    ],
+    [
+     23.82,
+     57.2
+    ],
+    [
+     23.97,
+     57.1
+    ],
+    [
+     24.017,
+     57.061
+    ]
+   ]
+  },
+  {
+   "id": "gulf-riga-parnu",
+   "name": "Rīgas līcis: Irbe ↔ Pērnava",
+   "ships_per_day": 4,
+   "estimated": true,
+   "waypoints": [
+    [
+     22.95,
+     57.82
+    ],
+    [
+     23.4,
+     57.93
+    ],
+    [
+     23.8,
+     58.0
+    ],
+    [
+     24.12,
+     58.08
+    ],
+    [
+     24.3,
+     58.24
+    ],
+    [
+     24.42,
+     58.33
+    ],
+    [
+     24.475,
+     58.375
+    ]
+   ]
+  },
+  {
+   "id": "gulf-riga-suur-vain",
+   "name": "Rīgas līcis ↔ Suur väin (Muhu šaurums, uz Somu līci)",
+   "ships_per_day": 3,
+   "estimated": true,
+   "waypoints": [
+    [
+     23.4,
+     57.95
+    ],
+    [
+     23.45,
+     58.2
+    ],
+    [
+     23.44,
+     58.4
+    ],
+    [
+     23.44,
+     58.5
+    ],
+    [
+     23.45,
+     58.6
+    ]
+   ]
+  },
+  {
+   "id": "riga-skulte-salacgriva",
+   "name": "Rīgas līča austrumu piekraste: Rīga ↔ Skulte ↔ Salacgrīva",
+   "ships_per_day": 2,
+   "estimated": true,
+   "waypoints": [
+    [
+     24.017,
+     57.061
+    ],
+    [
+     24.1,
+     57.15
+    ],
+    [
+     24.3,
+     57.28
+    ],
+    [
+     24.392,
+     57.315
+    ],
+    [
+     24.3,
+     57.45
+    ],
+    [
+     24.25,
+     57.65
+    ],
+    [
+     24.3456,
+     57.7563
+    ]
+   ]
+  },
+  {
+   "id": "gulf-riga-west-small",
+   "name": "Rīgas līča rietumu piekraste: Irbe ↔ Roja ↔ Mērsrags ↔ Engure",
+   "ships_per_day": 1.5,
+   "estimated": true,
+   "waypoints": [
+    [
+     22.95,
+     57.8
+    ],
+    [
+     22.9,
+     57.6
+    ],
+    [
+     22.86,
+     57.53
+    ],
+    [
+     23.0,
+     57.45
+    ],
+    [
+     23.18,
+     57.37
+    ],
+    [
+     23.2,
+     57.3
+    ],
+    [
+     23.3,
+     57.2
+    ]
+   ],
+   "notes": "Iet gar krastu jūrā; ostu pievienojumus (Roja, Mērsrags, Engure) zīmēt no ports[].entrance uz tuvāko joslas punktu."
+  },
+  {
+   "id": "ventspils-approach",
+   "name": "Ventspils ostas pieeja ↔ galvenais ceļš",
+   "ships_per_day": 6,
+   "estimated": true,
+   "waypoints": [
+    [
+     21.528,
+     57.4
+    ],
+    [
+     21.35,
+     57.44
+    ],
+    [
+     21.0,
+     57.5
+    ],
+    [
+     20.65,
+     57.52
+    ]
+   ]
+  },
+  {
+   "id": "liepaja-approach",
+   "name": "Liepājas ostas pieeja ↔ galvenais ceļš",
+   "ships_per_day": 6,
+   "estimated": true,
+   "waypoints": [
+    [
+     20.9824,
+     56.5204
+    ],
+    [
+     20.75,
+     56.52
+    ],
+    [
+     20.5,
+     56.52
+    ],
+    [
+     20.28,
+     56.52
+    ]
+   ]
+  },
+  {
+   "id": "pavilosta-approach",
+   "name": "Pāvilosta (zvejas kuģi)",
+   "ships_per_day": 0.5,
+   "estimated": true,
+   "waypoints": [
+    [
+     21.172,
+     56.8907
+    ],
+    [
+     21.0,
+     56.88
+    ],
+    [
+     20.7,
+     56.85
+    ]
+   ]
+  }
+ ]
+}
